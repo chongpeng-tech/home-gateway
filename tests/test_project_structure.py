@@ -44,7 +44,8 @@ class ProjectStructureTests(unittest.TestCase):
     def test_maintenance_entry_points_exist(self):
         expected = [
             "AGENTS.md", "docs/ARCHITECTURE.md", "docs/DEVELOPMENT.md", "docs/DEPLOYMENT.md",
-            "docs/REFERENCE.md", "docs/INSTALLATION.md", "docs/NETWORKING.md",
+            "docs/REFERENCE.md", "docs/PROJECT_STUDY_GUIDE.md",
+            "docs/INSTALLATION.md", "docs/NETWORKING.md",
             "docs/CONFIGURATION.md", "docs/API_REFERENCE.md", "docs/OPERATIONS.md",
             "docs/TROUBLESHOOTING.md", "docs/PRIVACY_SECURITY_MODEL.md", "docs/FAQ.md",
             "docs/OPEN_SOURCE_RELEASE.md", "tools/project_check.py", "tools/make_release.py",

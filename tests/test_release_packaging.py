@@ -23,6 +23,7 @@ class ReleasePackagingTests(unittest.TestCase):
             "SECURITY.md",
             "CONTRIBUTING.md",
             "docs/REFERENCE.md",
+            "docs/PROJECT_STUDY_GUIDE.md",
             "docs/INSTALLATION.md",
             "docs/NETWORKING.md",
             "docs/CONFIGURATION.md",
