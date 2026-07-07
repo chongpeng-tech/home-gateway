@@ -1,8 +1,89 @@
 # 栖流 Home Gateway
 
-部署在 Ubuntu 家庭服务器上的智能软路由：用 iPad 浏览器完成管理，中国大陆服务自动直连，国际服务默认使用你自己的代理节点。
+Ubuntu 软路由 / 家庭网关 / 旁路由管理面板。用 iPad 或手机浏览器管理家里的 Ubuntu 服务器，让国内服务直连、国际服务走你自己的代理节点。
+
+English: an iPad-friendly Ubuntu soft router and smart home gateway manager powered by sing-box, ShellCrash, Tailscale and AdGuard Home.
+
+[![Release](https://img.shields.io/github/v/release/chongpeng-tech/home-gateway?label=download)](https://github.com/chongpeng-tech/home-gateway/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/chongpeng-tech/home-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/chongpeng-tech/home-gateway/actions/workflows/ci.yml)
+[![Ubuntu](https://img.shields.io/badge/Ubuntu-22.04%20%7C%2024.04-E95420)](docs/INSTALLATION.md)
+[![sing-box](https://img.shields.io/badge/core-sing--box-1677ff)](https://github.com/SagerNet/sing-box)
 
 > 项目不提供节点或订阅服务。请只使用合法取得且有权使用的网络服务，并遵守所在地法律、服务条款和单位网络政策。
+
+## 立即下载 / 一键安装
+
+如果你只是想安装，直接下载最新 Release：
+
+[下载 home-gateway-0.1.0.tar.gz](https://github.com/chongpeng-tech/home-gateway/releases/download/v0.1.0/home-gateway-0.1.0.tar.gz)
+
+在 Ubuntu 服务器上运行：
+
+~~~bash
+tar -xzf home-gateway-0.1.0.tar.gz
+cd home-gateway-0.1.0
+sudo bash install.sh
+~~~
+
+也可以一行安装：
+
+~~~bash
+curl -fsSL https://raw.githubusercontent.com/chongpeng-tech/home-gateway/main/install.sh | sudo bash
+~~~
+
+完整增强包会同时安装/修复 Tailscale 远程回家、AdGuard Home 广告过滤、设备在线和流量统计：
+
+~~~bash
+sudo bash install.sh --with-integrations
+~~~
+
+安装完成后，用 iPad、手机或电脑浏览器打开：
+
+~~~text
+http://服务器局域网IP:8088
+~~~
+
+## 这个项目适合谁
+
+- 家里有一台 J4125、N100、旧笔记本、迷你主机或 Ubuntu 服务器；
+- 想做 Linux 软路由、家庭网关、旁路由、透明代理或智能分流；
+- 不想刷 OpenWrt，想继续用现有 Wi-Fi 路由器；
+- 希望在 iPad/手机上用网页管理节点、规则、远程访问和广告过滤；
+- 已经使用 ShellCrash，想在 8088 管理页里看节点、测速和一键切换；
+- 想把 Tailscale、AdGuard Home、设备在线状态和流量排行放到一个面板里。
+
+## 它能做什么
+
+- 国内服务直连：百度网盘、哔哩哔哩、抖音、爱奇艺、淘宝、微信等；
+- 国际服务代理：ChatGPT、OpenAI、Claude、Google、YouTube、GitHub 等；
+- sing-box TUN 透明代理、DNS 分流、nftables 路由；
+- ShellCrash/Mihomo 节点列表、整组延迟测试、一键切换；
+- HTTPS 机场订阅导入到 ShellCrash；
+- Tailscale 安全远程回家；
+- AdGuard Home 广告拦截统计；
+- 设备在线状态、实时网速和流量排行榜；
+- 登录限速、PBKDF2、CSRF、安全响应头和 systemd 沙箱。
+
+## 搜索关键词
+
+Ubuntu 软路由、Linux 软路由、家庭网关、旁路由、透明代理、智能分流、sing-box TUN、ShellCrash 管理面板、机场节点切换、AdGuard Home 统计、Tailscale 远程访问、iPad 管理软路由、home gateway、soft router、transparent proxy、smart routing、home network dashboard。
+
+## 快速文档入口
+
+| 我想做什么 | 看这里 |
+|---|---|
+| 3 分钟装起来 | [QUICKSTART.md](QUICKSTART.md) |
+| 下载、安装、升级、卸载 | [docs/INSTALLATION.md](docs/INSTALLATION.md) |
+| 固定 IP、默认网关、DNS、Tailscale、AdGuard、ShellCrash | [docs/NETWORKING.md](docs/NETWORKING.md) |
+| 8088 环境变量和配置文件 | [docs/CONFIGURATION.md](docs/CONFIGURATION.md) |
+| 8088 后端 API | [docs/API_REFERENCE.md](docs/API_REFERENCE.md) |
+| 出问题怎么查 | [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) |
+| 完整文档地图 | [docs/REFERENCE.md](docs/REFERENCE.md) |
+
+## 给新手的一句话说明
+
+你不需要每台手机都手动设置。正式上线时，只要让主路由 DHCP 把“默认网关”下发为 Ubuntu 服务器 IP，或让 Ubuntu 接管 DHCP，设备连上 Wi-Fi 后就会自动走软路由。首次测试请只改一台设备，确认没问题再全家切换。
 
 ## 维护者入口
 
