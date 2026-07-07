@@ -1,0 +1,41 @@
+[Unit]
+Description=Home Gateway privacy-preserving traffic telemetry
+After=network-online.target nftables.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+Group=home-gateway
+EnvironmentFile=/etc/home-gateway-telemetry.env
+ExecStart=/usr/bin/python3 /opt/home-gateway/tools/telemetry_collector.py --interface ${HG_LAN_INTERFACE} --cidr ${HG_LAN_CIDR} --server-ip ${HG_LAN_IP}
+Restart=on-failure
+RestartSec=3
+UMask=0027
+Nice=8
+TasksMax=16
+MemoryMax=64M
+NoNewPrivileges=true
+CapabilityBoundingSet=CAP_NET_ADMIN CAP_NET_RAW
+AmbientCapabilities=CAP_NET_ADMIN CAP_NET_RAW
+PrivateTmp=true
+PrivateDevices=true
+ProtectHome=true
+ProtectSystem=strict
+ProtectClock=true
+ProtectControlGroups=true
+ProtectHostname=true
+ProtectKernelLogs=true
+ProtectKernelModules=true
+ProtectKernelTunables=true
+ReadWritePaths=/run/home-gateway /var/lib/home-gateway-telemetry
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX AF_NETLINK
+RestrictNamespaces=true
+RestrictRealtime=true
+RestrictSUIDSGID=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+SystemCallArchitectures=native
+
+[Install]
+WantedBy=multi-user.target

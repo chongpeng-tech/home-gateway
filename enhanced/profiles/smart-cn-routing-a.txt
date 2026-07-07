@@ -1,0 +1,45 @@
+default: proxy
+
+# AI 与生产力
+domain(domain:openai.com, domain:chatgpt.com, domain:oaistatic.com, domain:oaiusercontent.com)->proxy
+domain(domain:anthropic.com, domain:claude.ai, domain:perplexity.ai, domain:x.ai, domain:grok.com, domain:poe.com, domain:cohere.com)->proxy
+domain(domain:huggingface.co, domain:hf.co, domain:replicate.com, domain:midjourney.com)->proxy
+
+# 搜索、开发与云平台
+domain(domain:google.com, domain:googleapis.com, domain:gstatic.com, domain:googleusercontent.com, domain:googlevideo.com, domain:gmail.com, domain:googlemail.com, domain:ggpht.com)->proxy
+domain(domain:github.com, domain:githubusercontent.com, domain:githubassets.com, domain:githubcopilot.com)->proxy
+domain(domain:docker.com, domain:docker.io, domain:npmjs.com, domain:cloudflare.com, domain:workers.dev, domain:vercel.app)->proxy
+
+# 国际媒体、社交与协作
+domain(domain:youtube.com, domain:youtu.be, domain:ytimg.com, domain:netflix.com, domain:nflxvideo.net, domain:spotify.com, domain:scdn.co, domain:twitch.tv, domain:ttvnw.net)->proxy
+domain(domain:twitter.com, domain:x.com, domain:t.co, domain:twimg.com, domain:reddit.com, domain:redd.it, domain:redditstatic.com)->proxy
+domain(domain:telegram.org, domain:telegram.me, domain:t.me, domain:discord.com, domain:discord.gg, domain:discordapp.com)->proxy
+domain(domain:facebook.com, domain:fbcdn.net, domain:instagram.com, domain:cdninstagram.com, domain:whatsapp.com)->proxy
+domain(domain:notion.so, domain:notion.site, domain:slack.com, domain:zoom.us, domain:dropbox.com, domain:medium.com)->proxy
+domain(domain:wikipedia.org, domain:wikimedia.org, domain:archive.org, domain:fast.com, domain:speedtest.net)->proxy
+
+# 国内影音与内容平台
+domain(domain:bilibili.com, domain:biliapi.com, domain:bilicdn1.com, domain:bilivideo.com, domain:hdslb.com)->direct
+domain(domain:douyin.com, domain:douyincdn.com, domain:douyinpic.com, domain:snssdk.com, domain:byteimg.com, domain:bytedance.com, domain:ixigua.com)->direct
+domain(domain:iqiyi.com, domain:qiyi.com, domain:qiyipic.com, domain:youku.com, domain:tudou.com, domain:mgtv.com, domain:huya.com, domain:douyu.com)->direct
+domain(domain:kuaishou.com, domain:kwimgs.com, domain:ks-cdn.com, domain:toutiao.com, domain:toutiaocloud.com)->direct
+
+# 国内云盘、办公与开发
+domain(domain:baidu.com, domain:baidupcs.com, domain:baidubce.com, domain:bcebos.com, domain:bdstatic.com)->direct
+domain(domain:aliyun.com, domain:alicdn.com, domain:tencent.com, domain:tencent-cloud.net, domain:myqcloud.com, domain:huawei.com)->direct
+domain(domain:wps.cn, domain:kingsoft.com, domain:dingtalk.com, domain:feishu.cn, domain:gitee.com, domain:csdn.net, domain:cnki.net)->direct
+
+# 国内购物、生活与社交
+domain(domain:taobao.com, domain:tmall.com, domain:jd.com, domain:jdcloud.com, domain:360buyimg.com, domain:pinduoduo.com, domain:yangkeduo.com)->direct
+domain(domain:meituan.com, domain:dianping.com, domain:dpfile.com, domain:ele.me, domain:ctrip.com, domain:qunar.com, domain:12306.cn)->direct
+domain(domain:qq.com, domain:qpic.cn, domain:gtimg.com, domain:wechat.com, domain:weibo.com, domain:sinaimg.cn, domain:alipay.com, domain:tenpay.com)->direct
+domain(domain:xiaohongshu.com, domain:xhscdn.com, domain:zhihu.com, domain:zhimg.com, domain:netease.com, domain:163.com, domain:126.com)->direct
+domain(domain:amap.com, domain:autonavi.com, domain:mi.com, domain:miui.com, domain:oppo.com, domain:vivo.com.cn, domain:vmall.com)->direct
+domain(domain:cctv.com, domain:cctvpic.com)->direct
+
+# 通用兜底：中国大陆域名/IP 直连，其余流量由 default: proxy 接管。
+domain(geosite:category-scholar-!cn, geosite:category-scholar-cn)->direct
+domain(geosite:geolocation-!cn, geosite:google)->proxy
+domain(geosite:cn)->direct
+ip(geoip:hk, geoip:mo)->proxy
+ip(geoip:private, geoip:cn)->direct

@@ -1,0 +1,6321 @@
+{
+  "generated_at": "2026-07-05T17:30:53.304640+00:00",
+  "duration_seconds": 0.693,
+  "summary": {
+    "tailscale": {
+      "passed": 300,
+      "total": 300
+    },
+    "adguard": {
+      "passed": 300,
+      "total": 300
+    },
+    "telemetry": {
+      "passed": 300,
+      "total": 300
+    }
+  },
+  "failures": [],
+  "results": [
+    {
+      "round": 1,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 1",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 2,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 2",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 3,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 3",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 4,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 4",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 5,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 5",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 6,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 6",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 7,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 7",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 8,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 8",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 9,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 9",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 10,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 10",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 11,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 11",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 12,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 12",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 13,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 13",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 14,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 14",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 15,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 15",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 16,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 16",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 17,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 17",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 18,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 18",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 19,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 19",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 20,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 20",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 21,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 21",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 22,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 22",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 23,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 23",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 24,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 24",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 25,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 25",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 26,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 26",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 27,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 27",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 28,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 28",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 29,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 29",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 30,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 30",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 31,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 31",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 32,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 32",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 33,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 33",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 34,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 34",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 35,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 35",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 36,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 36",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 37,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 37",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 38,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 38",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 39,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 39",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 40,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 40",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 41,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 41",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 42,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 42",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 43,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 43",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 44,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 44",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 45,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 45",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 46,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 46",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 47,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 47",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 48,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 48",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 49,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 49",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 50,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 50",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 51,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 51",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 52,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 52",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 53,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 53",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 54,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 54",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 55,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 55",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 56,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 56",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 57,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 57",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 58,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 58",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 59,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 59",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 60,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 60",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 61,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 61",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 62,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 62",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 63,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 63",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 64,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 64",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 65,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 65",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 66,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 66",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 67,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 67",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 68,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 68",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 69,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 69",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 70,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 70",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 71,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 71",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 72,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 72",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 73,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 73",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 74,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 74",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 75,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 75",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 76,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 76",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 77,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 77",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 78,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 78",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 79,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 79",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 80,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 80",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 81,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 81",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 82,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 82",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 83,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 83",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 84,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 84",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 85,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 85",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 86,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 86",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 87,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 87",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 88,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 88",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 89,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 89",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 90,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 90",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 91,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 91",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 92,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 92",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 93,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 93",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 94,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 94",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 95,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 95",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 96,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 96",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 97,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 97",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 98,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 98",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 99,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 99",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 100,
+      "track": "tailscale",
+      "check": "normalize valid daemon status 100",
+      "status": "passed",
+      "evidence": "status, route, expiry, privacy"
+    },
+    {
+      "round": 101,
+      "track": "tailscale",
+      "check": "reject invalid private address 1",
+      "status": "passed",
+      "evidence": "'host-0.example'"
+    },
+    {
+      "round": 102,
+      "track": "tailscale",
+      "check": "reject invalid private address 2",
+      "status": "passed",
+      "evidence": "'host-1.example'"
+    },
+    {
+      "round": 103,
+      "track": "tailscale",
+      "check": "reject invalid private address 3",
+      "status": "passed",
+      "evidence": "'host-2.example'"
+    },
+    {
+      "round": 104,
+      "track": "tailscale",
+      "check": "reject invalid private address 4",
+      "status": "passed",
+      "evidence": "'host-3.example'"
+    },
+    {
+      "round": 105,
+      "track": "tailscale",
+      "check": "reject invalid private address 5",
+      "status": "passed",
+      "evidence": "'host-4.example'"
+    },
+    {
+      "round": 106,
+      "track": "tailscale",
+      "check": "reject invalid private address 6",
+      "status": "passed",
+      "evidence": "'host-5.example'"
+    },
+    {
+      "round": 107,
+      "track": "tailscale",
+      "check": "reject invalid private address 7",
+      "status": "passed",
+      "evidence": "'host-6.example'"
+    },
+    {
+      "round": 108,
+      "track": "tailscale",
+      "check": "reject invalid private address 8",
+      "status": "passed",
+      "evidence": "'host-7.example'"
+    },
+    {
+      "round": 109,
+      "track": "tailscale",
+      "check": "reject invalid private address 9",
+      "status": "passed",
+      "evidence": "'host-8.example'"
+    },
+    {
+      "round": 110,
+      "track": "tailscale",
+      "check": "reject invalid private address 10",
+      "status": "passed",
+      "evidence": "'host-9.example'"
+    },
+    {
+      "round": 111,
+      "track": "tailscale",
+      "check": "reject invalid private address 11",
+      "status": "passed",
+      "evidence": "'host-10.example'"
+    },
+    {
+      "round": 112,
+      "track": "tailscale",
+      "check": "reject invalid private address 12",
+      "status": "passed",
+      "evidence": "'host-11.example'"
+    },
+    {
+      "round": 113,
+      "track": "tailscale",
+      "check": "reject invalid private address 13",
+      "status": "passed",
+      "evidence": "'host-12.example'"
+    },
+    {
+      "round": 114,
+      "track": "tailscale",
+      "check": "reject invalid private address 14",
+      "status": "passed",
+      "evidence": "'host-13.example'"
+    },
+    {
+      "round": 115,
+      "track": "tailscale",
+      "check": "reject invalid private address 15",
+      "status": "passed",
+      "evidence": "'host-14.example'"
+    },
+    {
+      "round": 116,
+      "track": "tailscale",
+      "check": "reject invalid private address 16",
+      "status": "passed",
+      "evidence": "'host-15.example'"
+    },
+    {
+      "round": 117,
+      "track": "tailscale",
+      "check": "reject invalid private address 17",
+      "status": "passed",
+      "evidence": "'host-16.example'"
+    },
+    {
+      "round": 118,
+      "track": "tailscale",
+      "check": "reject invalid private address 18",
+      "status": "passed",
+      "evidence": "'host-17.example'"
+    },
+    {
+      "round": 119,
+      "track": "tailscale",
+      "check": "reject invalid private address 19",
+      "status": "passed",
+      "evidence": "'host-18.example'"
+    },
+    {
+      "round": 120,
+      "track": "tailscale",
+      "check": "reject invalid private address 20",
+      "status": "passed",
+      "evidence": "'host-19.example'"
+    },
+    {
+      "round": 121,
+      "track": "tailscale",
+      "check": "reject invalid private address 21",
+      "status": "passed",
+      "evidence": "'999.64.0.0'"
+    },
+    {
+      "round": 122,
+      "track": "tailscale",
+      "check": "reject invalid private address 22",
+      "status": "passed",
+      "evidence": "'999.64.0.1'"
+    },
+    {
+      "round": 123,
+      "track": "tailscale",
+      "check": "reject invalid private address 23",
+      "status": "passed",
+      "evidence": "'999.64.0.2'"
+    },
+    {
+      "round": 124,
+      "track": "tailscale",
+      "check": "reject invalid private address 24",
+      "status": "passed",
+      "evidence": "'999.64.0.3'"
+    },
+    {
+      "round": 125,
+      "track": "tailscale",
+      "check": "reject invalid private address 25",
+      "status": "passed",
+      "evidence": "'999.64.0.4'"
+    },
+    {
+      "round": 126,
+      "track": "tailscale",
+      "check": "reject invalid private address 26",
+      "status": "passed",
+      "evidence": "'999.64.0.5'"
+    },
+    {
+      "round": 127,
+      "track": "tailscale",
+      "check": "reject invalid private address 27",
+      "status": "passed",
+      "evidence": "'999.64.0.6'"
+    },
+    {
+      "round": 128,
+      "track": "tailscale",
+      "check": "reject invalid private address 28",
+      "status": "passed",
+      "evidence": "'999.64.0.7'"
+    },
+    {
+      "round": 129,
+      "track": "tailscale",
+      "check": "reject invalid private address 29",
+      "status": "passed",
+      "evidence": "'999.64.0.8'"
+    },
+    {
+      "round": 130,
+      "track": "tailscale",
+      "check": "reject invalid private address 30",
+      "status": "passed",
+      "evidence": "'999.64.0.9'"
+    },
+    {
+      "round": 131,
+      "track": "tailscale",
+      "check": "reject invalid private address 31",
+      "status": "passed",
+      "evidence": "'999.64.0.10'"
+    },
+    {
+      "round": 132,
+      "track": "tailscale",
+      "check": "reject invalid private address 32",
+      "status": "passed",
+      "evidence": "'999.64.0.11'"
+    },
+    {
+      "round": 133,
+      "track": "tailscale",
+      "check": "reject invalid private address 33",
+      "status": "passed",
+      "evidence": "'999.64.0.12'"
+    },
+    {
+      "round": 134,
+      "track": "tailscale",
+      "check": "reject invalid private address 34",
+      "status": "passed",
+      "evidence": "'999.64.0.13'"
+    },
+    {
+      "round": 135,
+      "track": "tailscale",
+      "check": "reject invalid private address 35",
+      "status": "passed",
+      "evidence": "'999.64.0.14'"
+    },
+    {
+      "round": 136,
+      "track": "tailscale",
+      "check": "reject invalid private address 36",
+      "status": "passed",
+      "evidence": "'999.64.0.15'"
+    },
+    {
+      "round": 137,
+      "track": "tailscale",
+      "check": "reject invalid private address 37",
+      "status": "passed",
+      "evidence": "'999.64.0.16'"
+    },
+    {
+      "round": 138,
+      "track": "tailscale",
+      "check": "reject invalid private address 38",
+      "status": "passed",
+      "evidence": "'999.64.0.17'"
+    },
+    {
+      "round": 139,
+      "track": "tailscale",
+      "check": "reject invalid private address 39",
+      "status": "passed",
+      "evidence": "'999.64.0.18'"
+    },
+    {
+      "round": 140,
+      "track": "tailscale",
+      "check": "reject invalid private address 40",
+      "status": "passed",
+      "evidence": "'999.64.0.19'"
+    },
+    {
+      "round": 141,
+      "track": "tailscale",
+      "check": "reject invalid private address 41",
+      "status": "passed",
+      "evidence": "'100.64.0.0/32'"
+    },
+    {
+      "round": 142,
+      "track": "tailscale",
+      "check": "reject invalid private address 42",
+      "status": "passed",
+      "evidence": "'100.64.0.1/32'"
+    },
+    {
+      "round": 143,
+      "track": "tailscale",
+      "check": "reject invalid private address 43",
+      "status": "passed",
+      "evidence": "'100.64.0.2/32'"
+    },
+    {
+      "round": 144,
+      "track": "tailscale",
+      "check": "reject invalid private address 44",
+      "status": "passed",
+      "evidence": "'100.64.0.3/32'"
+    },
+    {
+      "round": 145,
+      "track": "tailscale",
+      "check": "reject invalid private address 45",
+      "status": "passed",
+      "evidence": "'100.64.0.4/32'"
+    },
+    {
+      "round": 146,
+      "track": "tailscale",
+      "check": "reject invalid private address 46",
+      "status": "passed",
+      "evidence": "'100.64.0.5/32'"
+    },
+    {
+      "round": 147,
+      "track": "tailscale",
+      "check": "reject invalid private address 47",
+      "status": "passed",
+      "evidence": "'100.64.0.6/32'"
+    },
+    {
+      "round": 148,
+      "track": "tailscale",
+      "check": "reject invalid private address 48",
+      "status": "passed",
+      "evidence": "'100.64.0.7/32'"
+    },
+    {
+      "round": 149,
+      "track": "tailscale",
+      "check": "reject invalid private address 49",
+      "status": "passed",
+      "evidence": "'100.64.0.8/32'"
+    },
+    {
+      "round": 150,
+      "track": "tailscale",
+      "check": "reject invalid private address 50",
+      "status": "passed",
+      "evidence": "'100.64.0.9/32'"
+    },
+    {
+      "round": 151,
+      "track": "tailscale",
+      "check": "reject invalid private address 51",
+      "status": "passed",
+      "evidence": "'fd7a:115c:a1e0::0'"
+    },
+    {
+      "round": 152,
+      "track": "tailscale",
+      "check": "reject invalid private address 52",
+      "status": "passed",
+      "evidence": "'fd7a:115c:a1e0::1'"
+    },
+    {
+      "round": 153,
+      "track": "tailscale",
+      "check": "reject invalid private address 53",
+      "status": "passed",
+      "evidence": "'fd7a:115c:a1e0::2'"
+    },
+    {
+      "round": 154,
+      "track": "tailscale",
+      "check": "reject invalid private address 54",
+      "status": "passed",
+      "evidence": "'fd7a:115c:a1e0::3'"
+    },
+    {
+      "round": 155,
+      "track": "tailscale",
+      "check": "reject invalid private address 55",
+      "status": "passed",
+      "evidence": "'fd7a:115c:a1e0::4'"
+    },
+    {
+      "round": 156,
+      "track": "tailscale",
+      "check": "reject invalid private address 56",
+      "status": "passed",
+      "evidence": "'fd7a:115c:a1e0::5'"
+    },
+    {
+      "round": 157,
+      "track": "tailscale",
+      "check": "reject invalid private address 57",
+      "status": "passed",
+      "evidence": "'fd7a:115c:a1e0::6'"
+    },
+    {
+      "round": 158,
+      "track": "tailscale",
+      "check": "reject invalid private address 58",
+      "status": "passed",
+      "evidence": "'fd7a:115c:a1e0::7'"
+    },
+    {
+      "round": 159,
+      "track": "tailscale",
+      "check": "reject invalid private address 59",
+      "status": "passed",
+      "evidence": "'fd7a:115c:a1e0::8'"
+    },
+    {
+      "round": 160,
+      "track": "tailscale",
+      "check": "reject invalid private address 60",
+      "status": "passed",
+      "evidence": "'fd7a:115c:a1e0::9'"
+    },
+    {
+      "round": 161,
+      "track": "tailscale",
+      "check": "reject invalid private address 61",
+      "status": "passed",
+      "evidence": "''"
+    },
+    {
+      "round": 162,
+      "track": "tailscale",
+      "check": "reject invalid private address 62",
+      "status": "passed",
+      "evidence": "'null'"
+    },
+    {
+      "round": 163,
+      "track": "tailscale",
+      "check": "reject invalid private address 63",
+      "status": "passed",
+      "evidence": "'127.0.0.1:80'"
+    },
+    {
+      "round": 164,
+      "track": "tailscale",
+      "check": "reject invalid private address 64",
+      "status": "passed",
+      "evidence": "'100.64.0.-1'"
+    },
+    {
+      "round": 165,
+      "track": "tailscale",
+      "check": "reject invalid private address 65",
+      "status": "passed",
+      "evidence": "'100.64.0.256'"
+    },
+    {
+      "round": 166,
+      "track": "tailscale",
+      "check": "reject invalid private address 66",
+      "status": "passed",
+      "evidence": "''"
+    },
+    {
+      "round": 167,
+      "track": "tailscale",
+      "check": "reject invalid private address 67",
+      "status": "passed",
+      "evidence": "'null'"
+    },
+    {
+      "round": 168,
+      "track": "tailscale",
+      "check": "reject invalid private address 68",
+      "status": "passed",
+      "evidence": "'127.0.0.1:80'"
+    },
+    {
+      "round": 169,
+      "track": "tailscale",
+      "check": "reject invalid private address 69",
+      "status": "passed",
+      "evidence": "'100.64.0.-1'"
+    },
+    {
+      "round": 170,
+      "track": "tailscale",
+      "check": "reject invalid private address 70",
+      "status": "passed",
+      "evidence": "'100.64.0.256'"
+    },
+    {
+      "round": 171,
+      "track": "tailscale",
+      "check": "handle daemon command failure 1",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 172,
+      "track": "tailscale",
+      "check": "handle daemon command failure 2",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 173,
+      "track": "tailscale",
+      "check": "handle daemon command failure 3",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 174,
+      "track": "tailscale",
+      "check": "handle daemon command failure 4",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 175,
+      "track": "tailscale",
+      "check": "handle daemon command failure 5",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 176,
+      "track": "tailscale",
+      "check": "handle daemon command failure 6",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 177,
+      "track": "tailscale",
+      "check": "handle daemon command failure 7",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 178,
+      "track": "tailscale",
+      "check": "handle daemon command failure 8",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 179,
+      "track": "tailscale",
+      "check": "handle daemon command failure 9",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 180,
+      "track": "tailscale",
+      "check": "handle daemon command failure 10",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 181,
+      "track": "tailscale",
+      "check": "handle daemon command failure 11",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 182,
+      "track": "tailscale",
+      "check": "handle daemon command failure 12",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 183,
+      "track": "tailscale",
+      "check": "handle daemon command failure 13",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 184,
+      "track": "tailscale",
+      "check": "handle daemon command failure 14",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 185,
+      "track": "tailscale",
+      "check": "handle daemon command failure 15",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 186,
+      "track": "tailscale",
+      "check": "handle daemon command failure 16",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 187,
+      "track": "tailscale",
+      "check": "handle daemon command failure 17",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 188,
+      "track": "tailscale",
+      "check": "handle daemon command failure 18",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 189,
+      "track": "tailscale",
+      "check": "handle daemon command failure 19",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 190,
+      "track": "tailscale",
+      "check": "handle daemon command failure 20",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 191,
+      "track": "tailscale",
+      "check": "handle daemon command failure 21",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 192,
+      "track": "tailscale",
+      "check": "handle daemon command failure 22",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 193,
+      "track": "tailscale",
+      "check": "handle daemon command failure 23",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 194,
+      "track": "tailscale",
+      "check": "handle daemon command failure 24",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 195,
+      "track": "tailscale",
+      "check": "handle daemon command failure 25",
+      "status": "passed",
+      "evidence": "distinguish install from login"
+    },
+    {
+      "round": 196,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 1",
+      "status": "passed",
+      "evidence": "''"
+    },
+    {
+      "round": 197,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 2",
+      "status": "passed",
+      "evidence": "'{'"
+    },
+    {
+      "round": 198,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 3",
+      "status": "passed",
+      "evidence": "'[]'"
+    },
+    {
+      "round": 199,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 4",
+      "status": "passed",
+      "evidence": "'null'"
+    },
+    {
+      "round": 200,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 5",
+      "status": "passed",
+      "evidence": "'true'"
+    },
+    {
+      "round": 201,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 6",
+      "status": "passed",
+      "evidence": "''"
+    },
+    {
+      "round": 202,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 7",
+      "status": "passed",
+      "evidence": "'{'"
+    },
+    {
+      "round": 203,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 8",
+      "status": "passed",
+      "evidence": "'[]'"
+    },
+    {
+      "round": 204,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 9",
+      "status": "passed",
+      "evidence": "'null'"
+    },
+    {
+      "round": 205,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 10",
+      "status": "passed",
+      "evidence": "'true'"
+    },
+    {
+      "round": 206,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 11",
+      "status": "passed",
+      "evidence": "''"
+    },
+    {
+      "round": 207,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 12",
+      "status": "passed",
+      "evidence": "'{'"
+    },
+    {
+      "round": 208,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 13",
+      "status": "passed",
+      "evidence": "'[]'"
+    },
+    {
+      "round": 209,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 14",
+      "status": "passed",
+      "evidence": "'null'"
+    },
+    {
+      "round": 210,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 15",
+      "status": "passed",
+      "evidence": "'true'"
+    },
+    {
+      "round": 211,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 16",
+      "status": "passed",
+      "evidence": "''"
+    },
+    {
+      "round": 212,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 17",
+      "status": "passed",
+      "evidence": "'{'"
+    },
+    {
+      "round": 213,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 18",
+      "status": "passed",
+      "evidence": "'[]'"
+    },
+    {
+      "round": 214,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 19",
+      "status": "passed",
+      "evidence": "'null'"
+    },
+    {
+      "round": 215,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 20",
+      "status": "passed",
+      "evidence": "'true'"
+    },
+    {
+      "round": 216,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 21",
+      "status": "passed",
+      "evidence": "''"
+    },
+    {
+      "round": 217,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 22",
+      "status": "passed",
+      "evidence": "'{'"
+    },
+    {
+      "round": 218,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 23",
+      "status": "passed",
+      "evidence": "'[]'"
+    },
+    {
+      "round": 219,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 24",
+      "status": "passed",
+      "evidence": "'null'"
+    },
+    {
+      "round": 220,
+      "track": "tailscale",
+      "check": "handle malformed daemon JSON 25",
+      "status": "passed",
+      "evidence": "'true'"
+    },
+    {
+      "round": 221,
+      "track": "tailscale",
+      "check": "require exact subnet approval 1",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.1.0/24']"
+    },
+    {
+      "round": 222,
+      "track": "tailscale",
+      "check": "require exact subnet approval 2",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.3.0/24']"
+    },
+    {
+      "round": 223,
+      "track": "tailscale",
+      "check": "require exact subnet approval 3",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.4.0/24']"
+    },
+    {
+      "round": 224,
+      "track": "tailscale",
+      "check": "require exact subnet approval 4",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.1.0/24']"
+    },
+    {
+      "round": 225,
+      "track": "tailscale",
+      "check": "require exact subnet approval 5",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.6.0/24']"
+    },
+    {
+      "round": 226,
+      "track": "tailscale",
+      "check": "require exact subnet approval 6",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.7.0/24']"
+    },
+    {
+      "round": 227,
+      "track": "tailscale",
+      "check": "require exact subnet approval 7",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.1.0/24']"
+    },
+    {
+      "round": 228,
+      "track": "tailscale",
+      "check": "require exact subnet approval 8",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.9.0/24']"
+    },
+    {
+      "round": 229,
+      "track": "tailscale",
+      "check": "require exact subnet approval 9",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.10.0/24']"
+    },
+    {
+      "round": 230,
+      "track": "tailscale",
+      "check": "require exact subnet approval 10",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.1.0/24']"
+    },
+    {
+      "round": 231,
+      "track": "tailscale",
+      "check": "require exact subnet approval 11",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.12.0/24']"
+    },
+    {
+      "round": 232,
+      "track": "tailscale",
+      "check": "require exact subnet approval 12",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.13.0/24']"
+    },
+    {
+      "round": 233,
+      "track": "tailscale",
+      "check": "require exact subnet approval 13",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.1.0/24']"
+    },
+    {
+      "round": 234,
+      "track": "tailscale",
+      "check": "require exact subnet approval 14",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.15.0/24']"
+    },
+    {
+      "round": 235,
+      "track": "tailscale",
+      "check": "require exact subnet approval 15",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.16.0/24']"
+    },
+    {
+      "round": 236,
+      "track": "tailscale",
+      "check": "require exact subnet approval 16",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.1.0/24']"
+    },
+    {
+      "round": 237,
+      "track": "tailscale",
+      "check": "require exact subnet approval 17",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.18.0/24']"
+    },
+    {
+      "round": 238,
+      "track": "tailscale",
+      "check": "require exact subnet approval 18",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.19.0/24']"
+    },
+    {
+      "round": 239,
+      "track": "tailscale",
+      "check": "require exact subnet approval 19",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.1.0/24']"
+    },
+    {
+      "round": 240,
+      "track": "tailscale",
+      "check": "require exact subnet approval 20",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.21.0/24']"
+    },
+    {
+      "round": 241,
+      "track": "tailscale",
+      "check": "require exact subnet approval 21",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.22.0/24']"
+    },
+    {
+      "round": 242,
+      "track": "tailscale",
+      "check": "require exact subnet approval 22",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.1.0/24']"
+    },
+    {
+      "round": 243,
+      "track": "tailscale",
+      "check": "require exact subnet approval 23",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.24.0/24']"
+    },
+    {
+      "round": 244,
+      "track": "tailscale",
+      "check": "require exact subnet approval 24",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.25.0/24']"
+    },
+    {
+      "round": 245,
+      "track": "tailscale",
+      "check": "require exact subnet approval 25",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.1.0/24']"
+    },
+    {
+      "round": 246,
+      "track": "tailscale",
+      "check": "require exact subnet approval 26",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.27.0/24']"
+    },
+    {
+      "round": 247,
+      "track": "tailscale",
+      "check": "require exact subnet approval 27",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.28.0/24']"
+    },
+    {
+      "round": 248,
+      "track": "tailscale",
+      "check": "require exact subnet approval 28",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.1.0/24']"
+    },
+    {
+      "round": 249,
+      "track": "tailscale",
+      "check": "require exact subnet approval 29",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.30.0/24']"
+    },
+    {
+      "round": 250,
+      "track": "tailscale",
+      "check": "require exact subnet approval 30",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.31.0/24']"
+    },
+    {
+      "round": 251,
+      "track": "tailscale",
+      "check": "require exact subnet approval 31",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.1.0/24']"
+    },
+    {
+      "round": 252,
+      "track": "tailscale",
+      "check": "require exact subnet approval 32",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.33.0/24']"
+    },
+    {
+      "round": 253,
+      "track": "tailscale",
+      "check": "require exact subnet approval 33",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.34.0/24']"
+    },
+    {
+      "round": 254,
+      "track": "tailscale",
+      "check": "require exact subnet approval 34",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.1.0/24']"
+    },
+    {
+      "round": 255,
+      "track": "tailscale",
+      "check": "require exact subnet approval 35",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.36.0/24']"
+    },
+    {
+      "round": 256,
+      "track": "tailscale",
+      "check": "require exact subnet approval 36",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.37.0/24']"
+    },
+    {
+      "round": 257,
+      "track": "tailscale",
+      "check": "require exact subnet approval 37",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.1.0/24']"
+    },
+    {
+      "round": 258,
+      "track": "tailscale",
+      "check": "require exact subnet approval 38",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.39.0/24']"
+    },
+    {
+      "round": 259,
+      "track": "tailscale",
+      "check": "require exact subnet approval 39",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.40.0/24']"
+    },
+    {
+      "round": 260,
+      "track": "tailscale",
+      "check": "require exact subnet approval 40",
+      "status": "passed",
+      "evidence": "['100.64.0.1/32', '192.168.1.0/24']"
+    },
+    {
+      "round": 261,
+      "track": "tailscale",
+      "check": "parse key expiry safely 1",
+      "status": "passed",
+      "evidence": "'2026-07-06T05:32:52Z'"
+    },
+    {
+      "round": 262,
+      "track": "tailscale",
+      "check": "parse key expiry safely 2",
+      "status": "passed",
+      "evidence": "'2026-07-06T05:32:53Z'"
+    },
+    {
+      "round": 263,
+      "track": "tailscale",
+      "check": "parse key expiry safely 3",
+      "status": "passed",
+      "evidence": "'2026-07-06T05:32:54Z'"
+    },
+    {
+      "round": 264,
+      "track": "tailscale",
+      "check": "parse key expiry safely 4",
+      "status": "passed",
+      "evidence": "'2026-07-06T05:32:55Z'"
+    },
+    {
+      "round": 265,
+      "track": "tailscale",
+      "check": "parse key expiry safely 5",
+      "status": "passed",
+      "evidence": "'2026-07-06T05:32:56Z'"
+    },
+    {
+      "round": 266,
+      "track": "tailscale",
+      "check": "parse key expiry safely 6",
+      "status": "passed",
+      "evidence": "'2026-07-06T05:32:57Z'"
+    },
+    {
+      "round": 267,
+      "track": "tailscale",
+      "check": "parse key expiry safely 7",
+      "status": "passed",
+      "evidence": "'2026-07-06T05:32:58Z'"
+    },
+    {
+      "round": 268,
+      "track": "tailscale",
+      "check": "parse key expiry safely 8",
+      "status": "passed",
+      "evidence": "'2026-07-06T05:32:59Z'"
+    },
+    {
+      "round": 269,
+      "track": "tailscale",
+      "check": "parse key expiry safely 9",
+      "status": "passed",
+      "evidence": "'2026-07-06T05:33:00Z'"
+    },
+    {
+      "round": 270,
+      "track": "tailscale",
+      "check": "parse key expiry safely 10",
+      "status": "passed",
+      "evidence": "'2026-07-06T05:33:01Z'"
+    },
+    {
+      "round": 271,
+      "track": "tailscale",
+      "check": "parse key expiry safely 11",
+      "status": "passed",
+      "evidence": "'2026-07-06T05:33:02Z'"
+    },
+    {
+      "round": 272,
+      "track": "tailscale",
+      "check": "parse key expiry safely 12",
+      "status": "passed",
+      "evidence": "'2026-07-06T05:33:03Z'"
+    },
+    {
+      "round": 273,
+      "track": "tailscale",
+      "check": "parse key expiry safely 13",
+      "status": "passed",
+      "evidence": "'2026-07-06T05:33:04Z'"
+    },
+    {
+      "round": 274,
+      "track": "tailscale",
+      "check": "parse key expiry safely 14",
+      "status": "passed",
+      "evidence": "'2026-07-06T05:33:05Z'"
+    },
+    {
+      "round": 275,
+      "track": "tailscale",
+      "check": "parse key expiry safely 15",
+      "status": "passed",
+      "evidence": "'2026-07-06T05:33:06Z'"
+    },
+    {
+      "round": 276,
+      "track": "tailscale",
+      "check": "parse key expiry safely 16",
+      "status": "passed",
+      "evidence": "'2026-07-06T05:33:07Z'"
+    },
+    {
+      "round": 277,
+      "track": "tailscale",
+      "check": "parse key expiry safely 17",
+      "status": "passed",
+      "evidence": "'2026-07-06T05:33:08Z'"
+    },
+    {
+      "round": 278,
+      "track": "tailscale",
+      "check": "parse key expiry safely 18",
+      "status": "passed",
+      "evidence": "'2026-07-06T05:33:09Z'"
+    },
+    {
+      "round": 279,
+      "track": "tailscale",
+      "check": "parse key expiry safely 19",
+      "status": "passed",
+      "evidence": "'2026-07-06T05:33:10Z'"
+    },
+    {
+      "round": 280,
+      "track": "tailscale",
+      "check": "parse key expiry safely 20",
+      "status": "passed",
+      "evidence": "'2026-07-06T05:33:11Z'"
+    },
+    {
+      "round": 281,
+      "track": "tailscale",
+      "check": "parse key expiry safely 21",
+      "status": "passed",
+      "evidence": "''"
+    },
+    {
+      "round": 282,
+      "track": "tailscale",
+      "check": "parse key expiry safely 22",
+      "status": "passed",
+      "evidence": "'bad'"
+    },
+    {
+      "round": 283,
+      "track": "tailscale",
+      "check": "parse key expiry safely 23",
+      "status": "passed",
+      "evidence": "'2026-99-99'"
+    },
+    {
+      "round": 284,
+      "track": "tailscale",
+      "check": "parse key expiry safely 24",
+      "status": "passed",
+      "evidence": "None"
+    },
+    {
+      "round": 285,
+      "track": "tailscale",
+      "check": "parse key expiry safely 25",
+      "status": "passed",
+      "evidence": "1"
+    },
+    {
+      "round": 286,
+      "track": "tailscale",
+      "check": "parse key expiry safely 26",
+      "status": "passed",
+      "evidence": "''"
+    },
+    {
+      "round": 287,
+      "track": "tailscale",
+      "check": "parse key expiry safely 27",
+      "status": "passed",
+      "evidence": "'bad'"
+    },
+    {
+      "round": 288,
+      "track": "tailscale",
+      "check": "parse key expiry safely 28",
+      "status": "passed",
+      "evidence": "'2026-99-99'"
+    },
+    {
+      "round": 289,
+      "track": "tailscale",
+      "check": "parse key expiry safely 29",
+      "status": "passed",
+      "evidence": "None"
+    },
+    {
+      "round": 290,
+      "track": "tailscale",
+      "check": "parse key expiry safely 30",
+      "status": "passed",
+      "evidence": "1"
+    },
+    {
+      "round": 291,
+      "track": "tailscale",
+      "check": "parse key expiry safely 31",
+      "status": "passed",
+      "evidence": "''"
+    },
+    {
+      "round": 292,
+      "track": "tailscale",
+      "check": "parse key expiry safely 32",
+      "status": "passed",
+      "evidence": "'bad'"
+    },
+    {
+      "round": 293,
+      "track": "tailscale",
+      "check": "parse key expiry safely 33",
+      "status": "passed",
+      "evidence": "'2026-99-99'"
+    },
+    {
+      "round": 294,
+      "track": "tailscale",
+      "check": "parse key expiry safely 34",
+      "status": "passed",
+      "evidence": "None"
+    },
+    {
+      "round": 295,
+      "track": "tailscale",
+      "check": "parse key expiry safely 35",
+      "status": "passed",
+      "evidence": "1"
+    },
+    {
+      "round": 296,
+      "track": "tailscale",
+      "check": "parse key expiry safely 36",
+      "status": "passed",
+      "evidence": "''"
+    },
+    {
+      "round": 297,
+      "track": "tailscale",
+      "check": "parse key expiry safely 37",
+      "status": "passed",
+      "evidence": "'bad'"
+    },
+    {
+      "round": 298,
+      "track": "tailscale",
+      "check": "parse key expiry safely 38",
+      "status": "passed",
+      "evidence": "'2026-99-99'"
+    },
+    {
+      "round": 299,
+      "track": "tailscale",
+      "check": "parse key expiry safely 39",
+      "status": "passed",
+      "evidence": "None"
+    },
+    {
+      "round": 300,
+      "track": "tailscale",
+      "check": "parse key expiry safely 40",
+      "status": "passed",
+      "evidence": "1"
+    },
+    {
+      "round": 1,
+      "track": "adguard",
+      "check": "normalize production statistics 1",
+      "status": "passed",
+      "evidence": "queries=0, blocked=0"
+    },
+    {
+      "round": 2,
+      "track": "adguard",
+      "check": "normalize production statistics 2",
+      "status": "passed",
+      "evidence": "queries=97, blocked=11"
+    },
+    {
+      "round": 3,
+      "track": "adguard",
+      "check": "normalize production statistics 3",
+      "status": "passed",
+      "evidence": "queries=194, blocked=22"
+    },
+    {
+      "round": 4,
+      "track": "adguard",
+      "check": "normalize production statistics 4",
+      "status": "passed",
+      "evidence": "queries=291, blocked=33"
+    },
+    {
+      "round": 5,
+      "track": "adguard",
+      "check": "normalize production statistics 5",
+      "status": "passed",
+      "evidence": "queries=388, blocked=44"
+    },
+    {
+      "round": 6,
+      "track": "adguard",
+      "check": "normalize production statistics 6",
+      "status": "passed",
+      "evidence": "queries=485, blocked=55"
+    },
+    {
+      "round": 7,
+      "track": "adguard",
+      "check": "normalize production statistics 7",
+      "status": "passed",
+      "evidence": "queries=582, blocked=66"
+    },
+    {
+      "round": 8,
+      "track": "adguard",
+      "check": "normalize production statistics 8",
+      "status": "passed",
+      "evidence": "queries=679, blocked=77"
+    },
+    {
+      "round": 9,
+      "track": "adguard",
+      "check": "normalize production statistics 9",
+      "status": "passed",
+      "evidence": "queries=776, blocked=88"
+    },
+    {
+      "round": 10,
+      "track": "adguard",
+      "check": "normalize production statistics 10",
+      "status": "passed",
+      "evidence": "queries=873, blocked=99"
+    },
+    {
+      "round": 11,
+      "track": "adguard",
+      "check": "normalize production statistics 11",
+      "status": "passed",
+      "evidence": "queries=970, blocked=110"
+    },
+    {
+      "round": 12,
+      "track": "adguard",
+      "check": "normalize production statistics 12",
+      "status": "passed",
+      "evidence": "queries=1067, blocked=121"
+    },
+    {
+      "round": 13,
+      "track": "adguard",
+      "check": "normalize production statistics 13",
+      "status": "passed",
+      "evidence": "queries=1164, blocked=132"
+    },
+    {
+      "round": 14,
+      "track": "adguard",
+      "check": "normalize production statistics 14",
+      "status": "passed",
+      "evidence": "queries=1261, blocked=143"
+    },
+    {
+      "round": 15,
+      "track": "adguard",
+      "check": "normalize production statistics 15",
+      "status": "passed",
+      "evidence": "queries=1358, blocked=154"
+    },
+    {
+      "round": 16,
+      "track": "adguard",
+      "check": "normalize production statistics 16",
+      "status": "passed",
+      "evidence": "queries=1455, blocked=165"
+    },
+    {
+      "round": 17,
+      "track": "adguard",
+      "check": "normalize production statistics 17",
+      "status": "passed",
+      "evidence": "queries=1552, blocked=176"
+    },
+    {
+      "round": 18,
+      "track": "adguard",
+      "check": "normalize production statistics 18",
+      "status": "passed",
+      "evidence": "queries=1649, blocked=187"
+    },
+    {
+      "round": 19,
+      "track": "adguard",
+      "check": "normalize production statistics 19",
+      "status": "passed",
+      "evidence": "queries=1746, blocked=198"
+    },
+    {
+      "round": 20,
+      "track": "adguard",
+      "check": "normalize production statistics 20",
+      "status": "passed",
+      "evidence": "queries=1843, blocked=209"
+    },
+    {
+      "round": 21,
+      "track": "adguard",
+      "check": "normalize production statistics 21",
+      "status": "passed",
+      "evidence": "queries=1940, blocked=220"
+    },
+    {
+      "round": 22,
+      "track": "adguard",
+      "check": "normalize production statistics 22",
+      "status": "passed",
+      "evidence": "queries=2037, blocked=231"
+    },
+    {
+      "round": 23,
+      "track": "adguard",
+      "check": "normalize production statistics 23",
+      "status": "passed",
+      "evidence": "queries=2134, blocked=242"
+    },
+    {
+      "round": 24,
+      "track": "adguard",
+      "check": "normalize production statistics 24",
+      "status": "passed",
+      "evidence": "queries=2231, blocked=253"
+    },
+    {
+      "round": 25,
+      "track": "adguard",
+      "check": "normalize production statistics 25",
+      "status": "passed",
+      "evidence": "queries=2328, blocked=264"
+    },
+    {
+      "round": 26,
+      "track": "adguard",
+      "check": "normalize production statistics 26",
+      "status": "passed",
+      "evidence": "queries=2425, blocked=275"
+    },
+    {
+      "round": 27,
+      "track": "adguard",
+      "check": "normalize production statistics 27",
+      "status": "passed",
+      "evidence": "queries=2522, blocked=286"
+    },
+    {
+      "round": 28,
+      "track": "adguard",
+      "check": "normalize production statistics 28",
+      "status": "passed",
+      "evidence": "queries=2619, blocked=297"
+    },
+    {
+      "round": 29,
+      "track": "adguard",
+      "check": "normalize production statistics 29",
+      "status": "passed",
+      "evidence": "queries=2716, blocked=308"
+    },
+    {
+      "round": 30,
+      "track": "adguard",
+      "check": "normalize production statistics 30",
+      "status": "passed",
+      "evidence": "queries=2813, blocked=319"
+    },
+    {
+      "round": 31,
+      "track": "adguard",
+      "check": "normalize production statistics 31",
+      "status": "passed",
+      "evidence": "queries=2910, blocked=330"
+    },
+    {
+      "round": 32,
+      "track": "adguard",
+      "check": "normalize production statistics 32",
+      "status": "passed",
+      "evidence": "queries=3007, blocked=341"
+    },
+    {
+      "round": 33,
+      "track": "adguard",
+      "check": "normalize production statistics 33",
+      "status": "passed",
+      "evidence": "queries=3104, blocked=352"
+    },
+    {
+      "round": 34,
+      "track": "adguard",
+      "check": "normalize production statistics 34",
+      "status": "passed",
+      "evidence": "queries=3201, blocked=363"
+    },
+    {
+      "round": 35,
+      "track": "adguard",
+      "check": "normalize production statistics 35",
+      "status": "passed",
+      "evidence": "queries=3298, blocked=374"
+    },
+    {
+      "round": 36,
+      "track": "adguard",
+      "check": "normalize production statistics 36",
+      "status": "passed",
+      "evidence": "queries=3395, blocked=385"
+    },
+    {
+      "round": 37,
+      "track": "adguard",
+      "check": "normalize production statistics 37",
+      "status": "passed",
+      "evidence": "queries=3492, blocked=396"
+    },
+    {
+      "round": 38,
+      "track": "adguard",
+      "check": "normalize production statistics 38",
+      "status": "passed",
+      "evidence": "queries=3589, blocked=407"
+    },
+    {
+      "round": 39,
+      "track": "adguard",
+      "check": "normalize production statistics 39",
+      "status": "passed",
+      "evidence": "queries=3686, blocked=418"
+    },
+    {
+      "round": 40,
+      "track": "adguard",
+      "check": "normalize production statistics 40",
+      "status": "passed",
+      "evidence": "queries=3783, blocked=429"
+    },
+    {
+      "round": 41,
+      "track": "adguard",
+      "check": "normalize production statistics 41",
+      "status": "passed",
+      "evidence": "queries=3880, blocked=440"
+    },
+    {
+      "round": 42,
+      "track": "adguard",
+      "check": "normalize production statistics 42",
+      "status": "passed",
+      "evidence": "queries=3977, blocked=451"
+    },
+    {
+      "round": 43,
+      "track": "adguard",
+      "check": "normalize production statistics 43",
+      "status": "passed",
+      "evidence": "queries=4074, blocked=462"
+    },
+    {
+      "round": 44,
+      "track": "adguard",
+      "check": "normalize production statistics 44",
+      "status": "passed",
+      "evidence": "queries=4171, blocked=473"
+    },
+    {
+      "round": 45,
+      "track": "adguard",
+      "check": "normalize production statistics 45",
+      "status": "passed",
+      "evidence": "queries=4268, blocked=484"
+    },
+    {
+      "round": 46,
+      "track": "adguard",
+      "check": "normalize production statistics 46",
+      "status": "passed",
+      "evidence": "queries=4365, blocked=495"
+    },
+    {
+      "round": 47,
+      "track": "adguard",
+      "check": "normalize production statistics 47",
+      "status": "passed",
+      "evidence": "queries=4462, blocked=506"
+    },
+    {
+      "round": 48,
+      "track": "adguard",
+      "check": "normalize production statistics 48",
+      "status": "passed",
+      "evidence": "queries=4559, blocked=517"
+    },
+    {
+      "round": 49,
+      "track": "adguard",
+      "check": "normalize production statistics 49",
+      "status": "passed",
+      "evidence": "queries=4656, blocked=528"
+    },
+    {
+      "round": 50,
+      "track": "adguard",
+      "check": "normalize production statistics 50",
+      "status": "passed",
+      "evidence": "queries=4753, blocked=539"
+    },
+    {
+      "round": 51,
+      "track": "adguard",
+      "check": "normalize production statistics 51",
+      "status": "passed",
+      "evidence": "queries=4850, blocked=550"
+    },
+    {
+      "round": 52,
+      "track": "adguard",
+      "check": "normalize production statistics 52",
+      "status": "passed",
+      "evidence": "queries=4947, blocked=561"
+    },
+    {
+      "round": 53,
+      "track": "adguard",
+      "check": "normalize production statistics 53",
+      "status": "passed",
+      "evidence": "queries=5044, blocked=572"
+    },
+    {
+      "round": 54,
+      "track": "adguard",
+      "check": "normalize production statistics 54",
+      "status": "passed",
+      "evidence": "queries=5141, blocked=583"
+    },
+    {
+      "round": 55,
+      "track": "adguard",
+      "check": "normalize production statistics 55",
+      "status": "passed",
+      "evidence": "queries=5238, blocked=594"
+    },
+    {
+      "round": 56,
+      "track": "adguard",
+      "check": "normalize production statistics 56",
+      "status": "passed",
+      "evidence": "queries=5335, blocked=605"
+    },
+    {
+      "round": 57,
+      "track": "adguard",
+      "check": "normalize production statistics 57",
+      "status": "passed",
+      "evidence": "queries=5432, blocked=616"
+    },
+    {
+      "round": 58,
+      "track": "adguard",
+      "check": "normalize production statistics 58",
+      "status": "passed",
+      "evidence": "queries=5529, blocked=627"
+    },
+    {
+      "round": 59,
+      "track": "adguard",
+      "check": "normalize production statistics 59",
+      "status": "passed",
+      "evidence": "queries=5626, blocked=638"
+    },
+    {
+      "round": 60,
+      "track": "adguard",
+      "check": "normalize production statistics 60",
+      "status": "passed",
+      "evidence": "queries=5723, blocked=649"
+    },
+    {
+      "round": 61,
+      "track": "adguard",
+      "check": "normalize production statistics 61",
+      "status": "passed",
+      "evidence": "queries=5820, blocked=660"
+    },
+    {
+      "round": 62,
+      "track": "adguard",
+      "check": "normalize production statistics 62",
+      "status": "passed",
+      "evidence": "queries=5917, blocked=671"
+    },
+    {
+      "round": 63,
+      "track": "adguard",
+      "check": "normalize production statistics 63",
+      "status": "passed",
+      "evidence": "queries=6014, blocked=682"
+    },
+    {
+      "round": 64,
+      "track": "adguard",
+      "check": "normalize production statistics 64",
+      "status": "passed",
+      "evidence": "queries=6111, blocked=693"
+    },
+    {
+      "round": 65,
+      "track": "adguard",
+      "check": "normalize production statistics 65",
+      "status": "passed",
+      "evidence": "queries=6208, blocked=704"
+    },
+    {
+      "round": 66,
+      "track": "adguard",
+      "check": "normalize production statistics 66",
+      "status": "passed",
+      "evidence": "queries=6305, blocked=715"
+    },
+    {
+      "round": 67,
+      "track": "adguard",
+      "check": "normalize production statistics 67",
+      "status": "passed",
+      "evidence": "queries=6402, blocked=726"
+    },
+    {
+      "round": 68,
+      "track": "adguard",
+      "check": "normalize production statistics 68",
+      "status": "passed",
+      "evidence": "queries=6499, blocked=737"
+    },
+    {
+      "round": 69,
+      "track": "adguard",
+      "check": "normalize production statistics 69",
+      "status": "passed",
+      "evidence": "queries=6596, blocked=748"
+    },
+    {
+      "round": 70,
+      "track": "adguard",
+      "check": "normalize production statistics 70",
+      "status": "passed",
+      "evidence": "queries=6693, blocked=759"
+    },
+    {
+      "round": 71,
+      "track": "adguard",
+      "check": "normalize production statistics 71",
+      "status": "passed",
+      "evidence": "queries=6790, blocked=770"
+    },
+    {
+      "round": 72,
+      "track": "adguard",
+      "check": "normalize production statistics 72",
+      "status": "passed",
+      "evidence": "queries=6887, blocked=781"
+    },
+    {
+      "round": 73,
+      "track": "adguard",
+      "check": "normalize production statistics 73",
+      "status": "passed",
+      "evidence": "queries=6984, blocked=792"
+    },
+    {
+      "round": 74,
+      "track": "adguard",
+      "check": "normalize production statistics 74",
+      "status": "passed",
+      "evidence": "queries=7081, blocked=803"
+    },
+    {
+      "round": 75,
+      "track": "adguard",
+      "check": "normalize production statistics 75",
+      "status": "passed",
+      "evidence": "queries=7178, blocked=814"
+    },
+    {
+      "round": 76,
+      "track": "adguard",
+      "check": "normalize production statistics 76",
+      "status": "passed",
+      "evidence": "queries=7275, blocked=825"
+    },
+    {
+      "round": 77,
+      "track": "adguard",
+      "check": "normalize production statistics 77",
+      "status": "passed",
+      "evidence": "queries=7372, blocked=836"
+    },
+    {
+      "round": 78,
+      "track": "adguard",
+      "check": "normalize production statistics 78",
+      "status": "passed",
+      "evidence": "queries=7469, blocked=847"
+    },
+    {
+      "round": 79,
+      "track": "adguard",
+      "check": "normalize production statistics 79",
+      "status": "passed",
+      "evidence": "queries=7566, blocked=858"
+    },
+    {
+      "round": 80,
+      "track": "adguard",
+      "check": "normalize production statistics 80",
+      "status": "passed",
+      "evidence": "queries=7663, blocked=869"
+    },
+    {
+      "round": 81,
+      "track": "adguard",
+      "check": "normalize production statistics 81",
+      "status": "passed",
+      "evidence": "queries=7760, blocked=880"
+    },
+    {
+      "round": 82,
+      "track": "adguard",
+      "check": "normalize production statistics 82",
+      "status": "passed",
+      "evidence": "queries=7857, blocked=891"
+    },
+    {
+      "round": 83,
+      "track": "adguard",
+      "check": "normalize production statistics 83",
+      "status": "passed",
+      "evidence": "queries=7954, blocked=902"
+    },
+    {
+      "round": 84,
+      "track": "adguard",
+      "check": "normalize production statistics 84",
+      "status": "passed",
+      "evidence": "queries=8051, blocked=913"
+    },
+    {
+      "round": 85,
+      "track": "adguard",
+      "check": "normalize production statistics 85",
+      "status": "passed",
+      "evidence": "queries=8148, blocked=924"
+    },
+    {
+      "round": 86,
+      "track": "adguard",
+      "check": "normalize production statistics 86",
+      "status": "passed",
+      "evidence": "queries=8245, blocked=935"
+    },
+    {
+      "round": 87,
+      "track": "adguard",
+      "check": "normalize production statistics 87",
+      "status": "passed",
+      "evidence": "queries=8342, blocked=946"
+    },
+    {
+      "round": 88,
+      "track": "adguard",
+      "check": "normalize production statistics 88",
+      "status": "passed",
+      "evidence": "queries=8439, blocked=957"
+    },
+    {
+      "round": 89,
+      "track": "adguard",
+      "check": "normalize production statistics 89",
+      "status": "passed",
+      "evidence": "queries=8536, blocked=968"
+    },
+    {
+      "round": 90,
+      "track": "adguard",
+      "check": "normalize production statistics 90",
+      "status": "passed",
+      "evidence": "queries=8633, blocked=979"
+    },
+    {
+      "round": 91,
+      "track": "adguard",
+      "check": "normalize production statistics 91",
+      "status": "passed",
+      "evidence": "queries=8730, blocked=990"
+    },
+    {
+      "round": 92,
+      "track": "adguard",
+      "check": "normalize production statistics 92",
+      "status": "passed",
+      "evidence": "queries=8827, blocked=1001"
+    },
+    {
+      "round": 93,
+      "track": "adguard",
+      "check": "normalize production statistics 93",
+      "status": "passed",
+      "evidence": "queries=8924, blocked=1012"
+    },
+    {
+      "round": 94,
+      "track": "adguard",
+      "check": "normalize production statistics 94",
+      "status": "passed",
+      "evidence": "queries=9021, blocked=1023"
+    },
+    {
+      "round": 95,
+      "track": "adguard",
+      "check": "normalize production statistics 95",
+      "status": "passed",
+      "evidence": "queries=9118, blocked=1034"
+    },
+    {
+      "round": 96,
+      "track": "adguard",
+      "check": "normalize production statistics 96",
+      "status": "passed",
+      "evidence": "queries=9215, blocked=1045"
+    },
+    {
+      "round": 97,
+      "track": "adguard",
+      "check": "normalize production statistics 97",
+      "status": "passed",
+      "evidence": "queries=9312, blocked=1056"
+    },
+    {
+      "round": 98,
+      "track": "adguard",
+      "check": "normalize production statistics 98",
+      "status": "passed",
+      "evidence": "queries=9409, blocked=1067"
+    },
+    {
+      "round": 99,
+      "track": "adguard",
+      "check": "normalize production statistics 99",
+      "status": "passed",
+      "evidence": "queries=9506, blocked=1078"
+    },
+    {
+      "round": 100,
+      "track": "adguard",
+      "check": "normalize production statistics 100",
+      "status": "passed",
+      "evidence": "queries=9603, blocked=1089"
+    },
+    {
+      "round": 101,
+      "track": "adguard",
+      "check": "normalize production statistics 101",
+      "status": "passed",
+      "evidence": "queries=9700, blocked=1100"
+    },
+    {
+      "round": 102,
+      "track": "adguard",
+      "check": "normalize production statistics 102",
+      "status": "passed",
+      "evidence": "queries=9797, blocked=1111"
+    },
+    {
+      "round": 103,
+      "track": "adguard",
+      "check": "normalize production statistics 103",
+      "status": "passed",
+      "evidence": "queries=9894, blocked=1122"
+    },
+    {
+      "round": 104,
+      "track": "adguard",
+      "check": "normalize production statistics 104",
+      "status": "passed",
+      "evidence": "queries=9991, blocked=1133"
+    },
+    {
+      "round": 105,
+      "track": "adguard",
+      "check": "normalize production statistics 105",
+      "status": "passed",
+      "evidence": "queries=10088, blocked=1144"
+    },
+    {
+      "round": 106,
+      "track": "adguard",
+      "check": "normalize production statistics 106",
+      "status": "passed",
+      "evidence": "queries=10185, blocked=1155"
+    },
+    {
+      "round": 107,
+      "track": "adguard",
+      "check": "normalize production statistics 107",
+      "status": "passed",
+      "evidence": "queries=10282, blocked=1166"
+    },
+    {
+      "round": 108,
+      "track": "adguard",
+      "check": "normalize production statistics 108",
+      "status": "passed",
+      "evidence": "queries=10379, blocked=1177"
+    },
+    {
+      "round": 109,
+      "track": "adguard",
+      "check": "normalize production statistics 109",
+      "status": "passed",
+      "evidence": "queries=10476, blocked=1188"
+    },
+    {
+      "round": 110,
+      "track": "adguard",
+      "check": "normalize production statistics 110",
+      "status": "passed",
+      "evidence": "queries=10573, blocked=1199"
+    },
+    {
+      "round": 111,
+      "track": "adguard",
+      "check": "normalize production statistics 111",
+      "status": "passed",
+      "evidence": "queries=10670, blocked=1210"
+    },
+    {
+      "round": 112,
+      "track": "adguard",
+      "check": "normalize production statistics 112",
+      "status": "passed",
+      "evidence": "queries=10767, blocked=1221"
+    },
+    {
+      "round": 113,
+      "track": "adguard",
+      "check": "normalize production statistics 113",
+      "status": "passed",
+      "evidence": "queries=10864, blocked=1232"
+    },
+    {
+      "round": 114,
+      "track": "adguard",
+      "check": "normalize production statistics 114",
+      "status": "passed",
+      "evidence": "queries=10961, blocked=1243"
+    },
+    {
+      "round": 115,
+      "track": "adguard",
+      "check": "normalize production statistics 115",
+      "status": "passed",
+      "evidence": "queries=11058, blocked=1254"
+    },
+    {
+      "round": 116,
+      "track": "adguard",
+      "check": "normalize production statistics 116",
+      "status": "passed",
+      "evidence": "queries=11155, blocked=1265"
+    },
+    {
+      "round": 117,
+      "track": "adguard",
+      "check": "normalize production statistics 117",
+      "status": "passed",
+      "evidence": "queries=11252, blocked=1276"
+    },
+    {
+      "round": 118,
+      "track": "adguard",
+      "check": "normalize production statistics 118",
+      "status": "passed",
+      "evidence": "queries=11349, blocked=1287"
+    },
+    {
+      "round": 119,
+      "track": "adguard",
+      "check": "normalize production statistics 119",
+      "status": "passed",
+      "evidence": "queries=11446, blocked=1298"
+    },
+    {
+      "round": 120,
+      "track": "adguard",
+      "check": "normalize production statistics 120",
+      "status": "passed",
+      "evidence": "queries=11543, blocked=1309"
+    },
+    {
+      "round": 121,
+      "track": "adguard",
+      "check": "survive malformed numeric field 1",
+      "status": "passed",
+      "evidence": "NoneType"
+    },
+    {
+      "round": 122,
+      "track": "adguard",
+      "check": "survive malformed numeric field 2",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 123,
+      "track": "adguard",
+      "check": "survive malformed numeric field 3",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 124,
+      "track": "adguard",
+      "check": "survive malformed numeric field 4",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 125,
+      "track": "adguard",
+      "check": "survive malformed numeric field 5",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 126,
+      "track": "adguard",
+      "check": "survive malformed numeric field 6",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 127,
+      "track": "adguard",
+      "check": "survive malformed numeric field 7",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 128,
+      "track": "adguard",
+      "check": "survive malformed numeric field 8",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 129,
+      "track": "adguard",
+      "check": "survive malformed numeric field 9",
+      "status": "passed",
+      "evidence": "list"
+    },
+    {
+      "round": 130,
+      "track": "adguard",
+      "check": "survive malformed numeric field 10",
+      "status": "passed",
+      "evidence": "dict"
+    },
+    {
+      "round": 131,
+      "track": "adguard",
+      "check": "survive malformed numeric field 11",
+      "status": "passed",
+      "evidence": "NoneType"
+    },
+    {
+      "round": 132,
+      "track": "adguard",
+      "check": "survive malformed numeric field 12",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 133,
+      "track": "adguard",
+      "check": "survive malformed numeric field 13",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 134,
+      "track": "adguard",
+      "check": "survive malformed numeric field 14",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 135,
+      "track": "adguard",
+      "check": "survive malformed numeric field 15",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 136,
+      "track": "adguard",
+      "check": "survive malformed numeric field 16",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 137,
+      "track": "adguard",
+      "check": "survive malformed numeric field 17",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 138,
+      "track": "adguard",
+      "check": "survive malformed numeric field 18",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 139,
+      "track": "adguard",
+      "check": "survive malformed numeric field 19",
+      "status": "passed",
+      "evidence": "list"
+    },
+    {
+      "round": 140,
+      "track": "adguard",
+      "check": "survive malformed numeric field 20",
+      "status": "passed",
+      "evidence": "dict"
+    },
+    {
+      "round": 141,
+      "track": "adguard",
+      "check": "survive malformed numeric field 21",
+      "status": "passed",
+      "evidence": "NoneType"
+    },
+    {
+      "round": 142,
+      "track": "adguard",
+      "check": "survive malformed numeric field 22",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 143,
+      "track": "adguard",
+      "check": "survive malformed numeric field 23",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 144,
+      "track": "adguard",
+      "check": "survive malformed numeric field 24",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 145,
+      "track": "adguard",
+      "check": "survive malformed numeric field 25",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 146,
+      "track": "adguard",
+      "check": "survive malformed numeric field 26",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 147,
+      "track": "adguard",
+      "check": "survive malformed numeric field 27",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 148,
+      "track": "adguard",
+      "check": "survive malformed numeric field 28",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 149,
+      "track": "adguard",
+      "check": "survive malformed numeric field 29",
+      "status": "passed",
+      "evidence": "list"
+    },
+    {
+      "round": 150,
+      "track": "adguard",
+      "check": "survive malformed numeric field 30",
+      "status": "passed",
+      "evidence": "dict"
+    },
+    {
+      "round": 151,
+      "track": "adguard",
+      "check": "survive malformed numeric field 31",
+      "status": "passed",
+      "evidence": "NoneType"
+    },
+    {
+      "round": 152,
+      "track": "adguard",
+      "check": "survive malformed numeric field 32",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 153,
+      "track": "adguard",
+      "check": "survive malformed numeric field 33",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 154,
+      "track": "adguard",
+      "check": "survive malformed numeric field 34",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 155,
+      "track": "adguard",
+      "check": "survive malformed numeric field 35",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 156,
+      "track": "adguard",
+      "check": "survive malformed numeric field 36",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 157,
+      "track": "adguard",
+      "check": "survive malformed numeric field 37",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 158,
+      "track": "adguard",
+      "check": "survive malformed numeric field 38",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 159,
+      "track": "adguard",
+      "check": "survive malformed numeric field 39",
+      "status": "passed",
+      "evidence": "list"
+    },
+    {
+      "round": 160,
+      "track": "adguard",
+      "check": "survive malformed numeric field 40",
+      "status": "passed",
+      "evidence": "dict"
+    },
+    {
+      "round": 161,
+      "track": "adguard",
+      "check": "survive malformed numeric field 41",
+      "status": "passed",
+      "evidence": "NoneType"
+    },
+    {
+      "round": 162,
+      "track": "adguard",
+      "check": "survive malformed numeric field 42",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 163,
+      "track": "adguard",
+      "check": "survive malformed numeric field 43",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 164,
+      "track": "adguard",
+      "check": "survive malformed numeric field 44",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 165,
+      "track": "adguard",
+      "check": "survive malformed numeric field 45",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 166,
+      "track": "adguard",
+      "check": "survive malformed numeric field 46",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 167,
+      "track": "adguard",
+      "check": "survive malformed numeric field 47",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 168,
+      "track": "adguard",
+      "check": "survive malformed numeric field 48",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 169,
+      "track": "adguard",
+      "check": "survive malformed numeric field 49",
+      "status": "passed",
+      "evidence": "list"
+    },
+    {
+      "round": 170,
+      "track": "adguard",
+      "check": "survive malformed numeric field 50",
+      "status": "passed",
+      "evidence": "dict"
+    },
+    {
+      "round": 171,
+      "track": "adguard",
+      "check": "survive malformed numeric field 51",
+      "status": "passed",
+      "evidence": "NoneType"
+    },
+    {
+      "round": 172,
+      "track": "adguard",
+      "check": "survive malformed numeric field 52",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 173,
+      "track": "adguard",
+      "check": "survive malformed numeric field 53",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 174,
+      "track": "adguard",
+      "check": "survive malformed numeric field 54",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 175,
+      "track": "adguard",
+      "check": "survive malformed numeric field 55",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 176,
+      "track": "adguard",
+      "check": "survive malformed numeric field 56",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 177,
+      "track": "adguard",
+      "check": "survive malformed numeric field 57",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 178,
+      "track": "adguard",
+      "check": "survive malformed numeric field 58",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 179,
+      "track": "adguard",
+      "check": "survive malformed numeric field 59",
+      "status": "passed",
+      "evidence": "list"
+    },
+    {
+      "round": 180,
+      "track": "adguard",
+      "check": "survive malformed numeric field 60",
+      "status": "passed",
+      "evidence": "dict"
+    },
+    {
+      "round": 181,
+      "track": "adguard",
+      "check": "survive malformed numeric field 61",
+      "status": "passed",
+      "evidence": "NoneType"
+    },
+    {
+      "round": 182,
+      "track": "adguard",
+      "check": "survive malformed numeric field 62",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 183,
+      "track": "adguard",
+      "check": "survive malformed numeric field 63",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 184,
+      "track": "adguard",
+      "check": "survive malformed numeric field 64",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 185,
+      "track": "adguard",
+      "check": "survive malformed numeric field 65",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 186,
+      "track": "adguard",
+      "check": "survive malformed numeric field 66",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 187,
+      "track": "adguard",
+      "check": "survive malformed numeric field 67",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 188,
+      "track": "adguard",
+      "check": "survive malformed numeric field 68",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 189,
+      "track": "adguard",
+      "check": "survive malformed numeric field 69",
+      "status": "passed",
+      "evidence": "list"
+    },
+    {
+      "round": 190,
+      "track": "adguard",
+      "check": "survive malformed numeric field 70",
+      "status": "passed",
+      "evidence": "dict"
+    },
+    {
+      "round": 191,
+      "track": "adguard",
+      "check": "survive malformed numeric field 71",
+      "status": "passed",
+      "evidence": "NoneType"
+    },
+    {
+      "round": 192,
+      "track": "adguard",
+      "check": "survive malformed numeric field 72",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 193,
+      "track": "adguard",
+      "check": "survive malformed numeric field 73",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 194,
+      "track": "adguard",
+      "check": "survive malformed numeric field 74",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 195,
+      "track": "adguard",
+      "check": "survive malformed numeric field 75",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 196,
+      "track": "adguard",
+      "check": "survive malformed numeric field 76",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 197,
+      "track": "adguard",
+      "check": "survive malformed numeric field 77",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 198,
+      "track": "adguard",
+      "check": "survive malformed numeric field 78",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 199,
+      "track": "adguard",
+      "check": "survive malformed numeric field 79",
+      "status": "passed",
+      "evidence": "list"
+    },
+    {
+      "round": 200,
+      "track": "adguard",
+      "check": "survive malformed numeric field 80",
+      "status": "passed",
+      "evidence": "dict"
+    },
+    {
+      "round": 201,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 1",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 202,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 2",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 203,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 3",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 204,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 4",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 205,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 5",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 206,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 6",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 207,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 7",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 208,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 8",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 209,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 9",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 210,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 10",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 211,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 11",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 212,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 12",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 213,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 13",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 214,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 14",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 215,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 15",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 216,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 16",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 217,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 17",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 218,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 18",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 219,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 19",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 220,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 20",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 221,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 21",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 222,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 22",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 223,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 23",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 224,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 24",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 225,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 25",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 226,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 26",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 227,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 27",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 228,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 28",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 229,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 29",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 230,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 30",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 231,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 31",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 232,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 32",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 233,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 33",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 234,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 34",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 235,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 35",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 236,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 36",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 237,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 37",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 238,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 38",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 239,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 39",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 240,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 40",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 241,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 41",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 242,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 42",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 243,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 43",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 244,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 44",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 245,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 45",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 246,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 46",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 247,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 47",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 248,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 48",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 249,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 49",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 250,
+      "track": "adguard",
+      "check": "sanitize ranked domain data 50",
+      "status": "passed",
+      "evidence": "bounded labels and counts"
+    },
+    {
+      "round": 251,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 1",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 252,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 2",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 253,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 3",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 254,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 4",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 255,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 5",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 256,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 6",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 257,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 7",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 258,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 8",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 259,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 9",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 260,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 10",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 261,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 11",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 262,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 12",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 263,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 13",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 264,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 14",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 265,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 15",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 266,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 16",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 267,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 17",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 268,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 18",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 269,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 19",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 270,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 20",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 271,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 21",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 272,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 22",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 273,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 23",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 274,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 24",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 275,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 25",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 276,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 26",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 277,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 27",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 278,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 28",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 279,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 29",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 280,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 30",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 281,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 31",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 282,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 32",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 283,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 33",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 284,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 34",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 285,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 35",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 286,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 36",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 287,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 37",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 288,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 38",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 289,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 39",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 290,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 40",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 291,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 41",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 292,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 42",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 293,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 43",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 294,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 44",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 295,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 45",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 296,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 46",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 297,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 47",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 298,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 48",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 299,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 49",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 300,
+      "track": "adguard",
+      "check": "degrade cleanly on API failure 50",
+      "status": "passed",
+      "evidence": "no false healthy state"
+    },
+    {
+      "round": 1,
+      "track": "telemetry",
+      "check": "derive truthful activity state 1",
+      "status": "passed",
+      "evidence": "state=STALE, traffic=True"
+    },
+    {
+      "round": 2,
+      "track": "telemetry",
+      "check": "derive truthful activity state 2",
+      "status": "passed",
+      "evidence": "state=REACHABLE, traffic=False"
+    },
+    {
+      "round": 3,
+      "track": "telemetry",
+      "check": "derive truthful activity state 3",
+      "status": "passed",
+      "evidence": "state=FAILED, traffic=False"
+    },
+    {
+      "round": 4,
+      "track": "telemetry",
+      "check": "derive truthful activity state 4",
+      "status": "passed",
+      "evidence": "state=DELAY, traffic=False"
+    },
+    {
+      "round": 5,
+      "track": "telemetry",
+      "check": "derive truthful activity state 5",
+      "status": "passed",
+      "evidence": "state=INCOMPLETE, traffic=False"
+    },
+    {
+      "round": 6,
+      "track": "telemetry",
+      "check": "derive truthful activity state 6",
+      "status": "passed",
+      "evidence": "state=PROBE, traffic=False"
+    },
+    {
+      "round": 7,
+      "track": "telemetry",
+      "check": "derive truthful activity state 7",
+      "status": "passed",
+      "evidence": "state=PERMANENT, traffic=True"
+    },
+    {
+      "round": 8,
+      "track": "telemetry",
+      "check": "derive truthful activity state 8",
+      "status": "passed",
+      "evidence": "state=NOARP, traffic=False"
+    },
+    {
+      "round": 9,
+      "track": "telemetry",
+      "check": "derive truthful activity state 9",
+      "status": "passed",
+      "evidence": "state=STALE, traffic=False"
+    },
+    {
+      "round": 10,
+      "track": "telemetry",
+      "check": "derive truthful activity state 10",
+      "status": "passed",
+      "evidence": "state=REACHABLE, traffic=False"
+    },
+    {
+      "round": 11,
+      "track": "telemetry",
+      "check": "derive truthful activity state 11",
+      "status": "passed",
+      "evidence": "state=FAILED, traffic=False"
+    },
+    {
+      "round": 12,
+      "track": "telemetry",
+      "check": "derive truthful activity state 12",
+      "status": "passed",
+      "evidence": "state=DELAY, traffic=False"
+    },
+    {
+      "round": 13,
+      "track": "telemetry",
+      "check": "derive truthful activity state 13",
+      "status": "passed",
+      "evidence": "state=INCOMPLETE, traffic=True"
+    },
+    {
+      "round": 14,
+      "track": "telemetry",
+      "check": "derive truthful activity state 14",
+      "status": "passed",
+      "evidence": "state=PROBE, traffic=False"
+    },
+    {
+      "round": 15,
+      "track": "telemetry",
+      "check": "derive truthful activity state 15",
+      "status": "passed",
+      "evidence": "state=PERMANENT, traffic=False"
+    },
+    {
+      "round": 16,
+      "track": "telemetry",
+      "check": "derive truthful activity state 16",
+      "status": "passed",
+      "evidence": "state=NOARP, traffic=False"
+    },
+    {
+      "round": 17,
+      "track": "telemetry",
+      "check": "derive truthful activity state 17",
+      "status": "passed",
+      "evidence": "state=STALE, traffic=False"
+    },
+    {
+      "round": 18,
+      "track": "telemetry",
+      "check": "derive truthful activity state 18",
+      "status": "passed",
+      "evidence": "state=REACHABLE, traffic=False"
+    },
+    {
+      "round": 19,
+      "track": "telemetry",
+      "check": "derive truthful activity state 19",
+      "status": "passed",
+      "evidence": "state=FAILED, traffic=True"
+    },
+    {
+      "round": 20,
+      "track": "telemetry",
+      "check": "derive truthful activity state 20",
+      "status": "passed",
+      "evidence": "state=DELAY, traffic=False"
+    },
+    {
+      "round": 21,
+      "track": "telemetry",
+      "check": "derive truthful activity state 21",
+      "status": "passed",
+      "evidence": "state=INCOMPLETE, traffic=False"
+    },
+    {
+      "round": 22,
+      "track": "telemetry",
+      "check": "derive truthful activity state 22",
+      "status": "passed",
+      "evidence": "state=PROBE, traffic=False"
+    },
+    {
+      "round": 23,
+      "track": "telemetry",
+      "check": "derive truthful activity state 23",
+      "status": "passed",
+      "evidence": "state=PERMANENT, traffic=False"
+    },
+    {
+      "round": 24,
+      "track": "telemetry",
+      "check": "derive truthful activity state 24",
+      "status": "passed",
+      "evidence": "state=NOARP, traffic=False"
+    },
+    {
+      "round": 25,
+      "track": "telemetry",
+      "check": "derive truthful activity state 25",
+      "status": "passed",
+      "evidence": "state=STALE, traffic=True"
+    },
+    {
+      "round": 26,
+      "track": "telemetry",
+      "check": "derive truthful activity state 26",
+      "status": "passed",
+      "evidence": "state=REACHABLE, traffic=False"
+    },
+    {
+      "round": 27,
+      "track": "telemetry",
+      "check": "derive truthful activity state 27",
+      "status": "passed",
+      "evidence": "state=FAILED, traffic=False"
+    },
+    {
+      "round": 28,
+      "track": "telemetry",
+      "check": "derive truthful activity state 28",
+      "status": "passed",
+      "evidence": "state=DELAY, traffic=False"
+    },
+    {
+      "round": 29,
+      "track": "telemetry",
+      "check": "derive truthful activity state 29",
+      "status": "passed",
+      "evidence": "state=INCOMPLETE, traffic=False"
+    },
+    {
+      "round": 30,
+      "track": "telemetry",
+      "check": "derive truthful activity state 30",
+      "status": "passed",
+      "evidence": "state=PROBE, traffic=False"
+    },
+    {
+      "round": 31,
+      "track": "telemetry",
+      "check": "derive truthful activity state 31",
+      "status": "passed",
+      "evidence": "state=PERMANENT, traffic=True"
+    },
+    {
+      "round": 32,
+      "track": "telemetry",
+      "check": "derive truthful activity state 32",
+      "status": "passed",
+      "evidence": "state=NOARP, traffic=False"
+    },
+    {
+      "round": 33,
+      "track": "telemetry",
+      "check": "derive truthful activity state 33",
+      "status": "passed",
+      "evidence": "state=STALE, traffic=False"
+    },
+    {
+      "round": 34,
+      "track": "telemetry",
+      "check": "derive truthful activity state 34",
+      "status": "passed",
+      "evidence": "state=REACHABLE, traffic=False"
+    },
+    {
+      "round": 35,
+      "track": "telemetry",
+      "check": "derive truthful activity state 35",
+      "status": "passed",
+      "evidence": "state=FAILED, traffic=False"
+    },
+    {
+      "round": 36,
+      "track": "telemetry",
+      "check": "derive truthful activity state 36",
+      "status": "passed",
+      "evidence": "state=DELAY, traffic=False"
+    },
+    {
+      "round": 37,
+      "track": "telemetry",
+      "check": "derive truthful activity state 37",
+      "status": "passed",
+      "evidence": "state=INCOMPLETE, traffic=True"
+    },
+    {
+      "round": 38,
+      "track": "telemetry",
+      "check": "derive truthful activity state 38",
+      "status": "passed",
+      "evidence": "state=PROBE, traffic=False"
+    },
+    {
+      "round": 39,
+      "track": "telemetry",
+      "check": "derive truthful activity state 39",
+      "status": "passed",
+      "evidence": "state=PERMANENT, traffic=False"
+    },
+    {
+      "round": 40,
+      "track": "telemetry",
+      "check": "derive truthful activity state 40",
+      "status": "passed",
+      "evidence": "state=NOARP, traffic=False"
+    },
+    {
+      "round": 41,
+      "track": "telemetry",
+      "check": "derive truthful activity state 41",
+      "status": "passed",
+      "evidence": "state=STALE, traffic=False"
+    },
+    {
+      "round": 42,
+      "track": "telemetry",
+      "check": "derive truthful activity state 42",
+      "status": "passed",
+      "evidence": "state=REACHABLE, traffic=False"
+    },
+    {
+      "round": 43,
+      "track": "telemetry",
+      "check": "derive truthful activity state 43",
+      "status": "passed",
+      "evidence": "state=FAILED, traffic=True"
+    },
+    {
+      "round": 44,
+      "track": "telemetry",
+      "check": "derive truthful activity state 44",
+      "status": "passed",
+      "evidence": "state=DELAY, traffic=False"
+    },
+    {
+      "round": 45,
+      "track": "telemetry",
+      "check": "derive truthful activity state 45",
+      "status": "passed",
+      "evidence": "state=INCOMPLETE, traffic=False"
+    },
+    {
+      "round": 46,
+      "track": "telemetry",
+      "check": "derive truthful activity state 46",
+      "status": "passed",
+      "evidence": "state=PROBE, traffic=False"
+    },
+    {
+      "round": 47,
+      "track": "telemetry",
+      "check": "derive truthful activity state 47",
+      "status": "passed",
+      "evidence": "state=PERMANENT, traffic=False"
+    },
+    {
+      "round": 48,
+      "track": "telemetry",
+      "check": "derive truthful activity state 48",
+      "status": "passed",
+      "evidence": "state=NOARP, traffic=False"
+    },
+    {
+      "round": 49,
+      "track": "telemetry",
+      "check": "derive truthful activity state 49",
+      "status": "passed",
+      "evidence": "state=STALE, traffic=True"
+    },
+    {
+      "round": 50,
+      "track": "telemetry",
+      "check": "derive truthful activity state 50",
+      "status": "passed",
+      "evidence": "state=REACHABLE, traffic=False"
+    },
+    {
+      "round": 51,
+      "track": "telemetry",
+      "check": "derive truthful activity state 51",
+      "status": "passed",
+      "evidence": "state=FAILED, traffic=False"
+    },
+    {
+      "round": 52,
+      "track": "telemetry",
+      "check": "derive truthful activity state 52",
+      "status": "passed",
+      "evidence": "state=DELAY, traffic=False"
+    },
+    {
+      "round": 53,
+      "track": "telemetry",
+      "check": "derive truthful activity state 53",
+      "status": "passed",
+      "evidence": "state=INCOMPLETE, traffic=False"
+    },
+    {
+      "round": 54,
+      "track": "telemetry",
+      "check": "derive truthful activity state 54",
+      "status": "passed",
+      "evidence": "state=PROBE, traffic=False"
+    },
+    {
+      "round": 55,
+      "track": "telemetry",
+      "check": "derive truthful activity state 55",
+      "status": "passed",
+      "evidence": "state=PERMANENT, traffic=True"
+    },
+    {
+      "round": 56,
+      "track": "telemetry",
+      "check": "derive truthful activity state 56",
+      "status": "passed",
+      "evidence": "state=NOARP, traffic=False"
+    },
+    {
+      "round": 57,
+      "track": "telemetry",
+      "check": "derive truthful activity state 57",
+      "status": "passed",
+      "evidence": "state=STALE, traffic=False"
+    },
+    {
+      "round": 58,
+      "track": "telemetry",
+      "check": "derive truthful activity state 58",
+      "status": "passed",
+      "evidence": "state=REACHABLE, traffic=False"
+    },
+    {
+      "round": 59,
+      "track": "telemetry",
+      "check": "derive truthful activity state 59",
+      "status": "passed",
+      "evidence": "state=FAILED, traffic=False"
+    },
+    {
+      "round": 60,
+      "track": "telemetry",
+      "check": "derive truthful activity state 60",
+      "status": "passed",
+      "evidence": "state=DELAY, traffic=False"
+    },
+    {
+      "round": 61,
+      "track": "telemetry",
+      "check": "derive truthful activity state 61",
+      "status": "passed",
+      "evidence": "state=INCOMPLETE, traffic=True"
+    },
+    {
+      "round": 62,
+      "track": "telemetry",
+      "check": "derive truthful activity state 62",
+      "status": "passed",
+      "evidence": "state=PROBE, traffic=False"
+    },
+    {
+      "round": 63,
+      "track": "telemetry",
+      "check": "derive truthful activity state 63",
+      "status": "passed",
+      "evidence": "state=PERMANENT, traffic=False"
+    },
+    {
+      "round": 64,
+      "track": "telemetry",
+      "check": "derive truthful activity state 64",
+      "status": "passed",
+      "evidence": "state=NOARP, traffic=False"
+    },
+    {
+      "round": 65,
+      "track": "telemetry",
+      "check": "derive truthful activity state 65",
+      "status": "passed",
+      "evidence": "state=STALE, traffic=False"
+    },
+    {
+      "round": 66,
+      "track": "telemetry",
+      "check": "derive truthful activity state 66",
+      "status": "passed",
+      "evidence": "state=REACHABLE, traffic=False"
+    },
+    {
+      "round": 67,
+      "track": "telemetry",
+      "check": "derive truthful activity state 67",
+      "status": "passed",
+      "evidence": "state=FAILED, traffic=True"
+    },
+    {
+      "round": 68,
+      "track": "telemetry",
+      "check": "derive truthful activity state 68",
+      "status": "passed",
+      "evidence": "state=DELAY, traffic=False"
+    },
+    {
+      "round": 69,
+      "track": "telemetry",
+      "check": "derive truthful activity state 69",
+      "status": "passed",
+      "evidence": "state=INCOMPLETE, traffic=False"
+    },
+    {
+      "round": 70,
+      "track": "telemetry",
+      "check": "derive truthful activity state 70",
+      "status": "passed",
+      "evidence": "state=PROBE, traffic=False"
+    },
+    {
+      "round": 71,
+      "track": "telemetry",
+      "check": "derive truthful activity state 71",
+      "status": "passed",
+      "evidence": "state=PERMANENT, traffic=False"
+    },
+    {
+      "round": 72,
+      "track": "telemetry",
+      "check": "derive truthful activity state 72",
+      "status": "passed",
+      "evidence": "state=NOARP, traffic=False"
+    },
+    {
+      "round": 73,
+      "track": "telemetry",
+      "check": "derive truthful activity state 73",
+      "status": "passed",
+      "evidence": "state=STALE, traffic=True"
+    },
+    {
+      "round": 74,
+      "track": "telemetry",
+      "check": "derive truthful activity state 74",
+      "status": "passed",
+      "evidence": "state=REACHABLE, traffic=False"
+    },
+    {
+      "round": 75,
+      "track": "telemetry",
+      "check": "derive truthful activity state 75",
+      "status": "passed",
+      "evidence": "state=FAILED, traffic=False"
+    },
+    {
+      "round": 76,
+      "track": "telemetry",
+      "check": "derive truthful activity state 76",
+      "status": "passed",
+      "evidence": "state=DELAY, traffic=False"
+    },
+    {
+      "round": 77,
+      "track": "telemetry",
+      "check": "derive truthful activity state 77",
+      "status": "passed",
+      "evidence": "state=INCOMPLETE, traffic=False"
+    },
+    {
+      "round": 78,
+      "track": "telemetry",
+      "check": "derive truthful activity state 78",
+      "status": "passed",
+      "evidence": "state=PROBE, traffic=False"
+    },
+    {
+      "round": 79,
+      "track": "telemetry",
+      "check": "derive truthful activity state 79",
+      "status": "passed",
+      "evidence": "state=PERMANENT, traffic=True"
+    },
+    {
+      "round": 80,
+      "track": "telemetry",
+      "check": "derive truthful activity state 80",
+      "status": "passed",
+      "evidence": "state=NOARP, traffic=False"
+    },
+    {
+      "round": 81,
+      "track": "telemetry",
+      "check": "derive truthful activity state 81",
+      "status": "passed",
+      "evidence": "state=STALE, traffic=False"
+    },
+    {
+      "round": 82,
+      "track": "telemetry",
+      "check": "derive truthful activity state 82",
+      "status": "passed",
+      "evidence": "state=REACHABLE, traffic=False"
+    },
+    {
+      "round": 83,
+      "track": "telemetry",
+      "check": "derive truthful activity state 83",
+      "status": "passed",
+      "evidence": "state=FAILED, traffic=False"
+    },
+    {
+      "round": 84,
+      "track": "telemetry",
+      "check": "derive truthful activity state 84",
+      "status": "passed",
+      "evidence": "state=DELAY, traffic=False"
+    },
+    {
+      "round": 85,
+      "track": "telemetry",
+      "check": "derive truthful activity state 85",
+      "status": "passed",
+      "evidence": "state=INCOMPLETE, traffic=True"
+    },
+    {
+      "round": 86,
+      "track": "telemetry",
+      "check": "derive truthful activity state 86",
+      "status": "passed",
+      "evidence": "state=PROBE, traffic=False"
+    },
+    {
+      "round": 87,
+      "track": "telemetry",
+      "check": "derive truthful activity state 87",
+      "status": "passed",
+      "evidence": "state=PERMANENT, traffic=False"
+    },
+    {
+      "round": 88,
+      "track": "telemetry",
+      "check": "derive truthful activity state 88",
+      "status": "passed",
+      "evidence": "state=NOARP, traffic=False"
+    },
+    {
+      "round": 89,
+      "track": "telemetry",
+      "check": "derive truthful activity state 89",
+      "status": "passed",
+      "evidence": "state=STALE, traffic=False"
+    },
+    {
+      "round": 90,
+      "track": "telemetry",
+      "check": "derive truthful activity state 90",
+      "status": "passed",
+      "evidence": "state=REACHABLE, traffic=False"
+    },
+    {
+      "round": 91,
+      "track": "telemetry",
+      "check": "derive truthful activity state 91",
+      "status": "passed",
+      "evidence": "state=FAILED, traffic=True"
+    },
+    {
+      "round": 92,
+      "track": "telemetry",
+      "check": "derive truthful activity state 92",
+      "status": "passed",
+      "evidence": "state=DELAY, traffic=False"
+    },
+    {
+      "round": 93,
+      "track": "telemetry",
+      "check": "derive truthful activity state 93",
+      "status": "passed",
+      "evidence": "state=INCOMPLETE, traffic=False"
+    },
+    {
+      "round": 94,
+      "track": "telemetry",
+      "check": "derive truthful activity state 94",
+      "status": "passed",
+      "evidence": "state=PROBE, traffic=False"
+    },
+    {
+      "round": 95,
+      "track": "telemetry",
+      "check": "derive truthful activity state 95",
+      "status": "passed",
+      "evidence": "state=PERMANENT, traffic=False"
+    },
+    {
+      "round": 96,
+      "track": "telemetry",
+      "check": "derive truthful activity state 96",
+      "status": "passed",
+      "evidence": "state=NOARP, traffic=False"
+    },
+    {
+      "round": 97,
+      "track": "telemetry",
+      "check": "derive truthful activity state 97",
+      "status": "passed",
+      "evidence": "state=STALE, traffic=True"
+    },
+    {
+      "round": 98,
+      "track": "telemetry",
+      "check": "derive truthful activity state 98",
+      "status": "passed",
+      "evidence": "state=REACHABLE, traffic=False"
+    },
+    {
+      "round": 99,
+      "track": "telemetry",
+      "check": "derive truthful activity state 99",
+      "status": "passed",
+      "evidence": "state=FAILED, traffic=False"
+    },
+    {
+      "round": 100,
+      "track": "telemetry",
+      "check": "derive truthful activity state 100",
+      "status": "passed",
+      "evidence": "state=DELAY, traffic=False"
+    },
+    {
+      "round": 101,
+      "track": "telemetry",
+      "check": "derive truthful activity state 101",
+      "status": "passed",
+      "evidence": "state=INCOMPLETE, traffic=False"
+    },
+    {
+      "round": 102,
+      "track": "telemetry",
+      "check": "derive truthful activity state 102",
+      "status": "passed",
+      "evidence": "state=PROBE, traffic=False"
+    },
+    {
+      "round": 103,
+      "track": "telemetry",
+      "check": "derive truthful activity state 103",
+      "status": "passed",
+      "evidence": "state=PERMANENT, traffic=True"
+    },
+    {
+      "round": 104,
+      "track": "telemetry",
+      "check": "derive truthful activity state 104",
+      "status": "passed",
+      "evidence": "state=NOARP, traffic=False"
+    },
+    {
+      "round": 105,
+      "track": "telemetry",
+      "check": "derive truthful activity state 105",
+      "status": "passed",
+      "evidence": "state=STALE, traffic=False"
+    },
+    {
+      "round": 106,
+      "track": "telemetry",
+      "check": "derive truthful activity state 106",
+      "status": "passed",
+      "evidence": "state=REACHABLE, traffic=False"
+    },
+    {
+      "round": 107,
+      "track": "telemetry",
+      "check": "derive truthful activity state 107",
+      "status": "passed",
+      "evidence": "state=FAILED, traffic=False"
+    },
+    {
+      "round": 108,
+      "track": "telemetry",
+      "check": "derive truthful activity state 108",
+      "status": "passed",
+      "evidence": "state=DELAY, traffic=False"
+    },
+    {
+      "round": 109,
+      "track": "telemetry",
+      "check": "derive truthful activity state 109",
+      "status": "passed",
+      "evidence": "state=INCOMPLETE, traffic=True"
+    },
+    {
+      "round": 110,
+      "track": "telemetry",
+      "check": "derive truthful activity state 110",
+      "status": "passed",
+      "evidence": "state=PROBE, traffic=False"
+    },
+    {
+      "round": 111,
+      "track": "telemetry",
+      "check": "derive truthful activity state 111",
+      "status": "passed",
+      "evidence": "state=PERMANENT, traffic=False"
+    },
+    {
+      "round": 112,
+      "track": "telemetry",
+      "check": "derive truthful activity state 112",
+      "status": "passed",
+      "evidence": "state=NOARP, traffic=False"
+    },
+    {
+      "round": 113,
+      "track": "telemetry",
+      "check": "derive truthful activity state 113",
+      "status": "passed",
+      "evidence": "state=STALE, traffic=False"
+    },
+    {
+      "round": 114,
+      "track": "telemetry",
+      "check": "derive truthful activity state 114",
+      "status": "passed",
+      "evidence": "state=REACHABLE, traffic=False"
+    },
+    {
+      "round": 115,
+      "track": "telemetry",
+      "check": "derive truthful activity state 115",
+      "status": "passed",
+      "evidence": "state=FAILED, traffic=True"
+    },
+    {
+      "round": 116,
+      "track": "telemetry",
+      "check": "derive truthful activity state 116",
+      "status": "passed",
+      "evidence": "state=DELAY, traffic=False"
+    },
+    {
+      "round": 117,
+      "track": "telemetry",
+      "check": "derive truthful activity state 117",
+      "status": "passed",
+      "evidence": "state=INCOMPLETE, traffic=False"
+    },
+    {
+      "round": 118,
+      "track": "telemetry",
+      "check": "derive truthful activity state 118",
+      "status": "passed",
+      "evidence": "state=PROBE, traffic=False"
+    },
+    {
+      "round": 119,
+      "track": "telemetry",
+      "check": "derive truthful activity state 119",
+      "status": "passed",
+      "evidence": "state=PERMANENT, traffic=False"
+    },
+    {
+      "round": 120,
+      "track": "telemetry",
+      "check": "derive truthful activity state 120",
+      "status": "passed",
+      "evidence": "state=NOARP, traffic=False"
+    },
+    {
+      "round": 121,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 1",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 122,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 2",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 123,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 3",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 124,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 4",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 125,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 5",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 126,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 6",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 127,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 7",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 128,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 8",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 129,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 9",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 130,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 10",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 131,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 11",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 132,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 12",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 133,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 13",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 134,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 14",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 135,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 15",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 136,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 16",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 137,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 17",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 138,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 18",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 139,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 19",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 140,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 20",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 141,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 21",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 142,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 22",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 143,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 23",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 144,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 24",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 145,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 25",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 146,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 26",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 147,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 27",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 148,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 28",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 149,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 29",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 150,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 30",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 151,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 31",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 152,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 32",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 153,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 33",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 154,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 34",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 155,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 35",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 156,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 36",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 157,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 37",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 158,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 38",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 159,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 39",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 160,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 40",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 161,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 41",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 162,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 42",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 163,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 43",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 164,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 44",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 165,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 45",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 166,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 46",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 167,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 47",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 168,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 48",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 169,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 49",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 170,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 50",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 171,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 51",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 172,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 52",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 173,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 53",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 174,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 54",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 175,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 55",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 176,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 56",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 177,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 57",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 178,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 58",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 179,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 59",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 180,
+      "track": "telemetry",
+      "check": "do not refresh stale neighbour forever 60",
+      "status": "passed",
+      "evidence": "one initial grace period"
+    },
+    {
+      "round": 181,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 1",
+      "status": "passed",
+      "evidence": "NoneType"
+    },
+    {
+      "round": 182,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 2",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 183,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 3",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 184,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 4",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 185,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 5",
+      "status": "passed",
+      "evidence": "list"
+    },
+    {
+      "round": 186,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 6",
+      "status": "passed",
+      "evidence": "dict"
+    },
+    {
+      "round": 187,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 7",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 188,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 8",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 189,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 9",
+      "status": "passed",
+      "evidence": "NoneType"
+    },
+    {
+      "round": 190,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 10",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 191,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 11",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 192,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 12",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 193,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 13",
+      "status": "passed",
+      "evidence": "list"
+    },
+    {
+      "round": 194,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 14",
+      "status": "passed",
+      "evidence": "dict"
+    },
+    {
+      "round": 195,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 15",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 196,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 16",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 197,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 17",
+      "status": "passed",
+      "evidence": "NoneType"
+    },
+    {
+      "round": 198,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 18",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 199,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 19",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 200,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 20",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 201,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 21",
+      "status": "passed",
+      "evidence": "list"
+    },
+    {
+      "round": 202,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 22",
+      "status": "passed",
+      "evidence": "dict"
+    },
+    {
+      "round": 203,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 23",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 204,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 24",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 205,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 25",
+      "status": "passed",
+      "evidence": "NoneType"
+    },
+    {
+      "round": 206,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 26",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 207,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 27",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 208,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 28",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 209,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 29",
+      "status": "passed",
+      "evidence": "list"
+    },
+    {
+      "round": 210,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 30",
+      "status": "passed",
+      "evidence": "dict"
+    },
+    {
+      "round": 211,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 31",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 212,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 32",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 213,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 33",
+      "status": "passed",
+      "evidence": "NoneType"
+    },
+    {
+      "round": 214,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 34",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 215,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 35",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 216,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 36",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 217,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 37",
+      "status": "passed",
+      "evidence": "list"
+    },
+    {
+      "round": 218,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 38",
+      "status": "passed",
+      "evidence": "dict"
+    },
+    {
+      "round": 219,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 39",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 220,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 40",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 221,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 41",
+      "status": "passed",
+      "evidence": "NoneType"
+    },
+    {
+      "round": 222,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 42",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 223,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 43",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 224,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 44",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 225,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 45",
+      "status": "passed",
+      "evidence": "list"
+    },
+    {
+      "round": 226,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 46",
+      "status": "passed",
+      "evidence": "dict"
+    },
+    {
+      "round": 227,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 47",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 228,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 48",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 229,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 49",
+      "status": "passed",
+      "evidence": "NoneType"
+    },
+    {
+      "round": 230,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 50",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 231,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 51",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 232,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 52",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 233,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 53",
+      "status": "passed",
+      "evidence": "list"
+    },
+    {
+      "round": 234,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 54",
+      "status": "passed",
+      "evidence": "dict"
+    },
+    {
+      "round": 235,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 55",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 236,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 56",
+      "status": "passed",
+      "evidence": "float"
+    },
+    {
+      "round": 237,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 57",
+      "status": "passed",
+      "evidence": "NoneType"
+    },
+    {
+      "round": 238,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 58",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 239,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 59",
+      "status": "passed",
+      "evidence": "str"
+    },
+    {
+      "round": 240,
+      "track": "telemetry",
+      "check": "survive counter reset or corrupt state 60",
+      "status": "passed",
+      "evidence": "int"
+    },
+    {
+      "round": 241,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 1",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 242,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 2",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 243,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 3",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 244,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 4",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 245,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 5",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 246,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 6",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 247,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 7",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 248,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 8",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 249,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 9",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 250,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 10",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 251,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 11",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 252,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 12",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 253,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 13",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 254,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 14",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 255,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 15",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 256,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 16",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 257,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 17",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 258,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 18",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 259,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 19",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 260,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 20",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 261,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 21",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 262,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 22",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 263,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 23",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 264,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 24",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 265,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 25",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 266,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 26",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 267,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 27",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 268,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 28",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 269,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 29",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 270,
+      "track": "telemetry",
+      "check": "sanitize collector snapshot 30",
+      "status": "passed",
+      "evidence": "size and type bounds"
+    },
+    {
+      "round": 271,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 1",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 272,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 2",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 273,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 3",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 274,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 4",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 275,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 5",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 276,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 6",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 277,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 7",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 278,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 8",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 279,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 9",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 280,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 10",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 281,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 11",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 282,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 12",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 283,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 13",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 284,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 14",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 285,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 15",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 286,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 16",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 287,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 17",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 288,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 18",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 289,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 19",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 290,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 20",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 291,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 21",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 292,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 22",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 293,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 23",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 294,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 24",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 295,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 25",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 296,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 26",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 297,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 27",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 298,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 28",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 299,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 29",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    },
+    {
+      "round": 300,
+      "track": "telemetry",
+      "check": "parse nft counter defensively 30",
+      "status": "passed",
+      "evidence": "malformed elements ignored"
+    }
+  ]
+}

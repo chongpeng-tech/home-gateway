@@ -1,0 +1,2409 @@
+{
+  "suite": "Home Gateway 300-round quality gate",
+  "rounds": 300,
+  "passed": 300,
+  "failed": 0,
+  "generated_at": "2026-07-05T23:19:00+0800",
+  "results": [
+    {
+      "round": 1,
+      "category": "routing-direct",
+      "check": "12306.cn is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.003,
+      "detail": ""
+    },
+    {
+      "round": 2,
+      "category": "routing-direct",
+      "check": "126.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 3,
+      "category": "routing-direct",
+      "check": "163.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 4,
+      "category": "routing-direct",
+      "check": "360buyimg.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 5,
+      "category": "routing-direct",
+      "check": "alicdn.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 6,
+      "category": "routing-direct",
+      "check": "alipay.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 7,
+      "category": "routing-direct",
+      "check": "aliyun.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 8,
+      "category": "routing-direct",
+      "check": "amap.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 9,
+      "category": "routing-direct",
+      "check": "autonavi.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 10,
+      "category": "routing-direct",
+      "check": "baidu.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 11,
+      "category": "routing-direct",
+      "check": "baidubce.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 12,
+      "category": "routing-direct",
+      "check": "baidupcs.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 13,
+      "category": "routing-direct",
+      "check": "bcebos.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 14,
+      "category": "routing-direct",
+      "check": "bdstatic.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 15,
+      "category": "routing-direct",
+      "check": "biliapi.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 16,
+      "category": "routing-direct",
+      "check": "bilibili.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 17,
+      "category": "routing-direct",
+      "check": "bilicdn1.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 18,
+      "category": "routing-direct",
+      "check": "bilivideo.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 19,
+      "category": "routing-direct",
+      "check": "bytedance.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 20,
+      "category": "routing-direct",
+      "check": "byteimg.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 21,
+      "category": "routing-direct",
+      "check": "cctv.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 22,
+      "category": "routing-direct",
+      "check": "cctvpic.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 23,
+      "category": "routing-direct",
+      "check": "cnki.net is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 24,
+      "category": "routing-direct",
+      "check": "csdn.net is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 25,
+      "category": "routing-direct",
+      "check": "ctrip.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 26,
+      "category": "routing-direct",
+      "check": "dianping.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 27,
+      "category": "routing-direct",
+      "check": "dingtalk.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 28,
+      "category": "routing-direct",
+      "check": "douyin.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 29,
+      "category": "routing-direct",
+      "check": "douyincdn.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 30,
+      "category": "routing-direct",
+      "check": "douyinpic.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 31,
+      "category": "routing-direct",
+      "check": "douyu.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 32,
+      "category": "routing-direct",
+      "check": "dpfile.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 33,
+      "category": "routing-direct",
+      "check": "ele.me is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 34,
+      "category": "routing-direct",
+      "check": "feishu.cn is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 35,
+      "category": "routing-direct",
+      "check": "gitee.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 36,
+      "category": "routing-direct",
+      "check": "gtimg.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 37,
+      "category": "routing-direct",
+      "check": "hdslb.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 38,
+      "category": "routing-direct",
+      "check": "huawei.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 39,
+      "category": "routing-direct",
+      "check": "huya.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 40,
+      "category": "routing-direct",
+      "check": "iqiyi.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 41,
+      "category": "routing-direct",
+      "check": "ixigua.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 42,
+      "category": "routing-direct",
+      "check": "jd.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 43,
+      "category": "routing-direct",
+      "check": "jdcloud.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 44,
+      "category": "routing-direct",
+      "check": "kingsoft.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 45,
+      "category": "routing-direct",
+      "check": "ks-cdn.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 46,
+      "category": "routing-direct",
+      "check": "kuaishou.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 47,
+      "category": "routing-direct",
+      "check": "kwimgs.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 48,
+      "category": "routing-direct",
+      "check": "meituan.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 49,
+      "category": "routing-direct",
+      "check": "mgtv.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 50,
+      "category": "routing-direct",
+      "check": "mi.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 51,
+      "category": "routing-direct",
+      "check": "miui.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 52,
+      "category": "routing-direct",
+      "check": "myqcloud.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 53,
+      "category": "routing-direct",
+      "check": "netease.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 54,
+      "category": "routing-direct",
+      "check": "oppo.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 55,
+      "category": "routing-direct",
+      "check": "pinduoduo.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 56,
+      "category": "routing-direct",
+      "check": "qiyi.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 57,
+      "category": "routing-direct",
+      "check": "qiyipic.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 58,
+      "category": "routing-direct",
+      "check": "qpic.cn is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 59,
+      "category": "routing-direct",
+      "check": "qq.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 60,
+      "category": "routing-direct",
+      "check": "qunar.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 61,
+      "category": "routing-direct",
+      "check": "sinaimg.cn is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 62,
+      "category": "routing-direct",
+      "check": "snssdk.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 63,
+      "category": "routing-direct",
+      "check": "taobao.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 64,
+      "category": "routing-direct",
+      "check": "tencent.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 65,
+      "category": "routing-direct",
+      "check": "tencent-cloud.net is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 66,
+      "category": "routing-direct",
+      "check": "tenpay.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 67,
+      "category": "routing-direct",
+      "check": "tmall.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 68,
+      "category": "routing-direct",
+      "check": "toutiao.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 69,
+      "category": "routing-direct",
+      "check": "toutiaocloud.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 70,
+      "category": "routing-direct",
+      "check": "tudou.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 71,
+      "category": "routing-direct",
+      "check": "vivo.com.cn is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 72,
+      "category": "routing-direct",
+      "check": "vmall.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 73,
+      "category": "routing-direct",
+      "check": "wechat.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 74,
+      "category": "routing-direct",
+      "check": "weibo.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 75,
+      "category": "routing-direct",
+      "check": "wps.cn is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 76,
+      "category": "routing-direct",
+      "check": "xhscdn.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 77,
+      "category": "routing-direct",
+      "check": "xiaohongshu.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 78,
+      "category": "routing-direct",
+      "check": "yangkeduo.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 79,
+      "category": "routing-direct",
+      "check": "youku.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 80,
+      "category": "routing-direct",
+      "check": "zhihu.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 81,
+      "category": "routing-direct",
+      "check": "zhimg.com is explicitly direct",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 82,
+      "category": "routing-proxy",
+      "check": "anthropic.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 83,
+      "category": "routing-proxy",
+      "check": "archive.org is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 84,
+      "category": "routing-proxy",
+      "check": "chatgpt.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 85,
+      "category": "routing-proxy",
+      "check": "claude.ai is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 86,
+      "category": "routing-proxy",
+      "check": "cloudflare.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 87,
+      "category": "routing-proxy",
+      "check": "cohere.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 88,
+      "category": "routing-proxy",
+      "check": "discord.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 89,
+      "category": "routing-proxy",
+      "check": "discord.gg is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 90,
+      "category": "routing-proxy",
+      "check": "discordapp.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 91,
+      "category": "routing-proxy",
+      "check": "docker.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 92,
+      "category": "routing-proxy",
+      "check": "docker.io is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 93,
+      "category": "routing-proxy",
+      "check": "dropbox.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 94,
+      "category": "routing-proxy",
+      "check": "fast.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 95,
+      "category": "routing-proxy",
+      "check": "fbcdn.net is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 96,
+      "category": "routing-proxy",
+      "check": "facebook.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 97,
+      "category": "routing-proxy",
+      "check": "ggpht.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 98,
+      "category": "routing-proxy",
+      "check": "github.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 99,
+      "category": "routing-proxy",
+      "check": "githubassets.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 100,
+      "category": "routing-proxy",
+      "check": "githubcopilot.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 101,
+      "category": "routing-proxy",
+      "check": "githubusercontent.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 102,
+      "category": "routing-proxy",
+      "check": "gmail.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 103,
+      "category": "routing-proxy",
+      "check": "google.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 104,
+      "category": "routing-proxy",
+      "check": "googleapis.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 105,
+      "category": "routing-proxy",
+      "check": "googleusercontent.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 106,
+      "category": "routing-proxy",
+      "check": "googlemail.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 107,
+      "category": "routing-proxy",
+      "check": "googlevideo.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 108,
+      "category": "routing-proxy",
+      "check": "grok.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 109,
+      "category": "routing-proxy",
+      "check": "gstatic.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 110,
+      "category": "routing-proxy",
+      "check": "hf.co is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 111,
+      "category": "routing-proxy",
+      "check": "huggingface.co is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 112,
+      "category": "routing-proxy",
+      "check": "instagram.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 113,
+      "category": "routing-proxy",
+      "check": "cdninstagram.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 114,
+      "category": "routing-proxy",
+      "check": "medium.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 115,
+      "category": "routing-proxy",
+      "check": "midjourney.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 116,
+      "category": "routing-proxy",
+      "check": "netflix.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 117,
+      "category": "routing-proxy",
+      "check": "nflxvideo.net is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 118,
+      "category": "routing-proxy",
+      "check": "notion.site is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 119,
+      "category": "routing-proxy",
+      "check": "notion.so is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 120,
+      "category": "routing-proxy",
+      "check": "npmjs.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 121,
+      "category": "routing-proxy",
+      "check": "oaiusercontent.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 122,
+      "category": "routing-proxy",
+      "check": "oaistatic.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 123,
+      "category": "routing-proxy",
+      "check": "openai.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 124,
+      "category": "routing-proxy",
+      "check": "perplexity.ai is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 125,
+      "category": "routing-proxy",
+      "check": "poe.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 126,
+      "category": "routing-proxy",
+      "check": "reddit.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 127,
+      "category": "routing-proxy",
+      "check": "redd.it is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 128,
+      "category": "routing-proxy",
+      "check": "redditstatic.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 129,
+      "category": "routing-proxy",
+      "check": "replicate.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 130,
+      "category": "routing-proxy",
+      "check": "scdn.co is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 131,
+      "category": "routing-proxy",
+      "check": "slack.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 132,
+      "category": "routing-proxy",
+      "check": "speedtest.net is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 133,
+      "category": "routing-proxy",
+      "check": "spotify.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 134,
+      "category": "routing-proxy",
+      "check": "t.co is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 135,
+      "category": "routing-proxy",
+      "check": "t.me is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 136,
+      "category": "routing-proxy",
+      "check": "telegram.me is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 137,
+      "category": "routing-proxy",
+      "check": "telegram.org is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 138,
+      "category": "routing-proxy",
+      "check": "twitch.tv is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 139,
+      "category": "routing-proxy",
+      "check": "ttvnw.net is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 140,
+      "category": "routing-proxy",
+      "check": "twimg.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 141,
+      "category": "routing-proxy",
+      "check": "twitter.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 142,
+      "category": "routing-proxy",
+      "check": "vercel.app is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 143,
+      "category": "routing-proxy",
+      "check": "whatsapp.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 144,
+      "category": "routing-proxy",
+      "check": "wikimedia.org is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 145,
+      "category": "routing-proxy",
+      "check": "wikipedia.org is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 146,
+      "category": "routing-proxy",
+      "check": "workers.dev is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 147,
+      "category": "routing-proxy",
+      "check": "x.ai is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 148,
+      "category": "routing-proxy",
+      "check": "x.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 149,
+      "category": "routing-proxy",
+      "check": "youtu.be is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 150,
+      "category": "routing-proxy",
+      "check": "youtube.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 151,
+      "category": "routing-proxy",
+      "check": "ytimg.com is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 152,
+      "category": "routing-proxy",
+      "check": "zoom.us is explicitly proxied",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 153,
+      "category": "config-valid",
+      "check": "valid config variant 1",
+      "status": "passed",
+      "duration_ms": 2.044,
+      "detail": ""
+    },
+    {
+      "round": 154,
+      "category": "config-valid",
+      "check": "valid config variant 2",
+      "status": "passed",
+      "duration_ms": 1.764,
+      "detail": ""
+    },
+    {
+      "round": 155,
+      "category": "config-valid",
+      "check": "valid config variant 3",
+      "status": "passed",
+      "duration_ms": 1.76,
+      "detail": ""
+    },
+    {
+      "round": 156,
+      "category": "config-valid",
+      "check": "valid config variant 4",
+      "status": "passed",
+      "duration_ms": 2.161,
+      "detail": ""
+    },
+    {
+      "round": 157,
+      "category": "config-valid",
+      "check": "valid config variant 5",
+      "status": "passed",
+      "duration_ms": 1.73,
+      "detail": ""
+    },
+    {
+      "round": 158,
+      "category": "config-valid",
+      "check": "valid config variant 6",
+      "status": "passed",
+      "duration_ms": 1.74,
+      "detail": ""
+    },
+    {
+      "round": 159,
+      "category": "config-valid",
+      "check": "valid config variant 7",
+      "status": "passed",
+      "duration_ms": 1.775,
+      "detail": ""
+    },
+    {
+      "round": 160,
+      "category": "config-valid",
+      "check": "valid config variant 8",
+      "status": "passed",
+      "duration_ms": 1.767,
+      "detail": ""
+    },
+    {
+      "round": 161,
+      "category": "config-valid",
+      "check": "valid config variant 9",
+      "status": "passed",
+      "duration_ms": 1.595,
+      "detail": ""
+    },
+    {
+      "round": 162,
+      "category": "config-valid",
+      "check": "valid config variant 10",
+      "status": "passed",
+      "duration_ms": 1.585,
+      "detail": ""
+    },
+    {
+      "round": 163,
+      "category": "config-valid",
+      "check": "valid config variant 11",
+      "status": "passed",
+      "duration_ms": 1.568,
+      "detail": ""
+    },
+    {
+      "round": 164,
+      "category": "config-valid",
+      "check": "valid config variant 12",
+      "status": "passed",
+      "duration_ms": 1.583,
+      "detail": ""
+    },
+    {
+      "round": 165,
+      "category": "config-valid",
+      "check": "valid config variant 13",
+      "status": "passed",
+      "duration_ms": 1.588,
+      "detail": ""
+    },
+    {
+      "round": 166,
+      "category": "config-valid",
+      "check": "valid config variant 14",
+      "status": "passed",
+      "duration_ms": 1.59,
+      "detail": ""
+    },
+    {
+      "round": 167,
+      "category": "config-valid",
+      "check": "valid config variant 15",
+      "status": "passed",
+      "duration_ms": 1.909,
+      "detail": ""
+    },
+    {
+      "round": 168,
+      "category": "config-valid",
+      "check": "valid config variant 16",
+      "status": "passed",
+      "duration_ms": 2.861,
+      "detail": ""
+    },
+    {
+      "round": 169,
+      "category": "config-valid",
+      "check": "valid config variant 17",
+      "status": "passed",
+      "duration_ms": 2.905,
+      "detail": ""
+    },
+    {
+      "round": 170,
+      "category": "config-valid",
+      "check": "valid config variant 18",
+      "status": "passed",
+      "duration_ms": 2.827,
+      "detail": ""
+    },
+    {
+      "round": 171,
+      "category": "config-valid",
+      "check": "valid config variant 19",
+      "status": "passed",
+      "duration_ms": 2.263,
+      "detail": ""
+    },
+    {
+      "round": 172,
+      "category": "config-valid",
+      "check": "valid config variant 20",
+      "status": "passed",
+      "duration_ms": 1.912,
+      "detail": ""
+    },
+    {
+      "round": 173,
+      "category": "config-valid",
+      "check": "valid config variant 21",
+      "status": "passed",
+      "duration_ms": 1.888,
+      "detail": ""
+    },
+    {
+      "round": 174,
+      "category": "config-valid",
+      "check": "valid config variant 22",
+      "status": "passed",
+      "duration_ms": 1.846,
+      "detail": ""
+    },
+    {
+      "round": 175,
+      "category": "config-valid",
+      "check": "valid config variant 23",
+      "status": "passed",
+      "duration_ms": 1.747,
+      "detail": ""
+    },
+    {
+      "round": 176,
+      "category": "config-valid",
+      "check": "valid config variant 24",
+      "status": "passed",
+      "duration_ms": 1.646,
+      "detail": ""
+    },
+    {
+      "round": 177,
+      "category": "config-invalid",
+      "check": "invalid domain variant 1 rejected",
+      "status": "passed",
+      "duration_ms": 0.15,
+      "detail": ""
+    },
+    {
+      "round": 178,
+      "category": "config-invalid",
+      "check": "invalid domain variant 2 rejected",
+      "status": "passed",
+      "duration_ms": 0.127,
+      "detail": ""
+    },
+    {
+      "round": 179,
+      "category": "config-invalid",
+      "check": "invalid domain variant 3 rejected",
+      "status": "passed",
+      "duration_ms": 0.119,
+      "detail": ""
+    },
+    {
+      "round": 180,
+      "category": "config-invalid",
+      "check": "invalid domain variant 4 rejected",
+      "status": "passed",
+      "duration_ms": 0.125,
+      "detail": ""
+    },
+    {
+      "round": 181,
+      "category": "config-invalid",
+      "check": "invalid domain variant 5 rejected",
+      "status": "passed",
+      "duration_ms": 0.165,
+      "detail": ""
+    },
+    {
+      "round": 182,
+      "category": "config-invalid",
+      "check": "invalid domain variant 6 rejected",
+      "status": "passed",
+      "duration_ms": 0.135,
+      "detail": ""
+    },
+    {
+      "round": 183,
+      "category": "config-invalid",
+      "check": "invalid domain variant 7 rejected",
+      "status": "passed",
+      "duration_ms": 0.124,
+      "detail": ""
+    },
+    {
+      "round": 184,
+      "category": "config-invalid",
+      "check": "invalid domain variant 8 rejected",
+      "status": "passed",
+      "duration_ms": 0.122,
+      "detail": ""
+    },
+    {
+      "round": 185,
+      "category": "config-invalid",
+      "check": "invalid domain variant 9 rejected",
+      "status": "passed",
+      "duration_ms": 0.123,
+      "detail": ""
+    },
+    {
+      "round": 186,
+      "category": "config-invalid",
+      "check": "invalid domain variant 10 rejected",
+      "status": "passed",
+      "duration_ms": 0.141,
+      "detail": ""
+    },
+    {
+      "round": 187,
+      "category": "config-invalid",
+      "check": "invalid domain variant 11 rejected",
+      "status": "passed",
+      "duration_ms": 0.135,
+      "detail": ""
+    },
+    {
+      "round": 188,
+      "category": "config-invalid",
+      "check": "invalid domain variant 12 rejected",
+      "status": "passed",
+      "duration_ms": 0.124,
+      "detail": ""
+    },
+    {
+      "round": 189,
+      "category": "config-invalid",
+      "check": "invalid domain variant 13 rejected",
+      "status": "passed",
+      "duration_ms": 0.119,
+      "detail": ""
+    },
+    {
+      "round": 190,
+      "category": "config-invalid",
+      "check": "invalid domain variant 14 rejected",
+      "status": "passed",
+      "duration_ms": 0.122,
+      "detail": ""
+    },
+    {
+      "round": 191,
+      "category": "config-invalid",
+      "check": "invalid domain variant 15 rejected",
+      "status": "passed",
+      "duration_ms": 0.129,
+      "detail": ""
+    },
+    {
+      "round": 192,
+      "category": "config-invalid",
+      "check": "invalid domain variant 16 rejected",
+      "status": "passed",
+      "duration_ms": 0.13,
+      "detail": ""
+    },
+    {
+      "round": 193,
+      "category": "config-invalid",
+      "check": "invalid domain variant 17 rejected",
+      "status": "passed",
+      "duration_ms": 0.131,
+      "detail": ""
+    },
+    {
+      "round": 194,
+      "category": "config-invalid",
+      "check": "invalid domain variant 18 rejected",
+      "status": "passed",
+      "duration_ms": 0.178,
+      "detail": ""
+    },
+    {
+      "round": 195,
+      "category": "config-invalid",
+      "check": "invalid domain variant 19 rejected",
+      "status": "passed",
+      "duration_ms": 0.197,
+      "detail": ""
+    },
+    {
+      "round": 196,
+      "category": "config-invalid",
+      "check": "invalid domain variant 20 rejected",
+      "status": "passed",
+      "duration_ms": 0.199,
+      "detail": ""
+    },
+    {
+      "round": 197,
+      "category": "config-invalid",
+      "check": "invalid domain variant 21 rejected",
+      "status": "passed",
+      "duration_ms": 0.216,
+      "detail": ""
+    },
+    {
+      "round": 198,
+      "category": "config-invalid",
+      "check": "invalid domain variant 22 rejected",
+      "status": "passed",
+      "duration_ms": 0.186,
+      "detail": ""
+    },
+    {
+      "round": 199,
+      "category": "config-invalid",
+      "check": "invalid domain variant 23 rejected",
+      "status": "passed",
+      "duration_ms": 0.125,
+      "detail": ""
+    },
+    {
+      "round": 200,
+      "category": "config-invalid",
+      "check": "invalid domain variant 24 rejected",
+      "status": "passed",
+      "duration_ms": 0.128,
+      "detail": ""
+    },
+    {
+      "round": 201,
+      "category": "auth-password",
+      "check": "password round trip 1",
+      "status": "passed",
+      "duration_ms": 128.047,
+      "detail": ""
+    },
+    {
+      "round": 202,
+      "category": "auth-password",
+      "check": "password round trip 2",
+      "status": "passed",
+      "duration_ms": 120.272,
+      "detail": ""
+    },
+    {
+      "round": 203,
+      "category": "auth-password",
+      "check": "password round trip 3",
+      "status": "passed",
+      "duration_ms": 146.696,
+      "detail": ""
+    },
+    {
+      "round": 204,
+      "category": "auth-password",
+      "check": "password round trip 4",
+      "status": "passed",
+      "duration_ms": 128.006,
+      "detail": ""
+    },
+    {
+      "round": 205,
+      "category": "auth-password",
+      "check": "password round trip 5",
+      "status": "passed",
+      "duration_ms": 149.056,
+      "detail": ""
+    },
+    {
+      "round": 206,
+      "category": "auth-password",
+      "check": "password round trip 6",
+      "status": "passed",
+      "duration_ms": 125.523,
+      "detail": ""
+    },
+    {
+      "round": 207,
+      "category": "auth-password",
+      "check": "password round trip 7",
+      "status": "passed",
+      "duration_ms": 128.265,
+      "detail": ""
+    },
+    {
+      "round": 208,
+      "category": "auth-password",
+      "check": "password round trip 8",
+      "status": "passed",
+      "duration_ms": 116.661,
+      "detail": ""
+    },
+    {
+      "round": 209,
+      "category": "auth-password",
+      "check": "password round trip 9",
+      "status": "passed",
+      "duration_ms": 125.619,
+      "detail": ""
+    },
+    {
+      "round": 210,
+      "category": "auth-password",
+      "check": "password round trip 10",
+      "status": "passed",
+      "duration_ms": 118.566,
+      "detail": ""
+    },
+    {
+      "round": 211,
+      "category": "auth-password",
+      "check": "wrong password rejected 1",
+      "status": "passed",
+      "duration_ms": 120.915,
+      "detail": ""
+    },
+    {
+      "round": 212,
+      "category": "auth-password",
+      "check": "wrong password rejected 2",
+      "status": "passed",
+      "duration_ms": 137.484,
+      "detail": ""
+    },
+    {
+      "round": 213,
+      "category": "auth-password",
+      "check": "wrong password rejected 3",
+      "status": "passed",
+      "duration_ms": 116.502,
+      "detail": ""
+    },
+    {
+      "round": 214,
+      "category": "auth-password",
+      "check": "wrong password rejected 4",
+      "status": "passed",
+      "duration_ms": 127.234,
+      "detail": ""
+    },
+    {
+      "round": 215,
+      "category": "auth-password",
+      "check": "wrong password rejected 5",
+      "status": "passed",
+      "duration_ms": 116.477,
+      "detail": ""
+    },
+    {
+      "round": 216,
+      "category": "auth-password",
+      "check": "wrong password rejected 6",
+      "status": "passed",
+      "duration_ms": 126.135,
+      "detail": ""
+    },
+    {
+      "round": 217,
+      "category": "auth-password",
+      "check": "wrong password rejected 7",
+      "status": "passed",
+      "duration_ms": 119.575,
+      "detail": ""
+    },
+    {
+      "round": 218,
+      "category": "auth-password",
+      "check": "wrong password rejected 8",
+      "status": "passed",
+      "duration_ms": 116.02,
+      "detail": ""
+    },
+    {
+      "round": 219,
+      "category": "auth-password",
+      "check": "wrong password rejected 9",
+      "status": "passed",
+      "duration_ms": 117.851,
+      "detail": ""
+    },
+    {
+      "round": 220,
+      "category": "auth-password",
+      "check": "wrong password rejected 10",
+      "status": "passed",
+      "duration_ms": 122.676,
+      "detail": ""
+    },
+    {
+      "round": 221,
+      "category": "auth-session",
+      "check": "session available 1",
+      "status": "passed",
+      "duration_ms": 0.005,
+      "detail": ""
+    },
+    {
+      "round": 222,
+      "category": "auth-session",
+      "check": "session available 2",
+      "status": "passed",
+      "duration_ms": 0.002,
+      "detail": ""
+    },
+    {
+      "round": 223,
+      "category": "auth-session",
+      "check": "session available 3",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 224,
+      "category": "auth-session",
+      "check": "session available 4",
+      "status": "passed",
+      "duration_ms": 0.002,
+      "detail": ""
+    },
+    {
+      "round": 225,
+      "category": "auth-session",
+      "check": "session available 5",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 226,
+      "category": "auth-session",
+      "check": "session cap enforced 1",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 227,
+      "category": "auth-session",
+      "check": "session cap enforced 2",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 228,
+      "category": "auth-session",
+      "check": "session cap enforced 3",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 229,
+      "category": "auth-session",
+      "check": "session cap enforced 4",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 230,
+      "category": "auth-session",
+      "check": "session cap enforced 5",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 231,
+      "category": "frontend",
+      "check": "document language is Chinese",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 232,
+      "category": "frontend",
+      "check": "all element IDs are unique",
+      "status": "passed",
+      "duration_ms": 0.014,
+      "detail": ""
+    },
+    {
+      "round": 233,
+      "category": "frontend",
+      "check": "all controls have explicit labels",
+      "status": "passed",
+      "duration_ms": 0.002,
+      "detail": ""
+    },
+    {
+      "round": 234,
+      "category": "frontend",
+      "check": "buttons declare behavior",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 235,
+      "category": "frontend",
+      "check": "no external runtime assets",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 236,
+      "category": "frontend",
+      "check": "viewport metadata exists",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 237,
+      "category": "frontend",
+      "check": "description metadata exists",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 238,
+      "category": "frontend",
+      "check": "skip link exists",
+      "status": "passed",
+      "duration_ms": 0.002,
+      "detail": ""
+    },
+    {
+      "round": 239,
+      "category": "frontend",
+      "check": "main region is focusable",
+      "status": "passed",
+      "duration_ms": 0.007,
+      "detail": ""
+    },
+    {
+      "round": 240,
+      "category": "frontend",
+      "check": "toast is live region",
+      "status": "passed",
+      "duration_ms": 0.021,
+      "detail": ""
+    },
+    {
+      "round": 241,
+      "category": "frontend",
+      "check": "busy state is live region",
+      "status": "passed",
+      "duration_ms": 0.031,
+      "detail": ""
+    },
+    {
+      "round": 242,
+      "category": "frontend",
+      "check": "navigation exposes current page",
+      "status": "passed",
+      "duration_ms": 0.002,
+      "detail": ""
+    },
+    {
+      "round": 243,
+      "category": "frontend",
+      "check": "password maximum is bounded",
+      "status": "passed",
+      "duration_ms": 0.003,
+      "detail": ""
+    },
+    {
+      "round": 244,
+      "category": "frontend",
+      "check": "node secret maximum is bounded",
+      "status": "passed",
+      "duration_ms": 0.017,
+      "detail": ""
+    },
+    {
+      "round": 245,
+      "category": "frontend",
+      "check": "dangerous action uses dialog",
+      "status": "passed",
+      "duration_ms": 0.027,
+      "detail": ""
+    },
+    {
+      "round": 246,
+      "category": "frontend",
+      "check": "theme control exists",
+      "status": "passed",
+      "duration_ms": 0.005,
+      "detail": ""
+    },
+    {
+      "round": 247,
+      "category": "frontend",
+      "check": "reduced motion is honored",
+      "status": "passed",
+      "duration_ms": 0.015,
+      "detail": ""
+    },
+    {
+      "round": 248,
+      "category": "frontend",
+      "check": "high contrast is honored",
+      "status": "passed",
+      "duration_ms": 0.014,
+      "detail": ""
+    },
+    {
+      "round": 249,
+      "category": "frontend",
+      "check": "safe area is honored",
+      "status": "passed",
+      "duration_ms": 0.011,
+      "detail": ""
+    },
+    {
+      "round": 250,
+      "category": "frontend",
+      "check": "mobile breakpoint exists",
+      "status": "passed",
+      "duration_ms": 0.01,
+      "detail": ""
+    },
+    {
+      "round": 251,
+      "category": "frontend",
+      "check": "small phone breakpoint exists",
+      "status": "passed",
+      "duration_ms": 0.011,
+      "detail": ""
+    },
+    {
+      "round": 252,
+      "category": "frontend",
+      "check": "touch targets are at least 44px",
+      "status": "passed",
+      "duration_ms": 0.016,
+      "detail": ""
+    },
+    {
+      "round": 253,
+      "category": "frontend",
+      "check": "keyboard save shortcut exists",
+      "status": "passed",
+      "duration_ms": 0.016,
+      "detail": ""
+    },
+    {
+      "round": 254,
+      "category": "frontend",
+      "check": "unsaved changes are protected",
+      "status": "passed",
+      "duration_ms": 0.02,
+      "detail": ""
+    },
+    {
+      "round": 255,
+      "category": "frontend",
+      "check": "requests have timeout handling",
+      "status": "passed",
+      "duration_ms": 0.003,
+      "detail": ""
+    },
+    {
+      "round": 256,
+      "category": "frontend",
+      "check": "duplicate submissions are disabled",
+      "status": "passed",
+      "duration_ms": 0.036,
+      "detail": ""
+    },
+    {
+      "round": 257,
+      "category": "frontend",
+      "check": "invalid JSON has inline feedback",
+      "status": "passed",
+      "duration_ms": 0.014,
+      "detail": ""
+    },
+    {
+      "round": 258,
+      "category": "frontend",
+      "check": "routing conflicts are detected",
+      "status": "passed",
+      "duration_ms": 0.02,
+      "detail": ""
+    },
+    {
+      "round": 259,
+      "category": "frontend",
+      "check": "offline events are surfaced",
+      "status": "passed",
+      "duration_ms": 0.014,
+      "detail": ""
+    },
+    {
+      "round": 260,
+      "category": "frontend",
+      "check": "URL hash navigation works",
+      "status": "passed",
+      "duration_ms": 0.028,
+      "detail": ""
+    },
+    {
+      "round": 261,
+      "category": "frontend",
+      "check": "password reveal is accessible",
+      "status": "passed",
+      "duration_ms": 0.022,
+      "detail": ""
+    },
+    {
+      "round": 262,
+      "category": "frontend",
+      "check": "catalog can be restored",
+      "status": "passed",
+      "duration_ms": 0.02,
+      "detail": ""
+    },
+    {
+      "round": 263,
+      "category": "frontend",
+      "check": "service categories are rendered safely",
+      "status": "passed",
+      "duration_ms": 0.006,
+      "detail": ""
+    },
+    {
+      "round": 264,
+      "category": "frontend",
+      "check": "dark theme variables exist",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 265,
+      "category": "frontend",
+      "check": "iPad layout breakpoint exists",
+      "status": "passed",
+      "duration_ms": 0.011,
+      "detail": ""
+    },
+    {
+      "round": 266,
+      "category": "operations",
+      "check": "installer fails fast",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 267,
+      "category": "operations",
+      "check": "installer requires root",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 268,
+      "category": "operations",
+      "check": "installer validates admin port",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 269,
+      "category": "operations",
+      "check": "APT key uses TLS",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 270,
+      "category": "operations",
+      "check": "APT source pins signing key",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 271,
+      "category": "operations",
+      "check": "IPv4 forwarding is persistent",
+      "status": "passed",
+      "duration_ms": 0.003,
+      "detail": ""
+    },
+    {
+      "round": 272,
+      "category": "operations",
+      "check": "source mark validation is configured",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 273,
+      "category": "operations",
+      "check": "nftables is enabled",
+      "status": "passed",
+      "duration_ms": 0.002,
+      "detail": ""
+    },
+    {
+      "round": 274,
+      "category": "operations",
+      "check": "v2rayA starts automatically",
+      "status": "passed",
+      "duration_ms": 0.002,
+      "detail": ""
+    },
+    {
+      "round": 275,
+      "category": "operations",
+      "check": "UFW restricts 10/8",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 276,
+      "category": "operations",
+      "check": "UFW restricts 172.16/12",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 277,
+      "category": "operations",
+      "check": "UFW restricts 192.168/16",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 278,
+      "category": "operations",
+      "check": "backup pauses database writes",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 279,
+      "category": "operations",
+      "check": "backup output is private",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 280,
+      "category": "operations",
+      "check": "restore validates archive paths",
+      "status": "passed",
+      "duration_ms": 0.002,
+      "detail": ""
+    },
+    {
+      "round": 281,
+      "category": "operations",
+      "check": "restore makes safety backup",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 282,
+      "category": "operations",
+      "check": "diagnostics check service",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 283,
+      "category": "operations",
+      "check": "diagnostics check forwarding",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 284,
+      "category": "operations",
+      "check": "diagnostics check nftables",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 285,
+      "category": "operations",
+      "check": "documentation forbids public exposure",
+      "status": "passed",
+      "duration_ms": 0.004,
+      "detail": ""
+    },
+    {
+      "round": 286,
+      "category": "sing-box",
+      "check": "TUN inbound is first",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 287,
+      "category": "sing-box",
+      "check": "auto route enabled",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 288,
+      "category": "sing-box",
+      "check": "auto redirect enabled",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 289,
+      "category": "sing-box",
+      "check": "strict route enabled",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 290,
+      "category": "sing-box",
+      "check": "DNS hijack exists",
+      "status": "passed",
+      "duration_ms": 0.009,
+      "detail": ""
+    },
+    {
+      "round": 291,
+      "category": "sing-box",
+      "check": "private IP bypass exists",
+      "status": "passed",
+      "duration_ms": 0.002,
+      "detail": ""
+    },
+    {
+      "round": 292,
+      "category": "sing-box",
+      "check": "China geosite is direct",
+      "status": "passed",
+      "duration_ms": 0.006,
+      "detail": ""
+    },
+    {
+      "round": 293,
+      "category": "sing-box",
+      "check": "China GeoIP is direct",
+      "status": "passed",
+      "duration_ms": 0.002,
+      "detail": ""
+    },
+    {
+      "round": 294,
+      "category": "sing-box",
+      "check": "default route is proxy",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 295,
+      "category": "sing-box",
+      "check": "global DNS detours proxy",
+      "status": "passed",
+      "duration_ms": 0.002,
+      "detail": ""
+    },
+    {
+      "round": 296,
+      "category": "sing-box",
+      "check": "DNS uses IPv4 default",
+      "status": "passed",
+      "duration_ms": 0.0,
+      "detail": ""
+    },
+    {
+      "round": 297,
+      "category": "sing-box",
+      "check": "mixed proxy is loopback only",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "detail": ""
+    },
+    {
+      "round": 298,
+      "category": "sing-box",
+      "check": "remote rules update daily",
+      "status": "passed",
+      "duration_ms": 0.002,
+      "detail": ""
+    },
+    {
+      "round": 299,
+      "category": "sing-box",
+      "check": "advanced fields cannot replace server",
+      "status": "passed",
+      "duration_ms": 0.024,
+      "detail": ""
+    },
+    {
+      "round": 300,
+      "category": "sing-box",
+      "check": "advanced fields cannot replace tag",
+      "status": "passed",
+      "duration_ms": 0.01,
+      "detail": ""
+    }
+  ]
+}

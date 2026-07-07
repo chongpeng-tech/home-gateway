@@ -1,0 +1,2418 @@
+{
+  "track": "performance",
+  "rounds": 300,
+  "passed": 300,
+  "failed": 0,
+  "metrics": {
+    "disk_load_median_ms": 0.1894498709589243,
+    "cache_load_median_ms": 0.04730001091957092,
+    "cache_load_p95_ms": 0.05459971725940704,
+    "render_median_ms": 0.00909995287656784,
+    "render_p95_ms": 0.013200100511312485,
+    "static_median_ms": 0.3154999576508999,
+    "static_p95_ms": 0.47209998592734337,
+    "css_gzip_ratio": 0.2129881232253534
+  },
+  "results": [
+    {
+      "round": 1,
+      "track": "performance",
+      "check": "cached config load 1",
+      "status": "passed",
+      "duration_ms": 0.0011,
+      "evidence": "0.0662 ms"
+    },
+    {
+      "round": 2,
+      "track": "performance",
+      "check": "cached config load 2",
+      "status": "passed",
+      "duration_ms": 0.0003,
+      "evidence": "0.0508 ms"
+    },
+    {
+      "round": 3,
+      "track": "performance",
+      "check": "cached config load 3",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0494 ms"
+    },
+    {
+      "round": 4,
+      "track": "performance",
+      "check": "cached config load 4",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0475 ms"
+    },
+    {
+      "round": 5,
+      "track": "performance",
+      "check": "cached config load 5",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0491 ms"
+    },
+    {
+      "round": 6,
+      "track": "performance",
+      "check": "cached config load 6",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0483 ms"
+    },
+    {
+      "round": 7,
+      "track": "performance",
+      "check": "cached config load 7",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0474 ms"
+    },
+    {
+      "round": 8,
+      "track": "performance",
+      "check": "cached config load 8",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0476 ms"
+    },
+    {
+      "round": 9,
+      "track": "performance",
+      "check": "cached config load 9",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0476 ms"
+    },
+    {
+      "round": 10,
+      "track": "performance",
+      "check": "cached config load 10",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0474 ms"
+    },
+    {
+      "round": 11,
+      "track": "performance",
+      "check": "cached config load 11",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0494 ms"
+    },
+    {
+      "round": 12,
+      "track": "performance",
+      "check": "cached config load 12",
+      "status": "passed",
+      "duration_ms": 0.0003,
+      "evidence": "0.0524 ms"
+    },
+    {
+      "round": 13,
+      "track": "performance",
+      "check": "cached config load 13",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0605 ms"
+    },
+    {
+      "round": 14,
+      "track": "performance",
+      "check": "cached config load 14",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0494 ms"
+    },
+    {
+      "round": 15,
+      "track": "performance",
+      "check": "cached config load 15",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0490 ms"
+    },
+    {
+      "round": 16,
+      "track": "performance",
+      "check": "cached config load 16",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0501 ms"
+    },
+    {
+      "round": 17,
+      "track": "performance",
+      "check": "cached config load 17",
+      "status": "passed",
+      "duration_ms": 0.0003,
+      "evidence": "0.0510 ms"
+    },
+    {
+      "round": 18,
+      "track": "performance",
+      "check": "cached config load 18",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0497 ms"
+    },
+    {
+      "round": 19,
+      "track": "performance",
+      "check": "cached config load 19",
+      "status": "passed",
+      "duration_ms": 0.0004,
+      "evidence": "0.0512 ms"
+    },
+    {
+      "round": 20,
+      "track": "performance",
+      "check": "cached config load 20",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0619 ms"
+    },
+    {
+      "round": 21,
+      "track": "performance",
+      "check": "cached config load 21",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0546 ms"
+    },
+    {
+      "round": 22,
+      "track": "performance",
+      "check": "cached config load 22",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0473 ms"
+    },
+    {
+      "round": 23,
+      "track": "performance",
+      "check": "cached config load 23",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0485 ms"
+    },
+    {
+      "round": 24,
+      "track": "performance",
+      "check": "cached config load 24",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0479 ms"
+    },
+    {
+      "round": 25,
+      "track": "performance",
+      "check": "cached config load 25",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0467 ms"
+    },
+    {
+      "round": 26,
+      "track": "performance",
+      "check": "cached config load 26",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0496 ms"
+    },
+    {
+      "round": 27,
+      "track": "performance",
+      "check": "cached config load 27",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0489 ms"
+    },
+    {
+      "round": 28,
+      "track": "performance",
+      "check": "cached config load 28",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0473 ms"
+    },
+    {
+      "round": 29,
+      "track": "performance",
+      "check": "cached config load 29",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0478 ms"
+    },
+    {
+      "round": 30,
+      "track": "performance",
+      "check": "cached config load 30",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0469 ms"
+    },
+    {
+      "round": 31,
+      "track": "performance",
+      "check": "cached config load 31",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0471 ms"
+    },
+    {
+      "round": 32,
+      "track": "performance",
+      "check": "cached config load 32",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0506 ms"
+    },
+    {
+      "round": 33,
+      "track": "performance",
+      "check": "cached config load 33",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0467 ms"
+    },
+    {
+      "round": 34,
+      "track": "performance",
+      "check": "cached config load 34",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0474 ms"
+    },
+    {
+      "round": 35,
+      "track": "performance",
+      "check": "cached config load 35",
+      "status": "passed",
+      "duration_ms": 0.0003,
+      "evidence": "0.0477 ms"
+    },
+    {
+      "round": 36,
+      "track": "performance",
+      "check": "cached config load 36",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0473 ms"
+    },
+    {
+      "round": 37,
+      "track": "performance",
+      "check": "cached config load 37",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0465 ms"
+    },
+    {
+      "round": 38,
+      "track": "performance",
+      "check": "cached config load 38",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0468 ms"
+    },
+    {
+      "round": 39,
+      "track": "performance",
+      "check": "cached config load 39",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0467 ms"
+    },
+    {
+      "round": 40,
+      "track": "performance",
+      "check": "cached config load 40",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0468 ms"
+    },
+    {
+      "round": 41,
+      "track": "performance",
+      "check": "cached config load 41",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0484 ms"
+    },
+    {
+      "round": 42,
+      "track": "performance",
+      "check": "cached config load 42",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0472 ms"
+    },
+    {
+      "round": 43,
+      "track": "performance",
+      "check": "cached config load 43",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0470 ms"
+    },
+    {
+      "round": 44,
+      "track": "performance",
+      "check": "cached config load 44",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0468 ms"
+    },
+    {
+      "round": 45,
+      "track": "performance",
+      "check": "cached config load 45",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0466 ms"
+    },
+    {
+      "round": 46,
+      "track": "performance",
+      "check": "cached config load 46",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0478 ms"
+    },
+    {
+      "round": 47,
+      "track": "performance",
+      "check": "cached config load 47",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0480 ms"
+    },
+    {
+      "round": 48,
+      "track": "performance",
+      "check": "cached config load 48",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0465 ms"
+    },
+    {
+      "round": 49,
+      "track": "performance",
+      "check": "cached config load 49",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0470 ms"
+    },
+    {
+      "round": 50,
+      "track": "performance",
+      "check": "cached config load 50",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0471 ms"
+    },
+    {
+      "round": 51,
+      "track": "performance",
+      "check": "cached config load 51",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0477 ms"
+    },
+    {
+      "round": 52,
+      "track": "performance",
+      "check": "cached config load 52",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.1441 ms"
+    },
+    {
+      "round": 53,
+      "track": "performance",
+      "check": "cached config load 53",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0564 ms"
+    },
+    {
+      "round": 54,
+      "track": "performance",
+      "check": "cached config load 54",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0476 ms"
+    },
+    {
+      "round": 55,
+      "track": "performance",
+      "check": "cached config load 55",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0473 ms"
+    },
+    {
+      "round": 56,
+      "track": "performance",
+      "check": "cached config load 56",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0476 ms"
+    },
+    {
+      "round": 57,
+      "track": "performance",
+      "check": "cached config load 57",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0466 ms"
+    },
+    {
+      "round": 58,
+      "track": "performance",
+      "check": "cached config load 58",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0471 ms"
+    },
+    {
+      "round": 59,
+      "track": "performance",
+      "check": "cached config load 59",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0479 ms"
+    },
+    {
+      "round": 60,
+      "track": "performance",
+      "check": "cached config load 60",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0470 ms"
+    },
+    {
+      "round": 61,
+      "track": "performance",
+      "check": "cached config load 61",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0465 ms"
+    },
+    {
+      "round": 62,
+      "track": "performance",
+      "check": "cached config load 62",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0468 ms"
+    },
+    {
+      "round": 63,
+      "track": "performance",
+      "check": "cached config load 63",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0467 ms"
+    },
+    {
+      "round": 64,
+      "track": "performance",
+      "check": "cached config load 64",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0466 ms"
+    },
+    {
+      "round": 65,
+      "track": "performance",
+      "check": "cached config load 65",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0476 ms"
+    },
+    {
+      "round": 66,
+      "track": "performance",
+      "check": "cached config load 66",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0470 ms"
+    },
+    {
+      "round": 67,
+      "track": "performance",
+      "check": "cached config load 67",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0465 ms"
+    },
+    {
+      "round": 68,
+      "track": "performance",
+      "check": "cached config load 68",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0458 ms"
+    },
+    {
+      "round": 69,
+      "track": "performance",
+      "check": "cached config load 69",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0462 ms"
+    },
+    {
+      "round": 70,
+      "track": "performance",
+      "check": "cached config load 70",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0492 ms"
+    },
+    {
+      "round": 71,
+      "track": "performance",
+      "check": "cached config load 71",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0483 ms"
+    },
+    {
+      "round": 72,
+      "track": "performance",
+      "check": "cached config load 72",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0461 ms"
+    },
+    {
+      "round": 73,
+      "track": "performance",
+      "check": "cached config load 73",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0467 ms"
+    },
+    {
+      "round": 74,
+      "track": "performance",
+      "check": "cached config load 74",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0463 ms"
+    },
+    {
+      "round": 75,
+      "track": "performance",
+      "check": "cached config load 75",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0467 ms"
+    },
+    {
+      "round": 76,
+      "track": "performance",
+      "check": "cached config load 76",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0473 ms"
+    },
+    {
+      "round": 77,
+      "track": "performance",
+      "check": "cached config load 77",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0477 ms"
+    },
+    {
+      "round": 78,
+      "track": "performance",
+      "check": "cached config load 78",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0462 ms"
+    },
+    {
+      "round": 79,
+      "track": "performance",
+      "check": "cached config load 79",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0468 ms"
+    },
+    {
+      "round": 80,
+      "track": "performance",
+      "check": "cached config load 80",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0469 ms"
+    },
+    {
+      "round": 81,
+      "track": "performance",
+      "check": "cached config load 81",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0475 ms"
+    },
+    {
+      "round": 82,
+      "track": "performance",
+      "check": "cached config load 82",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0469 ms"
+    },
+    {
+      "round": 83,
+      "track": "performance",
+      "check": "cached config load 83",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0474 ms"
+    },
+    {
+      "round": 84,
+      "track": "performance",
+      "check": "cached config load 84",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0466 ms"
+    },
+    {
+      "round": 85,
+      "track": "performance",
+      "check": "cached config load 85",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0479 ms"
+    },
+    {
+      "round": 86,
+      "track": "performance",
+      "check": "cached config load 86",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0472 ms"
+    },
+    {
+      "round": 87,
+      "track": "performance",
+      "check": "cached config load 87",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0472 ms"
+    },
+    {
+      "round": 88,
+      "track": "performance",
+      "check": "cached config load 88",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0463 ms"
+    },
+    {
+      "round": 89,
+      "track": "performance",
+      "check": "cached config load 89",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0473 ms"
+    },
+    {
+      "round": 90,
+      "track": "performance",
+      "check": "cached config load 90",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0486 ms"
+    },
+    {
+      "round": 91,
+      "track": "performance",
+      "check": "cached config load 91",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0479 ms"
+    },
+    {
+      "round": 92,
+      "track": "performance",
+      "check": "cached config load 92",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0468 ms"
+    },
+    {
+      "round": 93,
+      "track": "performance",
+      "check": "cached config load 93",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0470 ms"
+    },
+    {
+      "round": 94,
+      "track": "performance",
+      "check": "cached config load 94",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0466 ms"
+    },
+    {
+      "round": 95,
+      "track": "performance",
+      "check": "cached config load 95",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0482 ms"
+    },
+    {
+      "round": 96,
+      "track": "performance",
+      "check": "cached config load 96",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0472 ms"
+    },
+    {
+      "round": 97,
+      "track": "performance",
+      "check": "cached config load 97",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0473 ms"
+    },
+    {
+      "round": 98,
+      "track": "performance",
+      "check": "cached config load 98",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0472 ms"
+    },
+    {
+      "round": 99,
+      "track": "performance",
+      "check": "cached config load 99",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0473 ms"
+    },
+    {
+      "round": 100,
+      "track": "performance",
+      "check": "cached config load 100",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0471 ms"
+    },
+    {
+      "round": 101,
+      "track": "performance",
+      "check": "sing-box render workload 1",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0357 ms, 1 direct domains"
+    },
+    {
+      "round": 102,
+      "track": "performance",
+      "check": "sing-box render workload 2",
+      "status": "passed",
+      "duration_ms": 0.0003,
+      "evidence": "0.0178 ms, 2 direct domains"
+    },
+    {
+      "round": 103,
+      "track": "performance",
+      "check": "sing-box render workload 3",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0124 ms, 3 direct domains"
+    },
+    {
+      "round": 104,
+      "track": "performance",
+      "check": "sing-box render workload 4",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0100 ms, 4 direct domains"
+    },
+    {
+      "round": 105,
+      "track": "performance",
+      "check": "sing-box render workload 5",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0094 ms, 5 direct domains"
+    },
+    {
+      "round": 106,
+      "track": "performance",
+      "check": "sing-box render workload 6",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0098 ms, 6 direct domains"
+    },
+    {
+      "round": 107,
+      "track": "performance",
+      "check": "sing-box render workload 7",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0094 ms, 7 direct domains"
+    },
+    {
+      "round": 108,
+      "track": "performance",
+      "check": "sing-box render workload 8",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0092 ms, 8 direct domains"
+    },
+    {
+      "round": 109,
+      "track": "performance",
+      "check": "sing-box render workload 9",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0091 ms, 9 direct domains"
+    },
+    {
+      "round": 110,
+      "track": "performance",
+      "check": "sing-box render workload 10",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0095 ms, 10 direct domains"
+    },
+    {
+      "round": 111,
+      "track": "performance",
+      "check": "sing-box render workload 11",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0094 ms, 11 direct domains"
+    },
+    {
+      "round": 112,
+      "track": "performance",
+      "check": "sing-box render workload 12",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0096 ms, 12 direct domains"
+    },
+    {
+      "round": 113,
+      "track": "performance",
+      "check": "sing-box render workload 13",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0092 ms, 13 direct domains"
+    },
+    {
+      "round": 114,
+      "track": "performance",
+      "check": "sing-box render workload 14",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0092 ms, 14 direct domains"
+    },
+    {
+      "round": 115,
+      "track": "performance",
+      "check": "sing-box render workload 15",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0093 ms, 15 direct domains"
+    },
+    {
+      "round": 116,
+      "track": "performance",
+      "check": "sing-box render workload 16",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0089 ms, 16 direct domains"
+    },
+    {
+      "round": 117,
+      "track": "performance",
+      "check": "sing-box render workload 17",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0091 ms, 17 direct domains"
+    },
+    {
+      "round": 118,
+      "track": "performance",
+      "check": "sing-box render workload 18",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0096 ms, 18 direct domains"
+    },
+    {
+      "round": 119,
+      "track": "performance",
+      "check": "sing-box render workload 19",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0090 ms, 19 direct domains"
+    },
+    {
+      "round": 120,
+      "track": "performance",
+      "check": "sing-box render workload 20",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0090 ms, 20 direct domains"
+    },
+    {
+      "round": 121,
+      "track": "performance",
+      "check": "sing-box render workload 21",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0090 ms, 21 direct domains"
+    },
+    {
+      "round": 122,
+      "track": "performance",
+      "check": "sing-box render workload 22",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0089 ms, 22 direct domains"
+    },
+    {
+      "round": 123,
+      "track": "performance",
+      "check": "sing-box render workload 23",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0092 ms, 23 direct domains"
+    },
+    {
+      "round": 124,
+      "track": "performance",
+      "check": "sing-box render workload 24",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0092 ms, 24 direct domains"
+    },
+    {
+      "round": 125,
+      "track": "performance",
+      "check": "sing-box render workload 25",
+      "status": "passed",
+      "duration_ms": 0.0004,
+      "evidence": "0.0127 ms, 25 direct domains"
+    },
+    {
+      "round": 126,
+      "track": "performance",
+      "check": "sing-box render workload 26",
+      "status": "passed",
+      "duration_ms": 0.0004,
+      "evidence": "0.0140 ms, 26 direct domains"
+    },
+    {
+      "round": 127,
+      "track": "performance",
+      "check": "sing-box render workload 27",
+      "status": "passed",
+      "duration_ms": 0.0003,
+      "evidence": "0.0132 ms, 27 direct domains"
+    },
+    {
+      "round": 128,
+      "track": "performance",
+      "check": "sing-box render workload 28",
+      "status": "passed",
+      "duration_ms": 0.0004,
+      "evidence": "0.0152 ms, 28 direct domains"
+    },
+    {
+      "round": 129,
+      "track": "performance",
+      "check": "sing-box render workload 29",
+      "status": "passed",
+      "duration_ms": 0.0003,
+      "evidence": "0.0120 ms, 29 direct domains"
+    },
+    {
+      "round": 130,
+      "track": "performance",
+      "check": "sing-box render workload 30",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0123 ms, 30 direct domains"
+    },
+    {
+      "round": 131,
+      "track": "performance",
+      "check": "sing-box render workload 31",
+      "status": "passed",
+      "duration_ms": 0.0003,
+      "evidence": "0.0152 ms, 31 direct domains"
+    },
+    {
+      "round": 132,
+      "track": "performance",
+      "check": "sing-box render workload 32",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0107 ms, 32 direct domains"
+    },
+    {
+      "round": 133,
+      "track": "performance",
+      "check": "sing-box render workload 33",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0093 ms, 33 direct domains"
+    },
+    {
+      "round": 134,
+      "track": "performance",
+      "check": "sing-box render workload 34",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0092 ms, 34 direct domains"
+    },
+    {
+      "round": 135,
+      "track": "performance",
+      "check": "sing-box render workload 35",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0098 ms, 35 direct domains"
+    },
+    {
+      "round": 136,
+      "track": "performance",
+      "check": "sing-box render workload 36",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0094 ms, 36 direct domains"
+    },
+    {
+      "round": 137,
+      "track": "performance",
+      "check": "sing-box render workload 37",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0089 ms, 37 direct domains"
+    },
+    {
+      "round": 138,
+      "track": "performance",
+      "check": "sing-box render workload 38",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0090 ms, 38 direct domains"
+    },
+    {
+      "round": 139,
+      "track": "performance",
+      "check": "sing-box render workload 39",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0087 ms, 39 direct domains"
+    },
+    {
+      "round": 140,
+      "track": "performance",
+      "check": "sing-box render workload 40",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0087 ms, 40 direct domains"
+    },
+    {
+      "round": 141,
+      "track": "performance",
+      "check": "sing-box render workload 41",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0091 ms, 41 direct domains"
+    },
+    {
+      "round": 142,
+      "track": "performance",
+      "check": "sing-box render workload 42",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0094 ms, 42 direct domains"
+    },
+    {
+      "round": 143,
+      "track": "performance",
+      "check": "sing-box render workload 43",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0096 ms, 43 direct domains"
+    },
+    {
+      "round": 144,
+      "track": "performance",
+      "check": "sing-box render workload 44",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0091 ms, 44 direct domains"
+    },
+    {
+      "round": 145,
+      "track": "performance",
+      "check": "sing-box render workload 45",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0091 ms, 45 direct domains"
+    },
+    {
+      "round": 146,
+      "track": "performance",
+      "check": "sing-box render workload 46",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0090 ms, 46 direct domains"
+    },
+    {
+      "round": 147,
+      "track": "performance",
+      "check": "sing-box render workload 47",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0119 ms, 47 direct domains"
+    },
+    {
+      "round": 148,
+      "track": "performance",
+      "check": "sing-box render workload 48",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0126 ms, 48 direct domains"
+    },
+    {
+      "round": 149,
+      "track": "performance",
+      "check": "sing-box render workload 49",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0121 ms, 49 direct domains"
+    },
+    {
+      "round": 150,
+      "track": "performance",
+      "check": "sing-box render workload 50",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0093 ms, 50 direct domains"
+    },
+    {
+      "round": 151,
+      "track": "performance",
+      "check": "sing-box render workload 51",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0089 ms, 51 direct domains"
+    },
+    {
+      "round": 152,
+      "track": "performance",
+      "check": "sing-box render workload 52",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0088 ms, 52 direct domains"
+    },
+    {
+      "round": 153,
+      "track": "performance",
+      "check": "sing-box render workload 53",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0089 ms, 53 direct domains"
+    },
+    {
+      "round": 154,
+      "track": "performance",
+      "check": "sing-box render workload 54",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0093 ms, 54 direct domains"
+    },
+    {
+      "round": 155,
+      "track": "performance",
+      "check": "sing-box render workload 55",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0089 ms, 55 direct domains"
+    },
+    {
+      "round": 156,
+      "track": "performance",
+      "check": "sing-box render workload 56",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0088 ms, 56 direct domains"
+    },
+    {
+      "round": 157,
+      "track": "performance",
+      "check": "sing-box render workload 57",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0090 ms, 57 direct domains"
+    },
+    {
+      "round": 158,
+      "track": "performance",
+      "check": "sing-box render workload 58",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0088 ms, 58 direct domains"
+    },
+    {
+      "round": 159,
+      "track": "performance",
+      "check": "sing-box render workload 59",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0091 ms, 59 direct domains"
+    },
+    {
+      "round": 160,
+      "track": "performance",
+      "check": "sing-box render workload 60",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0091 ms, 60 direct domains"
+    },
+    {
+      "round": 161,
+      "track": "performance",
+      "check": "sing-box render workload 61",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0087 ms, 61 direct domains"
+    },
+    {
+      "round": 162,
+      "track": "performance",
+      "check": "sing-box render workload 62",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0088 ms, 62 direct domains"
+    },
+    {
+      "round": 163,
+      "track": "performance",
+      "check": "sing-box render workload 63",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0087 ms, 63 direct domains"
+    },
+    {
+      "round": 164,
+      "track": "performance",
+      "check": "sing-box render workload 64",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0089 ms, 64 direct domains"
+    },
+    {
+      "round": 165,
+      "track": "performance",
+      "check": "sing-box render workload 65",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0091 ms, 65 direct domains"
+    },
+    {
+      "round": 166,
+      "track": "performance",
+      "check": "sing-box render workload 66",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0093 ms, 66 direct domains"
+    },
+    {
+      "round": 167,
+      "track": "performance",
+      "check": "sing-box render workload 67",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0088 ms, 67 direct domains"
+    },
+    {
+      "round": 168,
+      "track": "performance",
+      "check": "sing-box render workload 68",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0090 ms, 68 direct domains"
+    },
+    {
+      "round": 169,
+      "track": "performance",
+      "check": "sing-box render workload 69",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0089 ms, 69 direct domains"
+    },
+    {
+      "round": 170,
+      "track": "performance",
+      "check": "sing-box render workload 70",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0089 ms, 70 direct domains"
+    },
+    {
+      "round": 171,
+      "track": "performance",
+      "check": "sing-box render workload 71",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0089 ms, 71 direct domains"
+    },
+    {
+      "round": 172,
+      "track": "performance",
+      "check": "sing-box render workload 72",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0092 ms, 72 direct domains"
+    },
+    {
+      "round": 173,
+      "track": "performance",
+      "check": "sing-box render workload 73",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0105 ms, 73 direct domains"
+    },
+    {
+      "round": 174,
+      "track": "performance",
+      "check": "sing-box render workload 74",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0088 ms, 74 direct domains"
+    },
+    {
+      "round": 175,
+      "track": "performance",
+      "check": "sing-box render workload 75",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0090 ms, 75 direct domains"
+    },
+    {
+      "round": 176,
+      "track": "performance",
+      "check": "sing-box render workload 76",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0090 ms, 76 direct domains"
+    },
+    {
+      "round": 177,
+      "track": "performance",
+      "check": "sing-box render workload 77",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0089 ms, 77 direct domains"
+    },
+    {
+      "round": 178,
+      "track": "performance",
+      "check": "sing-box render workload 78",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0091 ms, 78 direct domains"
+    },
+    {
+      "round": 179,
+      "track": "performance",
+      "check": "sing-box render workload 79",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0089 ms, 79 direct domains"
+    },
+    {
+      "round": 180,
+      "track": "performance",
+      "check": "sing-box render workload 80",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0089 ms, 80 direct domains"
+    },
+    {
+      "round": 181,
+      "track": "performance",
+      "check": "sing-box render workload 81",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0093 ms, 81 direct domains"
+    },
+    {
+      "round": 182,
+      "track": "performance",
+      "check": "sing-box render workload 82",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0090 ms, 1 direct domains"
+    },
+    {
+      "round": 183,
+      "track": "performance",
+      "check": "sing-box render workload 83",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0087 ms, 2 direct domains"
+    },
+    {
+      "round": 184,
+      "track": "performance",
+      "check": "sing-box render workload 84",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0090 ms, 3 direct domains"
+    },
+    {
+      "round": 185,
+      "track": "performance",
+      "check": "sing-box render workload 85",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0089 ms, 4 direct domains"
+    },
+    {
+      "round": 186,
+      "track": "performance",
+      "check": "sing-box render workload 86",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0087 ms, 5 direct domains"
+    },
+    {
+      "round": 187,
+      "track": "performance",
+      "check": "sing-box render workload 87",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0091 ms, 6 direct domains"
+    },
+    {
+      "round": 188,
+      "track": "performance",
+      "check": "sing-box render workload 88",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0088 ms, 7 direct domains"
+    },
+    {
+      "round": 189,
+      "track": "performance",
+      "check": "sing-box render workload 89",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0088 ms, 8 direct domains"
+    },
+    {
+      "round": 190,
+      "track": "performance",
+      "check": "sing-box render workload 90",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0091 ms, 9 direct domains"
+    },
+    {
+      "round": 191,
+      "track": "performance",
+      "check": "sing-box render workload 91",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0088 ms, 10 direct domains"
+    },
+    {
+      "round": 192,
+      "track": "performance",
+      "check": "sing-box render workload 92",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0091 ms, 11 direct domains"
+    },
+    {
+      "round": 193,
+      "track": "performance",
+      "check": "sing-box render workload 93",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0091 ms, 12 direct domains"
+    },
+    {
+      "round": 194,
+      "track": "performance",
+      "check": "sing-box render workload 94",
+      "status": "passed",
+      "duration_ms": 0.0004,
+      "evidence": "0.0095 ms, 13 direct domains"
+    },
+    {
+      "round": 195,
+      "track": "performance",
+      "check": "sing-box render workload 95",
+      "status": "passed",
+      "duration_ms": 0.0003,
+      "evidence": "0.0129 ms, 14 direct domains"
+    },
+    {
+      "round": 196,
+      "track": "performance",
+      "check": "sing-box render workload 96",
+      "status": "passed",
+      "duration_ms": 0.0003,
+      "evidence": "0.0115 ms, 15 direct domains"
+    },
+    {
+      "round": 197,
+      "track": "performance",
+      "check": "sing-box render workload 97",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0097 ms, 16 direct domains"
+    },
+    {
+      "round": 198,
+      "track": "performance",
+      "check": "sing-box render workload 98",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0090 ms, 17 direct domains"
+    },
+    {
+      "round": 199,
+      "track": "performance",
+      "check": "sing-box render workload 99",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "0.0089 ms, 18 direct domains"
+    },
+    {
+      "round": 200,
+      "track": "performance",
+      "check": "sing-box render workload 100",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "0.0088 ms, 19 direct domains"
+    },
+    {
+      "round": 201,
+      "track": "performance",
+      "check": "cached static response 1",
+      "status": "passed",
+      "duration_ms": 0.0012,
+      "evidence": "0.4721 ms, HTTP 200"
+    },
+    {
+      "round": 202,
+      "track": "performance",
+      "check": "cached static response 2",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "evidence": "0.2914 ms, HTTP 304"
+    },
+    {
+      "round": 203,
+      "track": "performance",
+      "check": "cached static response 3",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.4511 ms, HTTP 200"
+    },
+    {
+      "round": 204,
+      "track": "performance",
+      "check": "cached static response 4",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.2899 ms, HTTP 304"
+    },
+    {
+      "round": 205,
+      "track": "performance",
+      "check": "cached static response 5",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.3096 ms, HTTP 200"
+    },
+    {
+      "round": 206,
+      "track": "performance",
+      "check": "cached static response 6",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.2968 ms, HTTP 304"
+    },
+    {
+      "round": 207,
+      "track": "performance",
+      "check": "cached static response 7",
+      "status": "passed",
+      "duration_ms": 0.0007,
+      "evidence": "0.3535 ms, HTTP 200"
+    },
+    {
+      "round": 208,
+      "track": "performance",
+      "check": "cached static response 8",
+      "status": "passed",
+      "duration_ms": 0.0008,
+      "evidence": "0.3616 ms, HTTP 304"
+    },
+    {
+      "round": 209,
+      "track": "performance",
+      "check": "cached static response 9",
+      "status": "passed",
+      "duration_ms": 0.0008,
+      "evidence": "0.3585 ms, HTTP 200"
+    },
+    {
+      "round": 210,
+      "track": "performance",
+      "check": "cached static response 10",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "0.2443 ms, HTTP 304"
+    },
+    {
+      "round": 211,
+      "track": "performance",
+      "check": "cached static response 11",
+      "status": "passed",
+      "duration_ms": 0.0008,
+      "evidence": "0.3327 ms, HTTP 200"
+    },
+    {
+      "round": 212,
+      "track": "performance",
+      "check": "cached static response 12",
+      "status": "passed",
+      "duration_ms": 0.0007,
+      "evidence": "0.3806 ms, HTTP 304"
+    },
+    {
+      "round": 213,
+      "track": "performance",
+      "check": "cached static response 13",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.4132 ms, HTTP 200"
+    },
+    {
+      "round": 214,
+      "track": "performance",
+      "check": "cached static response 14",
+      "status": "passed",
+      "duration_ms": 0.0007,
+      "evidence": "0.4499 ms, HTTP 304"
+    },
+    {
+      "round": 215,
+      "track": "performance",
+      "check": "cached static response 15",
+      "status": "passed",
+      "duration_ms": 0.0007,
+      "evidence": "0.5317 ms, HTTP 200"
+    },
+    {
+      "round": 216,
+      "track": "performance",
+      "check": "cached static response 16",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.3199 ms, HTTP 304"
+    },
+    {
+      "round": 217,
+      "track": "performance",
+      "check": "cached static response 17",
+      "status": "passed",
+      "duration_ms": 0.0008,
+      "evidence": "0.3671 ms, HTTP 200"
+    },
+    {
+      "round": 218,
+      "track": "performance",
+      "check": "cached static response 18",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.3479 ms, HTTP 304"
+    },
+    {
+      "round": 219,
+      "track": "performance",
+      "check": "cached static response 19",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "0.4359 ms, HTTP 200"
+    },
+    {
+      "round": 220,
+      "track": "performance",
+      "check": "cached static response 20",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "0.2959 ms, HTTP 304"
+    },
+    {
+      "round": 221,
+      "track": "performance",
+      "check": "cached static response 21",
+      "status": "passed",
+      "duration_ms": 0.0008,
+      "evidence": "0.2899 ms, HTTP 200"
+    },
+    {
+      "round": 222,
+      "track": "performance",
+      "check": "cached static response 22",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.3725 ms, HTTP 304"
+    },
+    {
+      "round": 223,
+      "track": "performance",
+      "check": "cached static response 23",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "0.3550 ms, HTTP 200"
+    },
+    {
+      "round": 224,
+      "track": "performance",
+      "check": "cached static response 24",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "0.2498 ms, HTTP 304"
+    },
+    {
+      "round": 225,
+      "track": "performance",
+      "check": "cached static response 25",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "0.2893 ms, HTTP 200"
+    },
+    {
+      "round": 226,
+      "track": "performance",
+      "check": "cached static response 26",
+      "status": "passed",
+      "duration_ms": 0.0004,
+      "evidence": "0.2223 ms, HTTP 304"
+    },
+    {
+      "round": 227,
+      "track": "performance",
+      "check": "cached static response 27",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "0.2479 ms, HTTP 200"
+    },
+    {
+      "round": 228,
+      "track": "performance",
+      "check": "cached static response 28",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "0.1984 ms, HTTP 304"
+    },
+    {
+      "round": 229,
+      "track": "performance",
+      "check": "cached static response 29",
+      "status": "passed",
+      "duration_ms": 0.0004,
+      "evidence": "0.2421 ms, HTTP 200"
+    },
+    {
+      "round": 230,
+      "track": "performance",
+      "check": "cached static response 30",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "0.2091 ms, HTTP 304"
+    },
+    {
+      "round": 231,
+      "track": "performance",
+      "check": "cached static response 31",
+      "status": "passed",
+      "duration_ms": 0.0004,
+      "evidence": "0.2395 ms, HTTP 200"
+    },
+    {
+      "round": 232,
+      "track": "performance",
+      "check": "cached static response 32",
+      "status": "passed",
+      "duration_ms": 0.0009,
+      "evidence": "0.3105 ms, HTTP 304"
+    },
+    {
+      "round": 233,
+      "track": "performance",
+      "check": "cached static response 33",
+      "status": "passed",
+      "duration_ms": 0.0012,
+      "evidence": "0.6851 ms, HTTP 200"
+    },
+    {
+      "round": 234,
+      "track": "performance",
+      "check": "cached static response 34",
+      "status": "passed",
+      "duration_ms": 0.0009,
+      "evidence": "0.3412 ms, HTTP 304"
+    },
+    {
+      "round": 235,
+      "track": "performance",
+      "check": "cached static response 35",
+      "status": "passed",
+      "duration_ms": 0.0009,
+      "evidence": "0.3168 ms, HTTP 200"
+    },
+    {
+      "round": 236,
+      "track": "performance",
+      "check": "cached static response 36",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.2648 ms, HTTP 304"
+    },
+    {
+      "round": 237,
+      "track": "performance",
+      "check": "cached static response 37",
+      "status": "passed",
+      "duration_ms": 0.0008,
+      "evidence": "0.3428 ms, HTTP 200"
+    },
+    {
+      "round": 238,
+      "track": "performance",
+      "check": "cached static response 38",
+      "status": "passed",
+      "duration_ms": 0.0007,
+      "evidence": "0.2648 ms, HTTP 304"
+    },
+    {
+      "round": 239,
+      "track": "performance",
+      "check": "cached static response 39",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.3805 ms, HTTP 200"
+    },
+    {
+      "round": 240,
+      "track": "performance",
+      "check": "cached static response 40",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "0.2374 ms, HTTP 304"
+    },
+    {
+      "round": 241,
+      "track": "performance",
+      "check": "cached static response 41",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "evidence": "0.4311 ms, HTTP 200"
+    },
+    {
+      "round": 242,
+      "track": "performance",
+      "check": "cached static response 42",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "0.2703 ms, HTTP 304"
+    },
+    {
+      "round": 243,
+      "track": "performance",
+      "check": "cached static response 43",
+      "status": "passed",
+      "duration_ms": 0.0007,
+      "evidence": "0.3084 ms, HTTP 200"
+    },
+    {
+      "round": 244,
+      "track": "performance",
+      "check": "cached static response 44",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.2497 ms, HTTP 304"
+    },
+    {
+      "round": 245,
+      "track": "performance",
+      "check": "cached static response 45",
+      "status": "passed",
+      "duration_ms": 0.0009,
+      "evidence": "0.3147 ms, HTTP 200"
+    },
+    {
+      "round": 246,
+      "track": "performance",
+      "check": "cached static response 46",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "0.3402 ms, HTTP 304"
+    },
+    {
+      "round": 247,
+      "track": "performance",
+      "check": "cached static response 47",
+      "status": "passed",
+      "duration_ms": 0.0008,
+      "evidence": "0.3523 ms, HTTP 200"
+    },
+    {
+      "round": 248,
+      "track": "performance",
+      "check": "cached static response 48",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "0.3018 ms, HTTP 304"
+    },
+    {
+      "round": 249,
+      "track": "performance",
+      "check": "cached static response 49",
+      "status": "passed",
+      "duration_ms": 0.0008,
+      "evidence": "0.2981 ms, HTTP 200"
+    },
+    {
+      "round": 250,
+      "track": "performance",
+      "check": "cached static response 50",
+      "status": "passed",
+      "duration_ms": 0.0008,
+      "evidence": "0.4064 ms, HTTP 304"
+    },
+    {
+      "round": 251,
+      "track": "performance",
+      "check": "cached static response 51",
+      "status": "passed",
+      "duration_ms": 0.0009,
+      "evidence": "0.5379 ms, HTTP 200"
+    },
+    {
+      "round": 252,
+      "track": "performance",
+      "check": "cached static response 52",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.3291 ms, HTTP 304"
+    },
+    {
+      "round": 253,
+      "track": "performance",
+      "check": "cached static response 53",
+      "status": "passed",
+      "duration_ms": 0.0008,
+      "evidence": "0.2974 ms, HTTP 200"
+    },
+    {
+      "round": 254,
+      "track": "performance",
+      "check": "cached static response 54",
+      "status": "passed",
+      "duration_ms": 0.0007,
+      "evidence": "0.2862 ms, HTTP 304"
+    },
+    {
+      "round": 255,
+      "track": "performance",
+      "check": "cached static response 55",
+      "status": "passed",
+      "duration_ms": 0.0009,
+      "evidence": "0.4542 ms, HTTP 200"
+    },
+    {
+      "round": 256,
+      "track": "performance",
+      "check": "cached static response 56",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.2835 ms, HTTP 304"
+    },
+    {
+      "round": 257,
+      "track": "performance",
+      "check": "cached static response 57",
+      "status": "passed",
+      "duration_ms": 0.0008,
+      "evidence": "0.2975 ms, HTTP 200"
+    },
+    {
+      "round": 258,
+      "track": "performance",
+      "check": "cached static response 58",
+      "status": "passed",
+      "duration_ms": 0.0007,
+      "evidence": "0.2352 ms, HTTP 304"
+    },
+    {
+      "round": 259,
+      "track": "performance",
+      "check": "cached static response 59",
+      "status": "passed",
+      "duration_ms": 0.0009,
+      "evidence": "0.2668 ms, HTTP 200"
+    },
+    {
+      "round": 260,
+      "track": "performance",
+      "check": "cached static response 60",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.3372 ms, HTTP 304"
+    },
+    {
+      "round": 261,
+      "track": "performance",
+      "check": "cached static response 61",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.3336 ms, HTTP 200"
+    },
+    {
+      "round": 262,
+      "track": "performance",
+      "check": "cached static response 62",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "0.2256 ms, HTTP 304"
+    },
+    {
+      "round": 263,
+      "track": "performance",
+      "check": "cached static response 63",
+      "status": "passed",
+      "duration_ms": 0.0007,
+      "evidence": "0.2750 ms, HTTP 200"
+    },
+    {
+      "round": 264,
+      "track": "performance",
+      "check": "cached static response 64",
+      "status": "passed",
+      "duration_ms": 0.0007,
+      "evidence": "0.3363 ms, HTTP 304"
+    },
+    {
+      "round": 265,
+      "track": "performance",
+      "check": "cached static response 65",
+      "status": "passed",
+      "duration_ms": 0.0007,
+      "evidence": "0.3716 ms, HTTP 200"
+    },
+    {
+      "round": 266,
+      "track": "performance",
+      "check": "cached static response 66",
+      "status": "passed",
+      "duration_ms": 0.0007,
+      "evidence": "0.2597 ms, HTTP 304"
+    },
+    {
+      "round": 267,
+      "track": "performance",
+      "check": "cached static response 67",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "evidence": "0.4327 ms, HTTP 200"
+    },
+    {
+      "round": 268,
+      "track": "performance",
+      "check": "cached static response 68",
+      "status": "passed",
+      "duration_ms": 0.0011,
+      "evidence": "0.4460 ms, HTTP 304"
+    },
+    {
+      "round": 269,
+      "track": "performance",
+      "check": "cached static response 69",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "evidence": "0.5176 ms, HTTP 200"
+    },
+    {
+      "round": 270,
+      "track": "performance",
+      "check": "cached static response 70",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.3197 ms, HTTP 304"
+    },
+    {
+      "round": 271,
+      "track": "performance",
+      "check": "cached static response 71",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.3321 ms, HTTP 200"
+    },
+    {
+      "round": 272,
+      "track": "performance",
+      "check": "cached static response 72",
+      "status": "passed",
+      "duration_ms": 0.0008,
+      "evidence": "0.2818 ms, HTTP 304"
+    },
+    {
+      "round": 273,
+      "track": "performance",
+      "check": "cached static response 73",
+      "status": "passed",
+      "duration_ms": 0.0007,
+      "evidence": "0.3824 ms, HTTP 200"
+    },
+    {
+      "round": 274,
+      "track": "performance",
+      "check": "cached static response 74",
+      "status": "passed",
+      "duration_ms": 0.0007,
+      "evidence": "0.2664 ms, HTTP 304"
+    },
+    {
+      "round": 275,
+      "track": "performance",
+      "check": "cached static response 75",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.3992 ms, HTTP 200"
+    },
+    {
+      "round": 276,
+      "track": "performance",
+      "check": "cached static response 76",
+      "status": "passed",
+      "duration_ms": 0.0007,
+      "evidence": "0.3325 ms, HTTP 304"
+    },
+    {
+      "round": 277,
+      "track": "performance",
+      "check": "cached static response 77",
+      "status": "passed",
+      "duration_ms": 0.0008,
+      "evidence": "0.4794 ms, HTTP 200"
+    },
+    {
+      "round": 278,
+      "track": "performance",
+      "check": "cached static response 78",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.2880 ms, HTTP 304"
+    },
+    {
+      "round": 279,
+      "track": "performance",
+      "check": "cached static response 79",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.3019 ms, HTTP 200"
+    },
+    {
+      "round": 280,
+      "track": "performance",
+      "check": "cached static response 80",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.2269 ms, HTTP 304"
+    },
+    {
+      "round": 281,
+      "track": "performance",
+      "check": "cached static response 81",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.2583 ms, HTTP 200"
+    },
+    {
+      "round": 282,
+      "track": "performance",
+      "check": "cached static response 82",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "0.2023 ms, HTTP 304"
+    },
+    {
+      "round": 283,
+      "track": "performance",
+      "check": "cached static response 83",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.2480 ms, HTTP 200"
+    },
+    {
+      "round": 284,
+      "track": "performance",
+      "check": "cached static response 84",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "0.1980 ms, HTTP 304"
+    },
+    {
+      "round": 285,
+      "track": "performance",
+      "check": "cached static response 85",
+      "status": "passed",
+      "duration_ms": 0.0008,
+      "evidence": "0.3015 ms, HTTP 200"
+    },
+    {
+      "round": 286,
+      "track": "performance",
+      "check": "cached static response 86",
+      "status": "passed",
+      "duration_ms": 0.0007,
+      "evidence": "0.3727 ms, HTTP 304"
+    },
+    {
+      "round": 287,
+      "track": "performance",
+      "check": "cached static response 87",
+      "status": "passed",
+      "duration_ms": 0.0008,
+      "evidence": "0.4062 ms, HTTP 200"
+    },
+    {
+      "round": 288,
+      "track": "performance",
+      "check": "cached static response 88",
+      "status": "passed",
+      "duration_ms": 0.0008,
+      "evidence": "0.3906 ms, HTTP 304"
+    },
+    {
+      "round": 289,
+      "track": "performance",
+      "check": "cached static response 89",
+      "status": "passed",
+      "duration_ms": 0.0009,
+      "evidence": "0.4243 ms, HTTP 200"
+    },
+    {
+      "round": 290,
+      "track": "performance",
+      "check": "cached static response 90",
+      "status": "passed",
+      "duration_ms": 0.0008,
+      "evidence": "0.3978 ms, HTTP 304"
+    },
+    {
+      "round": 291,
+      "track": "performance",
+      "check": "cached static response 91",
+      "status": "passed",
+      "duration_ms": 0.0009,
+      "evidence": "0.3870 ms, HTTP 200"
+    },
+    {
+      "round": 292,
+      "track": "performance",
+      "check": "cached static response 92",
+      "status": "passed",
+      "duration_ms": 0.0009,
+      "evidence": "0.3055 ms, HTTP 304"
+    },
+    {
+      "round": 293,
+      "track": "performance",
+      "check": "cached static response 93",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.4088 ms, HTTP 200"
+    },
+    {
+      "round": 294,
+      "track": "performance",
+      "check": "cached static response 94",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "0.2734 ms, HTTP 304"
+    },
+    {
+      "round": 295,
+      "track": "performance",
+      "check": "cached static response 95",
+      "status": "passed",
+      "duration_ms": 0.0009,
+      "evidence": "0.3163 ms, HTTP 200"
+    },
+    {
+      "round": 296,
+      "track": "performance",
+      "check": "cached static response 96",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.2616 ms, HTTP 304"
+    },
+    {
+      "round": 297,
+      "track": "performance",
+      "check": "cached static response 97",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "0.2946 ms, HTTP 200"
+    },
+    {
+      "round": 298,
+      "track": "performance",
+      "check": "cached static response 98",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "0.2200 ms, HTTP 304"
+    },
+    {
+      "round": 299,
+      "track": "performance",
+      "check": "cached static response 99",
+      "status": "passed",
+      "duration_ms": 0.0008,
+      "evidence": "0.3851 ms, HTTP 200"
+    },
+    {
+      "round": 300,
+      "track": "performance",
+      "check": "cached static response 100",
+      "status": "passed",
+      "duration_ms": 0.0007,
+      "evidence": "0.2876 ms, HTTP 304"
+    }
+  ]
+}

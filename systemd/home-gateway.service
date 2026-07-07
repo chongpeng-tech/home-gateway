@@ -1,0 +1,49 @@
+[Unit]
+Description=Home Gateway Web Management
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=home-gateway
+Group=home-gateway
+SupplementaryGroups=systemd-journal
+WorkingDirectory=/opt/home-gateway
+EnvironmentFile=/etc/home-gateway.env
+ExecStart=/usr/bin/python3 /opt/home-gateway/app.py
+Restart=on-failure
+RestartSec=3
+UMask=0077
+Nice=5
+OOMScoreAdjust=200
+TasksMax=64
+MemoryHigh=96M
+MemoryMax=128M
+NoNewPrivileges=true
+CapabilityBoundingSet=
+AmbientCapabilities=
+PrivateTmp=true
+PrivateDevices=true
+ProtectHome=true
+ProtectSystem=strict
+ProtectClock=true
+ProtectControlGroups=true
+ProtectHostname=true
+ProtectKernelLogs=true
+ProtectKernelModules=true
+ProtectKernelTunables=true
+ProtectProc=invisible
+ProcSubset=pid
+RuntimeDirectory=home-gateway-subscription
+RuntimeDirectoryMode=0700
+ReadWritePaths=/var/lib/home-gateway /etc/sing-box /run/home-gateway-subscription
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX AF_NETLINK
+RestrictNamespaces=true
+RestrictRealtime=true
+RestrictSUIDSGID=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+SystemCallArchitectures=native
+
+[Install]
+WantedBy=multi-user.target

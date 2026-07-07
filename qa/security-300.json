@@ -1,0 +1,2409 @@
+{
+  "track": "security",
+  "rounds": 300,
+  "passed": 300,
+  "failed": 0,
+  "metrics": {},
+  "results": [
+    {
+      "round": 1,
+      "track": "security",
+      "check": "reject hostile proxy host 1",
+      "status": "passed",
+      "duration_ms": 0.1797,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 2,
+      "track": "security",
+      "check": "reject hostile proxy host 2",
+      "status": "passed",
+      "duration_ms": 0.1235,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 3,
+      "track": "security",
+      "check": "reject hostile proxy host 3",
+      "status": "passed",
+      "duration_ms": 0.1126,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 4,
+      "track": "security",
+      "check": "reject hostile proxy host 4",
+      "status": "passed",
+      "duration_ms": 0.1081,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 5,
+      "track": "security",
+      "check": "reject hostile proxy host 5",
+      "status": "passed",
+      "duration_ms": 0.1061,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 6,
+      "track": "security",
+      "check": "reject hostile proxy host 6",
+      "status": "passed",
+      "duration_ms": 0.1065,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 7,
+      "track": "security",
+      "check": "reject hostile proxy host 7",
+      "status": "passed",
+      "duration_ms": 0.1051,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 8,
+      "track": "security",
+      "check": "reject hostile proxy host 8",
+      "status": "passed",
+      "duration_ms": 0.1045,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 9,
+      "track": "security",
+      "check": "reject hostile proxy host 9",
+      "status": "passed",
+      "duration_ms": 0.1057,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 10,
+      "track": "security",
+      "check": "reject hostile proxy host 10",
+      "status": "passed",
+      "duration_ms": 0.1049,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 11,
+      "track": "security",
+      "check": "reject hostile proxy host 11",
+      "status": "passed",
+      "duration_ms": 0.1045,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 12,
+      "track": "security",
+      "check": "reject hostile proxy host 12",
+      "status": "passed",
+      "duration_ms": 0.1064,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 13,
+      "track": "security",
+      "check": "reject hostile proxy host 13",
+      "status": "passed",
+      "duration_ms": 0.1047,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 14,
+      "track": "security",
+      "check": "reject hostile proxy host 14",
+      "status": "passed",
+      "duration_ms": 0.1044,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 15,
+      "track": "security",
+      "check": "reject hostile proxy host 15",
+      "status": "passed",
+      "duration_ms": 0.1047,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 16,
+      "track": "security",
+      "check": "reject hostile proxy host 16",
+      "status": "passed",
+      "duration_ms": 0.1046,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 17,
+      "track": "security",
+      "check": "reject hostile proxy host 17",
+      "status": "passed",
+      "duration_ms": 0.1044,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 18,
+      "track": "security",
+      "check": "reject hostile proxy host 18",
+      "status": "passed",
+      "duration_ms": 0.1055,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 19,
+      "track": "security",
+      "check": "reject hostile proxy host 19",
+      "status": "passed",
+      "duration_ms": 0.1029,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 20,
+      "track": "security",
+      "check": "reject hostile proxy host 20",
+      "status": "passed",
+      "duration_ms": 0.1061,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 21,
+      "track": "security",
+      "check": "reject hostile proxy host 21",
+      "status": "passed",
+      "duration_ms": 0.1035,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 22,
+      "track": "security",
+      "check": "reject hostile proxy host 22",
+      "status": "passed",
+      "duration_ms": 0.1024,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 23,
+      "track": "security",
+      "check": "reject hostile proxy host 23",
+      "status": "passed",
+      "duration_ms": 0.0996,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 24,
+      "track": "security",
+      "check": "reject hostile proxy host 24",
+      "status": "passed",
+      "duration_ms": 0.1019,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 25,
+      "track": "security",
+      "check": "reject hostile proxy host 25",
+      "status": "passed",
+      "duration_ms": 0.0996,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 26,
+      "track": "security",
+      "check": "reject hostile proxy host 26",
+      "status": "passed",
+      "duration_ms": 0.1005,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 27,
+      "track": "security",
+      "check": "reject hostile proxy host 27",
+      "status": "passed",
+      "duration_ms": 0.1005,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 28,
+      "track": "security",
+      "check": "reject hostile proxy host 28",
+      "status": "passed",
+      "duration_ms": 0.1004,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 29,
+      "track": "security",
+      "check": "reject hostile proxy host 29",
+      "status": "passed",
+      "duration_ms": 0.1,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 30,
+      "track": "security",
+      "check": "reject hostile proxy host 30",
+      "status": "passed",
+      "duration_ms": 0.1019,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 31,
+      "track": "security",
+      "check": "reject hostile proxy host 31",
+      "status": "passed",
+      "duration_ms": 0.1167,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 32,
+      "track": "security",
+      "check": "reject hostile proxy host 32",
+      "status": "passed",
+      "duration_ms": 0.108,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 33,
+      "track": "security",
+      "check": "reject hostile proxy host 33",
+      "status": "passed",
+      "duration_ms": 0.1069,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 34,
+      "track": "security",
+      "check": "reject hostile proxy host 34",
+      "status": "passed",
+      "duration_ms": 0.106,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 35,
+      "track": "security",
+      "check": "reject hostile proxy host 35",
+      "status": "passed",
+      "duration_ms": 0.1056,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 36,
+      "track": "security",
+      "check": "reject hostile proxy host 36",
+      "status": "passed",
+      "duration_ms": 0.1069,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 37,
+      "track": "security",
+      "check": "reject hostile proxy host 37",
+      "status": "passed",
+      "duration_ms": 0.1055,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 38,
+      "track": "security",
+      "check": "reject hostile proxy host 38",
+      "status": "passed",
+      "duration_ms": 0.1079,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 39,
+      "track": "security",
+      "check": "reject hostile proxy host 39",
+      "status": "passed",
+      "duration_ms": 0.1064,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 40,
+      "track": "security",
+      "check": "reject hostile proxy host 40",
+      "status": "passed",
+      "duration_ms": 0.1056,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 41,
+      "track": "security",
+      "check": "reject hostile proxy host 41",
+      "status": "passed",
+      "duration_ms": 0.1056,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 42,
+      "track": "security",
+      "check": "reject hostile proxy host 42",
+      "status": "passed",
+      "duration_ms": 0.1078,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 43,
+      "track": "security",
+      "check": "reject hostile proxy host 43",
+      "status": "passed",
+      "duration_ms": 0.1057,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 44,
+      "track": "security",
+      "check": "reject hostile proxy host 44",
+      "status": "passed",
+      "duration_ms": 0.1054,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 45,
+      "track": "security",
+      "check": "reject hostile proxy host 45",
+      "status": "passed",
+      "duration_ms": 0.1079,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 46,
+      "track": "security",
+      "check": "reject hostile proxy host 46",
+      "status": "passed",
+      "duration_ms": 0.1159,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 47,
+      "track": "security",
+      "check": "reject hostile proxy host 47",
+      "status": "passed",
+      "duration_ms": 0.1545,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 48,
+      "track": "security",
+      "check": "reject hostile proxy host 48",
+      "status": "passed",
+      "duration_ms": 0.1609,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 49,
+      "track": "security",
+      "check": "reject hostile proxy host 49",
+      "status": "passed",
+      "duration_ms": 0.138,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 50,
+      "track": "security",
+      "check": "reject hostile proxy host 50",
+      "status": "passed",
+      "duration_ms": 0.1071,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 51,
+      "track": "security",
+      "check": "reject hostile proxy host 51",
+      "status": "passed",
+      "duration_ms": 0.1122,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 52,
+      "track": "security",
+      "check": "reject hostile proxy host 52",
+      "status": "passed",
+      "duration_ms": 0.1073,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 53,
+      "track": "security",
+      "check": "reject hostile proxy host 53",
+      "status": "passed",
+      "duration_ms": 0.1063,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 54,
+      "track": "security",
+      "check": "reject hostile proxy host 54",
+      "status": "passed",
+      "duration_ms": 0.1066,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 55,
+      "track": "security",
+      "check": "reject hostile proxy host 55",
+      "status": "passed",
+      "duration_ms": 0.1043,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 56,
+      "track": "security",
+      "check": "reject hostile proxy host 56",
+      "status": "passed",
+      "duration_ms": 0.1134,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 57,
+      "track": "security",
+      "check": "reject hostile proxy host 57",
+      "status": "passed",
+      "duration_ms": 0.108,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 58,
+      "track": "security",
+      "check": "reject hostile proxy host 58",
+      "status": "passed",
+      "duration_ms": 0.106,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 59,
+      "track": "security",
+      "check": "reject hostile proxy host 59",
+      "status": "passed",
+      "duration_ms": 0.1059,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 60,
+      "track": "security",
+      "check": "reject hostile proxy host 60",
+      "status": "passed",
+      "duration_ms": 0.1066,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 61,
+      "track": "security",
+      "check": "reject hostile proxy host 61",
+      "status": "passed",
+      "duration_ms": 0.101,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 62,
+      "track": "security",
+      "check": "reject hostile proxy host 62",
+      "status": "passed",
+      "duration_ms": 0.1,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 63,
+      "track": "security",
+      "check": "reject hostile proxy host 63",
+      "status": "passed",
+      "duration_ms": 0.0992,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 64,
+      "track": "security",
+      "check": "reject hostile proxy host 64",
+      "status": "passed",
+      "duration_ms": 0.1218,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 65,
+      "track": "security",
+      "check": "reject hostile proxy host 65",
+      "status": "passed",
+      "duration_ms": 0.1158,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 66,
+      "track": "security",
+      "check": "reject hostile proxy host 66",
+      "status": "passed",
+      "duration_ms": 0.1007,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 67,
+      "track": "security",
+      "check": "reject hostile proxy host 67",
+      "status": "passed",
+      "duration_ms": 0.1094,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 68,
+      "track": "security",
+      "check": "reject hostile proxy host 68",
+      "status": "passed",
+      "duration_ms": 0.1097,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 69,
+      "track": "security",
+      "check": "reject hostile proxy host 69",
+      "status": "passed",
+      "duration_ms": 0.1219,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 70,
+      "track": "security",
+      "check": "reject hostile proxy host 70",
+      "status": "passed",
+      "duration_ms": 0.1102,
+      "evidence": "strict domain/IP parser"
+    },
+    {
+      "round": 71,
+      "track": "security",
+      "check": "reject hostile routing domain 1",
+      "status": "passed",
+      "duration_ms": 0.2306,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 72,
+      "track": "security",
+      "check": "reject hostile routing domain 2",
+      "status": "passed",
+      "duration_ms": 0.194,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 73,
+      "track": "security",
+      "check": "reject hostile routing domain 3",
+      "status": "passed",
+      "duration_ms": 0.1848,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 74,
+      "track": "security",
+      "check": "reject hostile routing domain 4",
+      "status": "passed",
+      "duration_ms": 0.1801,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 75,
+      "track": "security",
+      "check": "reject hostile routing domain 5",
+      "status": "passed",
+      "duration_ms": 0.1796,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 76,
+      "track": "security",
+      "check": "reject hostile routing domain 6",
+      "status": "passed",
+      "duration_ms": 0.1815,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 77,
+      "track": "security",
+      "check": "reject hostile routing domain 7",
+      "status": "passed",
+      "duration_ms": 0.1789,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 78,
+      "track": "security",
+      "check": "reject hostile routing domain 8",
+      "status": "passed",
+      "duration_ms": 0.1777,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 79,
+      "track": "security",
+      "check": "reject hostile routing domain 9",
+      "status": "passed",
+      "duration_ms": 0.175,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 80,
+      "track": "security",
+      "check": "reject hostile routing domain 10",
+      "status": "passed",
+      "duration_ms": 0.1757,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 81,
+      "track": "security",
+      "check": "reject hostile routing domain 11",
+      "status": "passed",
+      "duration_ms": 0.1782,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 82,
+      "track": "security",
+      "check": "reject hostile routing domain 12",
+      "status": "passed",
+      "duration_ms": 0.1783,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 83,
+      "track": "security",
+      "check": "reject hostile routing domain 13",
+      "status": "passed",
+      "duration_ms": 0.1753,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 84,
+      "track": "security",
+      "check": "reject hostile routing domain 14",
+      "status": "passed",
+      "duration_ms": 0.1793,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 85,
+      "track": "security",
+      "check": "reject hostile routing domain 15",
+      "status": "passed",
+      "duration_ms": 0.1755,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 86,
+      "track": "security",
+      "check": "reject hostile routing domain 16",
+      "status": "passed",
+      "duration_ms": 0.1768,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 87,
+      "track": "security",
+      "check": "reject hostile routing domain 17",
+      "status": "passed",
+      "duration_ms": 0.1753,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 88,
+      "track": "security",
+      "check": "reject hostile routing domain 18",
+      "status": "passed",
+      "duration_ms": 0.2027,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 89,
+      "track": "security",
+      "check": "reject hostile routing domain 19",
+      "status": "passed",
+      "duration_ms": 0.2726,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 90,
+      "track": "security",
+      "check": "reject hostile routing domain 20",
+      "status": "passed",
+      "duration_ms": 0.2259,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 91,
+      "track": "security",
+      "check": "reject hostile routing domain 21",
+      "status": "passed",
+      "duration_ms": 0.1812,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 92,
+      "track": "security",
+      "check": "reject hostile routing domain 22",
+      "status": "passed",
+      "duration_ms": 0.1826,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 93,
+      "track": "security",
+      "check": "reject hostile routing domain 23",
+      "status": "passed",
+      "duration_ms": 0.1798,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 94,
+      "track": "security",
+      "check": "reject hostile routing domain 24",
+      "status": "passed",
+      "duration_ms": 0.1781,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 95,
+      "track": "security",
+      "check": "reject hostile routing domain 25",
+      "status": "passed",
+      "duration_ms": 0.1767,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 96,
+      "track": "security",
+      "check": "reject hostile routing domain 26",
+      "status": "passed",
+      "duration_ms": 0.1803,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 97,
+      "track": "security",
+      "check": "reject hostile routing domain 27",
+      "status": "passed",
+      "duration_ms": 0.1807,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 98,
+      "track": "security",
+      "check": "reject hostile routing domain 28",
+      "status": "passed",
+      "duration_ms": 0.1771,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 99,
+      "track": "security",
+      "check": "reject hostile routing domain 29",
+      "status": "passed",
+      "duration_ms": 0.1773,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 100,
+      "track": "security",
+      "check": "reject hostile routing domain 30",
+      "status": "passed",
+      "duration_ms": 0.1762,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 101,
+      "track": "security",
+      "check": "reject hostile routing domain 31",
+      "status": "passed",
+      "duration_ms": 0.1765,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 102,
+      "track": "security",
+      "check": "reject hostile routing domain 32",
+      "status": "passed",
+      "duration_ms": 0.1766,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 103,
+      "track": "security",
+      "check": "reject hostile routing domain 33",
+      "status": "passed",
+      "duration_ms": 0.1767,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 104,
+      "track": "security",
+      "check": "reject hostile routing domain 34",
+      "status": "passed",
+      "duration_ms": 0.1772,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 105,
+      "track": "security",
+      "check": "reject hostile routing domain 35",
+      "status": "passed",
+      "duration_ms": 0.1774,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 106,
+      "track": "security",
+      "check": "reject hostile routing domain 36",
+      "status": "passed",
+      "duration_ms": 0.1759,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 107,
+      "track": "security",
+      "check": "reject hostile routing domain 37",
+      "status": "passed",
+      "duration_ms": 0.1749,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 108,
+      "track": "security",
+      "check": "reject hostile routing domain 38",
+      "status": "passed",
+      "duration_ms": 0.1759,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 109,
+      "track": "security",
+      "check": "reject hostile routing domain 39",
+      "status": "passed",
+      "duration_ms": 0.1762,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 110,
+      "track": "security",
+      "check": "reject hostile routing domain 40",
+      "status": "passed",
+      "duration_ms": 0.1754,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 111,
+      "track": "security",
+      "check": "reject hostile routing domain 41",
+      "status": "passed",
+      "duration_ms": 0.1751,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 112,
+      "track": "security",
+      "check": "reject hostile routing domain 42",
+      "status": "passed",
+      "duration_ms": 0.1737,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 113,
+      "track": "security",
+      "check": "reject hostile routing domain 43",
+      "status": "passed",
+      "duration_ms": 0.1758,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 114,
+      "track": "security",
+      "check": "reject hostile routing domain 44",
+      "status": "passed",
+      "duration_ms": 0.176,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 115,
+      "track": "security",
+      "check": "reject hostile routing domain 45",
+      "status": "passed",
+      "duration_ms": 0.1737,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 116,
+      "track": "security",
+      "check": "reject hostile routing domain 46",
+      "status": "passed",
+      "duration_ms": 0.1736,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 117,
+      "track": "security",
+      "check": "reject hostile routing domain 47",
+      "status": "passed",
+      "duration_ms": 0.1748,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 118,
+      "track": "security",
+      "check": "reject hostile routing domain 48",
+      "status": "passed",
+      "duration_ms": 0.1747,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 119,
+      "track": "security",
+      "check": "reject hostile routing domain 49",
+      "status": "passed",
+      "duration_ms": 0.1734,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 120,
+      "track": "security",
+      "check": "reject hostile routing domain 50",
+      "status": "passed",
+      "duration_ms": 0.1748,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 121,
+      "track": "security",
+      "check": "reject hostile routing domain 51",
+      "status": "passed",
+      "duration_ms": 0.1871,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 122,
+      "track": "security",
+      "check": "reject hostile routing domain 52",
+      "status": "passed",
+      "duration_ms": 0.177,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 123,
+      "track": "security",
+      "check": "reject hostile routing domain 53",
+      "status": "passed",
+      "duration_ms": 0.198,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 124,
+      "track": "security",
+      "check": "reject hostile routing domain 54",
+      "status": "passed",
+      "duration_ms": 0.1784,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 125,
+      "track": "security",
+      "check": "reject hostile routing domain 55",
+      "status": "passed",
+      "duration_ms": 0.1922,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 126,
+      "track": "security",
+      "check": "reject hostile routing domain 56",
+      "status": "passed",
+      "duration_ms": 0.1853,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 127,
+      "track": "security",
+      "check": "reject hostile routing domain 57",
+      "status": "passed",
+      "duration_ms": 0.1765,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 128,
+      "track": "security",
+      "check": "reject hostile routing domain 58",
+      "status": "passed",
+      "duration_ms": 0.176,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 129,
+      "track": "security",
+      "check": "reject hostile routing domain 59",
+      "status": "passed",
+      "duration_ms": 0.176,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 130,
+      "track": "security",
+      "check": "reject hostile routing domain 60",
+      "status": "passed",
+      "duration_ms": 0.1764,
+      "evidence": "domain allowlist grammar"
+    },
+    {
+      "round": 131,
+      "track": "security",
+      "check": "reject hostile advanced JSON 1",
+      "status": "passed",
+      "duration_ms": 0.1371,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 132,
+      "track": "security",
+      "check": "reject hostile advanced JSON 2",
+      "status": "passed",
+      "duration_ms": 0.1173,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 133,
+      "track": "security",
+      "check": "reject hostile advanced JSON 3",
+      "status": "passed",
+      "duration_ms": 0.1128,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 134,
+      "track": "security",
+      "check": "reject hostile advanced JSON 4",
+      "status": "passed",
+      "duration_ms": 0.1115,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 135,
+      "track": "security",
+      "check": "reject hostile advanced JSON 5",
+      "status": "passed",
+      "duration_ms": 0.1106,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 136,
+      "track": "security",
+      "check": "reject hostile advanced JSON 6",
+      "status": "passed",
+      "duration_ms": 0.1102,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 137,
+      "track": "security",
+      "check": "reject hostile advanced JSON 7",
+      "status": "passed",
+      "duration_ms": 0.1104,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 138,
+      "track": "security",
+      "check": "reject hostile advanced JSON 8",
+      "status": "passed",
+      "duration_ms": 0.1101,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 139,
+      "track": "security",
+      "check": "reject hostile advanced JSON 9",
+      "status": "passed",
+      "duration_ms": 0.1099,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 140,
+      "track": "security",
+      "check": "reject hostile advanced JSON 10",
+      "status": "passed",
+      "duration_ms": 0.1087,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 141,
+      "track": "security",
+      "check": "reject hostile advanced JSON 11",
+      "status": "passed",
+      "duration_ms": 0.1082,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 142,
+      "track": "security",
+      "check": "reject hostile advanced JSON 12",
+      "status": "passed",
+      "duration_ms": 0.1081,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 143,
+      "track": "security",
+      "check": "reject hostile advanced JSON 13",
+      "status": "passed",
+      "duration_ms": 0.1093,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 144,
+      "track": "security",
+      "check": "reject hostile advanced JSON 14",
+      "status": "passed",
+      "duration_ms": 0.1081,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 145,
+      "track": "security",
+      "check": "reject hostile advanced JSON 15",
+      "status": "passed",
+      "duration_ms": 0.1078,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 146,
+      "track": "security",
+      "check": "reject hostile advanced JSON 16",
+      "status": "passed",
+      "duration_ms": 0.1093,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 147,
+      "track": "security",
+      "check": "reject hostile advanced JSON 17",
+      "status": "passed",
+      "duration_ms": 0.1075,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 148,
+      "track": "security",
+      "check": "reject hostile advanced JSON 18",
+      "status": "passed",
+      "duration_ms": 0.1127,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 149,
+      "track": "security",
+      "check": "reject hostile advanced JSON 19",
+      "status": "passed",
+      "duration_ms": 0.1085,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 150,
+      "track": "security",
+      "check": "reject hostile advanced JSON 20",
+      "status": "passed",
+      "duration_ms": 0.1076,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 151,
+      "track": "security",
+      "check": "reject hostile advanced JSON 21",
+      "status": "passed",
+      "duration_ms": 0.134,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 152,
+      "track": "security",
+      "check": "reject hostile advanced JSON 22",
+      "status": "passed",
+      "duration_ms": 0.1339,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 153,
+      "track": "security",
+      "check": "reject hostile advanced JSON 23",
+      "status": "passed",
+      "duration_ms": 0.1341,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 154,
+      "track": "security",
+      "check": "reject hostile advanced JSON 24",
+      "status": "passed",
+      "duration_ms": 0.1349,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 155,
+      "track": "security",
+      "check": "reject hostile advanced JSON 25",
+      "status": "passed",
+      "duration_ms": 0.1345,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 156,
+      "track": "security",
+      "check": "reject hostile advanced JSON 26",
+      "status": "passed",
+      "duration_ms": 0.1358,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 157,
+      "track": "security",
+      "check": "reject hostile advanced JSON 27",
+      "status": "passed",
+      "duration_ms": 0.154,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 158,
+      "track": "security",
+      "check": "reject hostile advanced JSON 28",
+      "status": "passed",
+      "duration_ms": 0.1405,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 159,
+      "track": "security",
+      "check": "reject hostile advanced JSON 29",
+      "status": "passed",
+      "duration_ms": 0.1482,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 160,
+      "track": "security",
+      "check": "reject hostile advanced JSON 30",
+      "status": "passed",
+      "duration_ms": 0.1412,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 161,
+      "track": "security",
+      "check": "reject hostile advanced JSON 31",
+      "status": "passed",
+      "duration_ms": 0.1116,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 162,
+      "track": "security",
+      "check": "reject hostile advanced JSON 32",
+      "status": "passed",
+      "duration_ms": 0.1095,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 163,
+      "track": "security",
+      "check": "reject hostile advanced JSON 33",
+      "status": "passed",
+      "duration_ms": 0.1086,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 164,
+      "track": "security",
+      "check": "reject hostile advanced JSON 34",
+      "status": "passed",
+      "duration_ms": 0.1293,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 165,
+      "track": "security",
+      "check": "reject hostile advanced JSON 35",
+      "status": "passed",
+      "duration_ms": 0.187,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 166,
+      "track": "security",
+      "check": "reject hostile advanced JSON 36",
+      "status": "passed",
+      "duration_ms": 0.1932,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 167,
+      "track": "security",
+      "check": "reject hostile advanced JSON 37",
+      "status": "passed",
+      "duration_ms": 0.1898,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 168,
+      "track": "security",
+      "check": "reject hostile advanced JSON 38",
+      "status": "passed",
+      "duration_ms": 0.1909,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 169,
+      "track": "security",
+      "check": "reject hostile advanced JSON 39",
+      "status": "passed",
+      "duration_ms": 0.1932,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 170,
+      "track": "security",
+      "check": "reject hostile advanced JSON 40",
+      "status": "passed",
+      "duration_ms": 0.1894,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 171,
+      "track": "security",
+      "check": "reject hostile advanced JSON 41",
+      "status": "passed",
+      "duration_ms": 0.4388,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 172,
+      "track": "security",
+      "check": "reject hostile advanced JSON 42",
+      "status": "passed",
+      "duration_ms": 0.4699,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 173,
+      "track": "security",
+      "check": "reject hostile advanced JSON 43",
+      "status": "passed",
+      "duration_ms": 0.4426,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 174,
+      "track": "security",
+      "check": "reject hostile advanced JSON 44",
+      "status": "passed",
+      "duration_ms": 0.4359,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 175,
+      "track": "security",
+      "check": "reject hostile advanced JSON 45",
+      "status": "passed",
+      "duration_ms": 0.4402,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 176,
+      "track": "security",
+      "check": "reject hostile advanced JSON 46",
+      "status": "passed",
+      "duration_ms": 0.4422,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 177,
+      "track": "security",
+      "check": "reject hostile advanced JSON 47",
+      "status": "passed",
+      "duration_ms": 0.4335,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 178,
+      "track": "security",
+      "check": "reject hostile advanced JSON 48",
+      "status": "passed",
+      "duration_ms": 0.296,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 179,
+      "track": "security",
+      "check": "reject hostile advanced JSON 49",
+      "status": "passed",
+      "duration_ms": 0.2552,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 180,
+      "track": "security",
+      "check": "reject hostile advanced JSON 50",
+      "status": "passed",
+      "duration_ms": 0.2518,
+      "evidence": "bounded recursive JSON validator"
+    },
+    {
+      "round": 181,
+      "track": "security",
+      "check": "reject tampered password record 1",
+      "status": "passed",
+      "duration_ms": 0.0073,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 182,
+      "track": "security",
+      "check": "reject tampered password record 2",
+      "status": "passed",
+      "duration_ms": 0.0021,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 183,
+      "track": "security",
+      "check": "reject tampered password record 3",
+      "status": "passed",
+      "duration_ms": 0.0012,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 184,
+      "track": "security",
+      "check": "reject tampered password record 4",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 185,
+      "track": "security",
+      "check": "reject tampered password record 5",
+      "status": "passed",
+      "duration_ms": 0.0007,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 186,
+      "track": "security",
+      "check": "reject tampered password record 6",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 187,
+      "track": "security",
+      "check": "reject tampered password record 7",
+      "status": "passed",
+      "duration_ms": 0.0088,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 188,
+      "track": "security",
+      "check": "reject tampered password record 8",
+      "status": "passed",
+      "duration_ms": 0.0028,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 189,
+      "track": "security",
+      "check": "reject tampered password record 9",
+      "status": "passed",
+      "duration_ms": 0.0018,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 190,
+      "track": "security",
+      "check": "reject tampered password record 10",
+      "status": "passed",
+      "duration_ms": 0.0014,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 191,
+      "track": "security",
+      "check": "reject tampered password record 11",
+      "status": "passed",
+      "duration_ms": 0.0011,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 192,
+      "track": "security",
+      "check": "reject tampered password record 12",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 193,
+      "track": "security",
+      "check": "reject tampered password record 13",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 194,
+      "track": "security",
+      "check": "reject tampered password record 14",
+      "status": "passed",
+      "duration_ms": 0.0065,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 195,
+      "track": "security",
+      "check": "reject tampered password record 15",
+      "status": "passed",
+      "duration_ms": 0.001,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 196,
+      "track": "security",
+      "check": "reject tampered password record 16",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 197,
+      "track": "security",
+      "check": "reject tampered password record 17",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 198,
+      "track": "security",
+      "check": "reject tampered password record 18",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 199,
+      "track": "security",
+      "check": "reject tampered password record 19",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 200,
+      "track": "security",
+      "check": "reject tampered password record 20",
+      "status": "passed",
+      "duration_ms": 0.0004,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 201,
+      "track": "security",
+      "check": "reject tampered password record 21",
+      "status": "passed",
+      "duration_ms": 0.0008,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 202,
+      "track": "security",
+      "check": "reject tampered password record 22",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 203,
+      "track": "security",
+      "check": "reject tampered password record 23",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 204,
+      "track": "security",
+      "check": "reject tampered password record 24",
+      "status": "passed",
+      "duration_ms": 106.9023,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 205,
+      "track": "security",
+      "check": "reject tampered password record 25",
+      "status": "passed",
+      "duration_ms": 0.0051,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 206,
+      "track": "security",
+      "check": "reject tampered password record 26",
+      "status": "passed",
+      "duration_ms": 0.0008,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 207,
+      "track": "security",
+      "check": "reject tampered password record 27",
+      "status": "passed",
+      "duration_ms": 0.0009,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 208,
+      "track": "security",
+      "check": "reject tampered password record 28",
+      "status": "passed",
+      "duration_ms": 0.0007,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 209,
+      "track": "security",
+      "check": "reject tampered password record 29",
+      "status": "passed",
+      "duration_ms": 0.0007,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 210,
+      "track": "security",
+      "check": "reject tampered password record 30",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "PBKDF2 metadata bounds"
+    },
+    {
+      "round": 211,
+      "track": "security",
+      "check": "reject unsafe password length 1",
+      "status": "passed",
+      "duration_ms": 0.0056,
+      "evidence": "8 to 256 character bound"
+    },
+    {
+      "round": 212,
+      "track": "security",
+      "check": "reject unsafe password length 2",
+      "status": "passed",
+      "duration_ms": 0.0012,
+      "evidence": "8 to 256 character bound"
+    },
+    {
+      "round": 213,
+      "track": "security",
+      "check": "reject unsafe password length 3",
+      "status": "passed",
+      "duration_ms": 0.0007,
+      "evidence": "8 to 256 character bound"
+    },
+    {
+      "round": 214,
+      "track": "security",
+      "check": "reject unsafe password length 4",
+      "status": "passed",
+      "duration_ms": 0.0009,
+      "evidence": "8 to 256 character bound"
+    },
+    {
+      "round": 215,
+      "track": "security",
+      "check": "reject unsafe password length 5",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "8 to 256 character bound"
+    },
+    {
+      "round": 216,
+      "track": "security",
+      "check": "reject unsafe password length 6",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "8 to 256 character bound"
+    },
+    {
+      "round": 217,
+      "track": "security",
+      "check": "reject unsafe password length 7",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "8 to 256 character bound"
+    },
+    {
+      "round": 218,
+      "track": "security",
+      "check": "reject unsafe password length 8",
+      "status": "passed",
+      "duration_ms": 0.0008,
+      "evidence": "8 to 256 character bound"
+    },
+    {
+      "round": 219,
+      "track": "security",
+      "check": "reject unsafe password length 9",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "8 to 256 character bound"
+    },
+    {
+      "round": 220,
+      "track": "security",
+      "check": "reject unsafe password length 10",
+      "status": "passed",
+      "duration_ms": 0.0006,
+      "evidence": "8 to 256 character bound"
+    },
+    {
+      "round": 221,
+      "track": "security",
+      "check": "bound session store after insert 1",
+      "status": "passed",
+      "duration_ms": 0.0009,
+      "evidence": "maximum three test sessions"
+    },
+    {
+      "round": 222,
+      "track": "security",
+      "check": "bound session store after insert 2",
+      "status": "passed",
+      "duration_ms": 0.0005,
+      "evidence": "maximum three test sessions"
+    },
+    {
+      "round": 223,
+      "track": "security",
+      "check": "bound session store after insert 3",
+      "status": "passed",
+      "duration_ms": 0.0003,
+      "evidence": "maximum three test sessions"
+    },
+    {
+      "round": 224,
+      "track": "security",
+      "check": "bound session store after insert 4",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "maximum three test sessions"
+    },
+    {
+      "round": 225,
+      "track": "security",
+      "check": "bound session store after insert 5",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "maximum three test sessions"
+    },
+    {
+      "round": 226,
+      "track": "security",
+      "check": "bound session store after insert 6",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "maximum three test sessions"
+    },
+    {
+      "round": 227,
+      "track": "security",
+      "check": "bound session store after insert 7",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "maximum three test sessions"
+    },
+    {
+      "round": 228,
+      "track": "security",
+      "check": "bound session store after insert 8",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "maximum three test sessions"
+    },
+    {
+      "round": 229,
+      "track": "security",
+      "check": "bound session store after insert 9",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "maximum three test sessions"
+    },
+    {
+      "round": 230,
+      "track": "security",
+      "check": "bound session store after insert 10",
+      "status": "passed",
+      "duration_ms": 0.0003,
+      "evidence": "maximum three test sessions"
+    },
+    {
+      "round": 231,
+      "track": "security",
+      "check": "session entropy and uniqueness 1",
+      "status": "passed",
+      "duration_ms": 0.0003,
+      "evidence": "secrets.token_urlsafe"
+    },
+    {
+      "round": 232,
+      "track": "security",
+      "check": "session entropy and uniqueness 2",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "secrets.token_urlsafe"
+    },
+    {
+      "round": 233,
+      "track": "security",
+      "check": "session entropy and uniqueness 3",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "secrets.token_urlsafe"
+    },
+    {
+      "round": 234,
+      "track": "security",
+      "check": "session entropy and uniqueness 4",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "secrets.token_urlsafe"
+    },
+    {
+      "round": 235,
+      "track": "security",
+      "check": "session entropy and uniqueness 5",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "secrets.token_urlsafe"
+    },
+    {
+      "round": 236,
+      "track": "security",
+      "check": "session entropy and uniqueness 6",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "secrets.token_urlsafe"
+    },
+    {
+      "round": 237,
+      "track": "security",
+      "check": "session entropy and uniqueness 7",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "secrets.token_urlsafe"
+    },
+    {
+      "round": 238,
+      "track": "security",
+      "check": "session entropy and uniqueness 8",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "secrets.token_urlsafe"
+    },
+    {
+      "round": 239,
+      "track": "security",
+      "check": "session entropy and uniqueness 9",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "secrets.token_urlsafe"
+    },
+    {
+      "round": 240,
+      "track": "security",
+      "check": "session entropy and uniqueness 10",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "secrets.token_urlsafe"
+    },
+    {
+      "round": 241,
+      "track": "security",
+      "check": "deny unauthenticated API request 1",
+      "status": "passed",
+      "duration_ms": 1.9816,
+      "evidence": "authenticated API boundary"
+    },
+    {
+      "round": 242,
+      "track": "security",
+      "check": "deny unauthenticated API request 2",
+      "status": "passed",
+      "duration_ms": 1.6239,
+      "evidence": "authenticated API boundary"
+    },
+    {
+      "round": 243,
+      "track": "security",
+      "check": "deny unauthenticated API request 3",
+      "status": "passed",
+      "duration_ms": 1.39,
+      "evidence": "authenticated API boundary"
+    },
+    {
+      "round": 244,
+      "track": "security",
+      "check": "deny unauthenticated API request 4",
+      "status": "passed",
+      "duration_ms": 1.4561,
+      "evidence": "authenticated API boundary"
+    },
+    {
+      "round": 245,
+      "track": "security",
+      "check": "deny unauthenticated API request 5",
+      "status": "passed",
+      "duration_ms": 1.4198,
+      "evidence": "authenticated API boundary"
+    },
+    {
+      "round": 246,
+      "track": "security",
+      "check": "deny unauthenticated API request 6",
+      "status": "passed",
+      "duration_ms": 1.1325,
+      "evidence": "authenticated API boundary"
+    },
+    {
+      "round": 247,
+      "track": "security",
+      "check": "deny unauthenticated API request 7",
+      "status": "passed",
+      "duration_ms": 1.4112,
+      "evidence": "authenticated API boundary"
+    },
+    {
+      "round": 248,
+      "track": "security",
+      "check": "deny unauthenticated API request 8",
+      "status": "passed",
+      "duration_ms": 1.3242,
+      "evidence": "authenticated API boundary"
+    },
+    {
+      "round": 249,
+      "track": "security",
+      "check": "deny unauthenticated API request 9",
+      "status": "passed",
+      "duration_ms": 1.5456,
+      "evidence": "authenticated API boundary"
+    },
+    {
+      "round": 250,
+      "track": "security",
+      "check": "deny unauthenticated API request 10",
+      "status": "passed",
+      "duration_ms": 1.1338,
+      "evidence": "authenticated API boundary"
+    },
+    {
+      "round": 251,
+      "track": "security",
+      "check": "reject non-JSON mutation 1",
+      "status": "passed",
+      "duration_ms": 1.1556,
+      "evidence": "strict media type"
+    },
+    {
+      "round": 252,
+      "track": "security",
+      "check": "reject non-JSON mutation 2",
+      "status": "passed",
+      "duration_ms": 1.0942,
+      "evidence": "strict media type"
+    },
+    {
+      "round": 253,
+      "track": "security",
+      "check": "reject non-JSON mutation 3",
+      "status": "passed",
+      "duration_ms": 1.2014,
+      "evidence": "strict media type"
+    },
+    {
+      "round": 254,
+      "track": "security",
+      "check": "reject non-JSON mutation 4",
+      "status": "passed",
+      "duration_ms": 1.3119,
+      "evidence": "strict media type"
+    },
+    {
+      "round": 255,
+      "track": "security",
+      "check": "reject non-JSON mutation 5",
+      "status": "passed",
+      "duration_ms": 1.0279,
+      "evidence": "strict media type"
+    },
+    {
+      "round": 256,
+      "track": "security",
+      "check": "reject non-JSON mutation 6",
+      "status": "passed",
+      "duration_ms": 12.0134,
+      "evidence": "strict media type"
+    },
+    {
+      "round": 257,
+      "track": "security",
+      "check": "reject non-JSON mutation 7",
+      "status": "passed",
+      "duration_ms": 1.1582,
+      "evidence": "strict media type"
+    },
+    {
+      "round": 258,
+      "track": "security",
+      "check": "reject non-JSON mutation 8",
+      "status": "passed",
+      "duration_ms": 1.0264,
+      "evidence": "strict media type"
+    },
+    {
+      "round": 259,
+      "track": "security",
+      "check": "reject non-JSON mutation 9",
+      "status": "passed",
+      "duration_ms": 1.2718,
+      "evidence": "strict media type"
+    },
+    {
+      "round": 260,
+      "track": "security",
+      "check": "reject non-JSON mutation 10",
+      "status": "passed",
+      "duration_ms": 1.4264,
+      "evidence": "strict media type"
+    },
+    {
+      "round": 261,
+      "track": "security",
+      "check": "reject cross-origin mutation 1",
+      "status": "passed",
+      "duration_ms": 1.2454,
+      "evidence": "Origin and Host match"
+    },
+    {
+      "round": 262,
+      "track": "security",
+      "check": "reject cross-origin mutation 2",
+      "status": "passed",
+      "duration_ms": 1.0566,
+      "evidence": "Origin and Host match"
+    },
+    {
+      "round": 263,
+      "track": "security",
+      "check": "reject cross-origin mutation 3",
+      "status": "passed",
+      "duration_ms": 1.24,
+      "evidence": "Origin and Host match"
+    },
+    {
+      "round": 264,
+      "track": "security",
+      "check": "reject cross-origin mutation 4",
+      "status": "passed",
+      "duration_ms": 1.046,
+      "evidence": "Origin and Host match"
+    },
+    {
+      "round": 265,
+      "track": "security",
+      "check": "reject cross-origin mutation 5",
+      "status": "passed",
+      "duration_ms": 1.5886,
+      "evidence": "Origin and Host match"
+    },
+    {
+      "round": 266,
+      "track": "security",
+      "check": "reject cross-origin mutation 6",
+      "status": "passed",
+      "duration_ms": 1.2103,
+      "evidence": "Origin and Host match"
+    },
+    {
+      "round": 267,
+      "track": "security",
+      "check": "reject cross-origin mutation 7",
+      "status": "passed",
+      "duration_ms": 1.0999,
+      "evidence": "Origin and Host match"
+    },
+    {
+      "round": 268,
+      "track": "security",
+      "check": "reject cross-origin mutation 8",
+      "status": "passed",
+      "duration_ms": 1.0626,
+      "evidence": "Origin and Host match"
+    },
+    {
+      "round": 269,
+      "track": "security",
+      "check": "reject cross-origin mutation 9",
+      "status": "passed",
+      "duration_ms": 1.4514,
+      "evidence": "Origin and Host match"
+    },
+    {
+      "round": 270,
+      "track": "security",
+      "check": "reject cross-origin mutation 10",
+      "status": "passed",
+      "duration_ms": 1.4553,
+      "evidence": "Origin and Host match"
+    },
+    {
+      "round": 271,
+      "track": "security",
+      "check": "deny static traversal 1",
+      "status": "passed",
+      "duration_ms": 1.2058,
+      "evidence": "in-memory asset allowlist"
+    },
+    {
+      "round": 272,
+      "track": "security",
+      "check": "deny static traversal 2",
+      "status": "passed",
+      "duration_ms": 1.2099,
+      "evidence": "in-memory asset allowlist"
+    },
+    {
+      "round": 273,
+      "track": "security",
+      "check": "deny static traversal 3",
+      "status": "passed",
+      "duration_ms": 1.1467,
+      "evidence": "in-memory asset allowlist"
+    },
+    {
+      "round": 274,
+      "track": "security",
+      "check": "deny static traversal 4",
+      "status": "passed",
+      "duration_ms": 1.5179,
+      "evidence": "in-memory asset allowlist"
+    },
+    {
+      "round": 275,
+      "track": "security",
+      "check": "deny static traversal 5",
+      "status": "passed",
+      "duration_ms": 1.0824,
+      "evidence": "in-memory asset allowlist"
+    },
+    {
+      "round": 276,
+      "track": "security",
+      "check": "deny static traversal 6",
+      "status": "passed",
+      "duration_ms": 0.9533,
+      "evidence": "in-memory asset allowlist"
+    },
+    {
+      "round": 277,
+      "track": "security",
+      "check": "deny static traversal 7",
+      "status": "passed",
+      "duration_ms": 0.8652,
+      "evidence": "in-memory asset allowlist"
+    },
+    {
+      "round": 278,
+      "track": "security",
+      "check": "deny static traversal 8",
+      "status": "passed",
+      "duration_ms": 0.7852,
+      "evidence": "in-memory asset allowlist"
+    },
+    {
+      "round": 279,
+      "track": "security",
+      "check": "deny static traversal 9",
+      "status": "passed",
+      "duration_ms": 0.7998,
+      "evidence": "in-memory asset allowlist"
+    },
+    {
+      "round": 280,
+      "track": "security",
+      "check": "deny static traversal 10",
+      "status": "passed",
+      "duration_ms": 1.1549,
+      "evidence": "in-memory asset allowlist"
+    },
+    {
+      "round": 281,
+      "track": "security",
+      "check": "deny unsupported HTTP method 1",
+      "status": "passed",
+      "duration_ms": 1.2316,
+      "evidence": "explicit method denial"
+    },
+    {
+      "round": 282,
+      "track": "security",
+      "check": "deny unsupported HTTP method 2",
+      "status": "passed",
+      "duration_ms": 1.0203,
+      "evidence": "explicit method denial"
+    },
+    {
+      "round": 283,
+      "track": "security",
+      "check": "deny unsupported HTTP method 3",
+      "status": "passed",
+      "duration_ms": 1.0274,
+      "evidence": "explicit method denial"
+    },
+    {
+      "round": 284,
+      "track": "security",
+      "check": "deny unsupported HTTP method 4",
+      "status": "passed",
+      "duration_ms": 0.9853,
+      "evidence": "explicit method denial"
+    },
+    {
+      "round": 285,
+      "track": "security",
+      "check": "deny unsupported HTTP method 5",
+      "status": "passed",
+      "duration_ms": 1.0629,
+      "evidence": "explicit method denial"
+    },
+    {
+      "round": 286,
+      "track": "security",
+      "check": "deny unsupported HTTP method 6",
+      "status": "passed",
+      "duration_ms": 1.3692,
+      "evidence": "explicit method denial"
+    },
+    {
+      "round": 287,
+      "track": "security",
+      "check": "deny unsupported HTTP method 7",
+      "status": "passed",
+      "duration_ms": 1.1059,
+      "evidence": "explicit method denial"
+    },
+    {
+      "round": 288,
+      "track": "security",
+      "check": "deny unsupported HTTP method 8",
+      "status": "passed",
+      "duration_ms": 1.002,
+      "evidence": "explicit method denial"
+    },
+    {
+      "round": 289,
+      "track": "security",
+      "check": "deny unsupported HTTP method 9",
+      "status": "passed",
+      "duration_ms": 0.946,
+      "evidence": "explicit method denial"
+    },
+    {
+      "round": 290,
+      "track": "security",
+      "check": "deny unsupported HTTP method 10",
+      "status": "passed",
+      "duration_ms": 0.9099,
+      "evidence": "explicit method denial"
+    },
+    {
+      "round": 291,
+      "track": "security",
+      "check": "service runs as dedicated user",
+      "status": "passed",
+      "duration_ms": 0.0017,
+      "evidence": "least-privilege deployment contract"
+    },
+    {
+      "round": 292,
+      "track": "security",
+      "check": "service cannot gain privileges",
+      "status": "passed",
+      "duration_ms": 0.0003,
+      "evidence": "least-privilege deployment contract"
+    },
+    {
+      "round": 293,
+      "track": "security",
+      "check": "service drops Linux capabilities",
+      "status": "passed",
+      "duration_ms": 0.0003,
+      "evidence": "least-privilege deployment contract"
+    },
+    {
+      "round": 294,
+      "track": "security",
+      "check": "service has private devices",
+      "status": "passed",
+      "duration_ms": 0.0003,
+      "evidence": "least-privilege deployment contract"
+    },
+    {
+      "round": 295,
+      "track": "security",
+      "check": "service protects kernel controls",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "least-privilege deployment contract"
+    },
+    {
+      "round": 296,
+      "track": "security",
+      "check": "service memory is bounded",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "least-privilege deployment contract"
+    },
+    {
+      "round": 297,
+      "track": "security",
+      "check": "service tasks are bounded",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "least-privilege deployment contract"
+    },
+    {
+      "round": 298,
+      "track": "security",
+      "check": "polkit limits target unit",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "least-privilege deployment contract"
+    },
+    {
+      "round": 299,
+      "track": "security",
+      "check": "polkit requires dedicated user",
+      "status": "passed",
+      "duration_ms": 0.0001,
+      "evidence": "least-privilege deployment contract"
+    },
+    {
+      "round": 300,
+      "track": "security",
+      "check": "environment file is not world-readable",
+      "status": "passed",
+      "duration_ms": 0.0002,
+      "evidence": "least-privilege deployment contract"
+    }
+  ]
+}

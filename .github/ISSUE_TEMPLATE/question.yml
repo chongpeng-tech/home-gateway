@@ -1,0 +1,27 @@
+name: 使用问题
+description: 安装、配置、使用上的问题
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提问前建议先看 `QUICKSTART.md`、`docs/FAQ.md` 和 `docs/TROUBLESHOOTING.md`。
+  - type: textarea
+    id: question
+    attributes:
+      label: 你的问题
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 当前环境
+      placeholder: "Ubuntu 版本、安装方式、是否使用 ShellCrash/Tailscale/AdGuard"
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 隐私确认
+      options:
+        - label: 我没有贴出密码、订阅链接、节点链接、API token 或家庭公网 IP。
+          required: true

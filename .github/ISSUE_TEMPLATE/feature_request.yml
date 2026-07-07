@@ -1,0 +1,43 @@
+name: 功能建议
+description: 提议一个新功能或体验改进
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你遇到的场景或问题
+      description: 不必先给方案，先描述真实使用场景。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你希望怎么改
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 影响范围
+      options:
+        - 安装/升级
+        - 8088 前端
+        - 分流规则
+        - ShellCrash/节点
+        - Tailscale/AdGuard/设备统计
+        - 安全/权限
+        - 文档
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 你试过的替代方案
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: 安全边界
+      options:
+        - label: 这个建议不需要把 8088、代理端口或控制 API 暴露到公网。

@@ -1,0 +1,11 @@
+[project]
+name = "home-gateway"
+version = "0.1.0"
+description = "iPad-friendly smart routing manager for Ubuntu Linux"
+requires-python = ">=3.10"
+
+[project.scripts]
+home-gateway = "gateway.settings:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

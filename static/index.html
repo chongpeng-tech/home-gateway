@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0d1117">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="栖流家庭智能网关管理台">
+  <title>QILIO · 家庭智能网关</title>
+  <link rel="icon" href="/favicon.svg?v=12">
+  <link rel="preload" href="/fonts/MonaSans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/MonaSansMono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=13">
+  <link rel="stylesheet" href="/subscription.css?v=13">
+  <link rel="stylesheet" href="/effects.css?v=10">
+  <link rel="stylesheet" href="/login-effects.css?v=11">
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">跳到主要内容</a>
+  <canvas id="flowCanvas" class="flow-canvas" aria-hidden="true"></canvas>
+
+  <div id="login" class="login-shell">
+    <canvas id="matrixCanvas" class="matrix-canvas" aria-hidden="true"></canvas>
+    <div class="matrix-overlay" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="login-aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <section class="login-story" aria-label="产品介绍">
+      <header class="login-story-head">
+        <div class="wordmark inverse"><span class="brand-symbol" aria-hidden="true"><svg class="brand-mark" viewBox="0 0 48 48"><circle class="brand-orbit" cx="24" cy="24" r="19"/><path class="brand-morph" data-geometry-shape data-geometry="triangle" d="M24 7.5L38.3 32.2L9.7 32.2Z"/><circle class="brand-node brand-node-direct" data-geometry-node data-index="0" cx="24" cy="7.5" r="2.2"/><circle class="brand-node brand-node-proxy" data-geometry-node data-index="1" cx="38.3" cy="32.2" r="2.2"/><circle class="brand-node brand-node-private" data-geometry-node data-index="2" cx="9.7" cy="32.2" r="2.2"/><rect class="brand-core" x="21.5" y="21.5" width="5" height="5" rx="1"/></svg></span><span><b>QILIO</b><small>Home Gateway</small></span></div>
+        <div class="login-live-badge"><i></i><span>LIVE TRAFFIC</span><code id="matrixRate">24.0 MB/s</code></div>
+      </header>
+      <div class="login-copy">
+        <p class="login-overline"><i></i> LOCAL-FIRST NETWORK CONTROL</p>
+        <h1>让每一条数据，<br><em>走你定义的路径。</em></h1>
+        <p>一台服务器接管路由决策：国内服务直接抵达，国际流量进入加密线路，所有规则只留在你的家中。</p>
+        <div class="login-terminal" aria-hidden="true">
+          <div class="login-terminal-head"><span><i></i><i></i><i></i></span><code>gateway.flow</code><b>● STREAMING</b></div>
+          <div class="login-terminal-body">
+            <div><code>01</code><span>baidu.com</span><i></i><b>DIRECT</b><em>12ms</em></div>
+            <div><code>02</code><span>chatgpt.com</span><i></i><b>PROXY</b><em>84ms</em></div>
+            <div><code>03</code><span>tailscale://home</span><i></i><b>PRIVATE</b><em>1ms</em></div>
+          </div>
+          <div class="login-terminal-foot"><code id="matrixPackets">0x03A9 packets routed</code><span id="matrixRoute">CN → DIRECT</span></div>
+        </div>
+      </div>
+      <div class="login-benefits">
+        <span><small>DIRECT RULES</small><b>80+</b> 国内服务直连</span>
+        <span><small>PROXY RULES</small><b>70+</b> 国际服务分流</span>
+        <span><small>CONTROL PLANE</small><b>LOCAL</b> 策略留在本机</span>
+      </div>
+    </section>
+
+    <main class="login-panel">
+      <div class="login-panel-top"><span><i></i> SECURE SESSION</span><code>192.168.1.5:8088</code></div>
+      <div class="login-form-wrap">
+        <div class="login-mobile-brand wordmark"><span class="brand-symbol" aria-hidden="true"><svg class="brand-mark" viewBox="0 0 48 48"><circle class="brand-orbit" cx="24" cy="24" r="19"/><path class="brand-morph" data-geometry-shape data-geometry="triangle" d="M24 7.5L38.3 32.2L9.7 32.2Z"/><circle class="brand-node brand-node-direct" data-geometry-node data-index="0" cx="24" cy="7.5" r="2.2"/><circle class="brand-node brand-node-proxy" data-geometry-node data-index="1" cx="38.3" cy="32.2" r="2.2"/><circle class="brand-node brand-node-private" data-geometry-node data-index="2" cx="9.7" cy="32.2" r="2.2"/><rect class="brand-core" x="21.5" y="21.5" width="5" height="5" rx="1"/></svg></span><span><b>QILIO</b><small>家庭智能网关</small></span></div>
+        <div class="login-auth-signal" aria-hidden="true"><span>AUTH / LOCAL</span><i></i><code>ED25519</code></div>
+        <p class="kicker">欢迎回来 / WELCOME BACK</p>
+        <h2>进入家庭网络核心</h2>
+        <p class="supporting">身份验证在本机完成，管理凭据不会离开这台服务器。</p>
+        <form id="loginForm" novalidate>
+          <label for="loginPassword">管理密码</label>
+          <div class="password-control">
+            <input id="loginPassword" type="password" autocomplete="current-password" required minlength="8" maxlength="256" placeholder="至少 8 个字符" aria-describedby="loginError">
+            <button id="loginPasswordToggle" class="reveal-button" type="button" aria-label="显示密码" aria-pressed="false">显示</button>
+          </div>
+          <p id="loginError" class="form-error" role="alert" aria-live="polite"></p>
+          <button id="loginSubmit" class="button primary wide" type="submit"><span>进入控制台</span><span aria-hidden="true">→</span></button>
+        </form>
+        <div class="privacy-note"><span aria-hidden="true">●</span><p><b>仅限可信局域网</b><small>管理凭据和节点信息不会上传到云端</small></p></div>
+      </div>
+    </main>
+  </div>
+
+  <div id="app" class="app-shell hidden">
+    <div class="ambient-backdrop" aria-hidden="true">
+      <div class="ambient-grid"></div>
+      <i class="ambient-orb orb-blue"></i><i class="ambient-orb orb-purple"></i><i class="ambient-orb orb-green"></i>
+      <span class="ambient-glow"></span>
+    </div>
+    <aside class="sidebar" aria-label="控制台导航">
+      <div class="wordmark sidebar-brand"><span class="brand-symbol" aria-hidden="true"><svg class="brand-mark" viewBox="0 0 48 48"><circle class="brand-orbit" cx="24" cy="24" r="19"/><path class="brand-morph" data-geometry-shape data-geometry="triangle" d="M24 7.5L38.3 32.2L9.7 32.2Z"/><circle class="brand-node brand-node-direct" data-geometry-node data-index="0" cx="24" cy="7.5" r="2.2"/><circle class="brand-node brand-node-proxy" data-geometry-node data-index="1" cx="38.3" cy="32.2" r="2.2"/><circle class="brand-node brand-node-private" data-geometry-node data-index="2" cx="9.7" cy="32.2" r="2.2"/><rect class="brand-core" x="21.5" y="21.5" width="5" height="5" rx="1"/></svg></span><span><b>QILIO</b><small>Home Gateway</small></span></div>
+      <nav aria-label="主要导航">
+        <button class="nav-item active" type="button" data-page="dashboard" aria-current="page"><span class="nav-icon" aria-hidden="true"><svg><use href="/icons.svg#icon-house"></use></svg></span><span>总览</span></button>
+        <button class="nav-item" type="button" data-page="network"><span class="nav-icon" aria-hidden="true"><svg><use href="/icons.svg#icon-network"></use></svg></span><span>家庭网络</span></button>
+        <button class="nav-item" type="button" data-page="nodes"><span class="nav-icon" aria-hidden="true"><svg><use href="/icons.svg#icon-gauge"></use></svg></span><span>机场节点</span></button>
+        <button id="mobileMore" class="nav-item mobile-more-trigger" type="button" aria-haspopup="dialog" aria-controls="mobileNavDialog" aria-expanded="false"><span class="nav-icon" aria-hidden="true"><svg><use href="/icons.svg#icon-settings-2"></use></svg></span><span>更多</span></button>
+        <button class="nav-item" type="button" data-page="node"><span class="nav-icon" aria-hidden="true"><svg><use href="/icons.svg#icon-server"></use></svg></span><span>代理设置</span></button>
+        <button class="nav-item" type="button" data-page="rules"><span class="nav-icon" aria-hidden="true"><svg><use href="/icons.svg#icon-route"></use></svg></span><span>分流策略</span></button>
+        <button class="nav-item" type="button" data-page="system"><span class="nav-icon" aria-hidden="true"><svg><use href="/icons.svg#icon-settings-2"></use></svg></span><span>系统</span></button>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="local-state"><span class="live-dot"></span><span><b>本地管理</b><small>连接已加固</small></span></div>
+        <button id="logout" class="quiet-icon" type="button" title="退出登录" aria-label="退出登录"><svg aria-hidden="true"><use href="/icons.svg#icon-log-out"></use></svg></button>
+      </div>
+    </aside>
+
+    <main id="mainContent" class="content" tabindex="-1">
+      <header class="topbar">
+        <div class="page-heading">
+          <div class="context-path" aria-label="当前位置"><span>home-gateway</span><i>/</i><strong id="contextSection">overview</strong><em>LAN</em></div>
+          <p id="pageGreeting" class="page-greeting">欢迎回来</p>
+          <h1 id="pageTitle">网络总览</h1><p id="pageSubtitle">所有设备的连接状态，一目了然。</p>
+        </div>
+        <div class="top-actions">
+          <time id="clock" aria-label="当前时间"></time>
+          <button id="motionToggle" class="icon-button" type="button" title="暂停背景动效" aria-label="暂停背景动效" aria-pressed="false"><svg aria-hidden="true"><use href="/icons.svg#icon-activity"></use></svg></button>
+          <button id="themeToggle" class="icon-button" type="button" title="切换外观" aria-label="切换深色外观" aria-pressed="false"><svg aria-hidden="true"><use id="themeIconUse" href="/icons.svg#icon-moon-star"></use></svg></button>
+          <button id="refresh" class="icon-button" type="button" title="刷新状态" aria-label="刷新状态"><svg aria-hidden="true"><use href="/icons.svg#icon-refresh-cw"></use></svg></button>
+        </div>
+      </header>
+
+      <section id="dashboard" class="page active" aria-labelledby="pageTitle">
+        <article class="hero-card">
+          <span class="hero-border-beam" aria-hidden="true"></span>
+          <div class="hero-mesh" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="hero-content">
+            <span id="heroStatus" class="status-pill checking"><i></i>正在检查网关</span>
+            <p class="hero-kicker"><span></span> 实时分流</p>
+            <h2><span id="heroGreeting">晚上好。</span><br><em id="heroHeadline">正在读取网关状态。</em></h2>
+            <p>国内服务直接连接，国际流量按规则进入代理。当前状态、节点与策略都可以在这里核对。</p>
+            <div class="hero-actions">
+              <button id="testNetwork" class="button light" type="button">测试国际网络</button>
+              <button class="button ghost-light" type="button" data-goto="rules">查看分流策略</button>
+            </div>
+          </div>
+          <div class="route-console" aria-label="实时路由策略示意图">
+            <div class="console-bar"><code>θ = sin(y+t) + cos(x−t)</code><b>实时流场</b></div>
+            <div class="console-body">
+              <div class="route-event direct-event"><span class="event-node"></span><div><b>国内服务</b><small>百度 · 哔哩哔哩 · 抖音</small></div><code>直连</code></div>
+              <div class="route-event proxy-event"><span class="event-node"></span><div><b>国际服务</b><small>OpenAI · Google · GitHub</small></div><code>代理</code></div>
+              <div class="route-event private-event"><span class="event-node"></span><div><b>家庭设备</b><small>NAS · 打印机 · 路由器</small></div><code>绕过</code></div>
+            </div>
+          </div>
+        </article>
+
+        <div class="metric-grid" aria-label="网关关键状态">
+          <article class="metric-card"><span class="metric-symbol mint" aria-hidden="true"><svg><use href="/icons.svg#icon-activity"></use></svg></span><div><p>分流服务</p><strong id="serviceState">读取中</strong><small id="serviceHint">正在连接服务器</small></div></article>
+          <article class="metric-card"><span class="metric-symbol blue" aria-hidden="true"><svg><use href="/icons.svg#icon-network"></use></svg></span><div><p>路由转发</p><strong id="forwardState">读取中</strong><small>IPv4 转发能力</small></div></article>
+          <article class="metric-card"><span class="metric-symbol violet" aria-hidden="true"><svg><use href="/icons.svg#icon-server"></use></svg></span><div><p>当前节点</p><strong id="nodeState">—</strong><small id="nodeHint">尚未读取</small></div></article>
+          <article class="metric-card"><span class="metric-symbol amber" aria-hidden="true"><svg><use href="/icons.svg#icon-list-filter"></use></svg></span><div><p>策略覆盖</p><strong id="ruleCoverage">—</strong><small>自定义域名规则</small></div></article>
+        </div>
+
+        <div class="bento-grid">
+          <article class="surface traffic-card span-7">
+            <div class="surface-head"><div><p class="kicker">分流概览</p><h3>三类流量，三条明确路径</h3></div><span class="soft-badge">实时生效</span></div>
+            <div class="route-list">
+              <div class="route-row"><span class="app-cluster domestic" aria-hidden="true"><i>哔</i><i>抖</i><i>百</i></span><div><b>中国大陆服务</b><small>影音、云盘、购物、办公与生活服务</small></div><span class="route-chip direct">直连</span></div>
+              <div class="route-row"><span class="app-cluster global" aria-hidden="true"><i>AI</i><i>G</i><i>▶</i></span><div><b>国际服务</b><small>AI、搜索、开发、媒体与协作平台</small></div><span class="route-chip proxy">代理</span></div>
+              <div class="route-row"><span class="app-cluster private" aria-hidden="true"><i>NAS</i><i>⌂</i></span><div><b>家庭局域网</b><small>NAS、打印机和路由器管理页面</small></div><span class="route-chip bypass">绕过</span></div>
+            </div>
+          </article>
+          <article class="surface quick-card span-5">
+            <div class="surface-head"><div><p class="kicker">快捷操作</p><h3>常用操作</h3></div></div>
+            <button class="action-row" type="button" data-goto="nodes"><span class="action-icon"><svg aria-hidden="true"><use href="/icons.svg#icon-gauge"></use></svg></span><span><b>切换机场节点</b><small>测速并一键切换线路</small></span><i>›</i></button>
+            <button class="action-row" type="button" data-goto="rules"><span class="action-icon"><svg aria-hidden="true"><use href="/icons.svg#icon-route"></use></svg></span><span><b>调整分流策略</b><small>恢复推荐规则或自定义</small></span><i>›</i></button>
+            <button id="restartService" class="action-row" type="button"><span class="action-icon"><svg aria-hidden="true"><use href="/icons.svg#icon-refresh-cw"></use></svg></span><span><b>重启分流服务</b><small>连接会短暂中断</small></span><i>›</i></button>
+          </article>
+          <article class="surface coverage-card span-5">
+            <div class="surface-head"><div><p class="kicker">规则覆盖</p><h3>覆盖常用服务，而非零散网站</h3></div></div>
+            <div class="coverage-number"><strong id="catalogTotal">150+</strong><span>个服务域名</span></div>
+            <p>推荐目录覆盖国内影音、云盘、电商、生活服务，以及国际 AI、开发、社交和流媒体。</p>
+            <button class="text-button" type="button" data-goto="rules">查看完整目录 <span>→</span></button>
+          </article>
+          <article class="surface setup-card span-7">
+            <div class="surface-head"><div><p class="kicker">iPad 接入</p><h3>三步接入家庭网关</h3></div><span class="soft-badge">约 2 分钟</span></div>
+            <ol class="setup-steps">
+              <li><span>1</span><div><b>固定服务器 IP</b><small>在主路由中为 Ubuntu 设置 DHCP 地址保留</small></div></li>
+              <li><span>2</span><div><b>修改默认网关</b><small>先只在 iPad 上设为服务器局域网 IP</small></div></li>
+              <li><span>3</span><div><b>重新连接 Wi‑Fi</b><small>分别测试国内视频和 ChatGPT</small></div></li>
+            </ol>
+          </article>
+        </div>
+      </section>
+
+      <section id="network" class="page" aria-labelledby="networkTitle" hidden>
+        <div class="network-intro">
+          <div>
+            <p class="eyebrow">运行概况</p>
+            <h2 id="networkTitle">远程访问、DNS 防护与设备流量</h2>
+            <p>关键状态集中显示；流量统计只记录大小，不保存访问内容。</p>
+          </div>
+          <span id="networkFreshness" class="freshness"><i></i>正在获取实时数据</span>
+        </div>
+
+        <div class="network-status-strip" aria-label="家庭网络关键状态">
+          <div><span>下载</span><strong id="downloadRate">—</strong><small>当前总速率</small></div>
+          <div><span>上传</span><strong id="uploadRate">—</strong><small>当前总速率</small></div>
+          <div><span>活跃设备</span><strong id="onlineDeviceCount">—</strong><small>最近 5 分钟</small></div>
+          <div><span>今日拦截</span><strong id="blockedCount">—</strong><small id="blockedRatio">等待 AdGuard</small></div>
+        </div>
+
+        <div class="network-feature-grid">
+          <article class="network-feature remote-feature">
+            <div class="feature-heading">
+              <span class="feature-mark"><svg aria-hidden="true"><use href="/icons.svg#icon-shield-check"></use></svg></span>
+              <div><p>安全远程回家</p><h3>Tailscale</h3></div>
+              <span id="tailscaleState" class="state-dot pending"><i></i>读取中</span>
+            </div>
+            <p class="feature-copy">在外面的 iPad 也能安全进入管理页，不需要把 8088 暴露到公网。</p>
+            <div class="copy-field">
+              <code id="remoteAddress">正在读取专用地址…</code>
+              <button id="copyRemoteAddress" type="button" disabled>复制</button>
+            </div>
+            <dl class="feature-facts">
+              <div><dt>设备名称</dt><dd id="tailscaleName">—</dd></div>
+              <div><dt>家庭子网</dt><dd id="tailscaleRoute">—</dd></div>
+              <div><dt>密钥有效期</dt><dd id="tailscaleExpiry">—</dd></div>
+            </dl>
+            <div id="tailscaleNotice" class="inline-notice hidden"></div>
+          </article>
+
+          <article class="network-feature guard-feature">
+            <div class="feature-heading">
+              <span class="feature-mark"><svg aria-hidden="true"><use href="/icons.svg#icon-shield-check"></use></svg></span>
+              <div><p>全家 DNS 防护</p><h3>AdGuard Home</h3></div>
+              <span id="adguardState" class="state-dot pending"><i></i>读取中</span>
+            </div>
+            <div class="guard-number"><strong id="adguardPercent">—</strong><span>请求被阻止</span></div>
+            <div class="guard-meter" aria-hidden="true"><i id="adguardMeter"></i></div>
+            <div class="guard-stats">
+              <div><span>DNS 请求</span><b id="dnsQueries">—</b></div>
+              <div><span>广告与追踪</span><b id="dnsBlocked">—</b></div>
+              <div><span>平均响应</span><b id="dnsLatency">—</b></div>
+            </div>
+            <div class="top-blocked">
+              <p>近期拦截较多</p>
+              <ol id="topBlockedList"><li class="muted-row">等待第一批 DNS 请求</li></ol>
+            </div>
+          </article>
+        </div>
+
+        <article class="device-panel">
+          <div class="device-panel-head">
+            <div><p class="eyebrow">在线设备</p><h3>设备与实时流量</h3><p>按累计用量排序；速率每 3 秒更新。</p></div>
+            <div class="table-legend"><span><i class="online-swatch"></i>在线</span><span>↓ 下载</span><span>↑ 上传</span></div>
+          </div>
+          <div class="device-table-wrap">
+            <table class="device-table">
+              <thead><tr><th scope="col">设备</th><th scope="col">状态</th><th scope="col">当前速率</th><th scope="col">累计用量</th></tr></thead>
+              <tbody id="deviceTableBody"><tr><td colspan="4" class="table-empty">正在发现家庭设备…</td></tr></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <section id="nodes" class="page" aria-labelledby="nodesTitle" hidden>
+        <div class="section-toolbar node-toolbar">
+          <div><h2 id="nodesTitle" class="sr-only">机场节点</h2><p>导入机场订阅、测试延迟并切换 ShellCrash 线路。订阅链接只提交给家中服务器，不会回显或上传到本项目的云端。</p></div>
+          <div class="toolbar-actions"><button id="refreshNodes" class="button tertiary" type="button">刷新列表</button><button id="testNodes" class="button primary" type="button"><svg aria-hidden="true"><use href="/icons.svg#icon-gauge"></use></svg> 全部测速</button></div>
+        </div>
+        <article class="surface subscription-import">
+          <div class="subscription-heading">
+            <span class="subscription-mark" aria-hidden="true"><svg><use href="/icons.svg#icon-refresh-cw"></use></svg></span>
+            <div><p class="kicker">SUBSCRIPTION SYNC</p><h3>导入机场订阅</h3><p>粘贴服务商提供的 HTTPS 订阅链接。更新失败会自动恢复原来的可用配置。</p></div>
+            <span class="soft-badge">仅在本机处理</span>
+          </div>
+          <form id="subscriptionForm" class="subscription-form">
+            <label for="subscriptionUrl">订阅链接<span class="subscription-input"><input id="subscriptionUrl" type="password" inputmode="url" maxlength="4096" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="https://example.com/api/v1/client/subscribe?token=…" aria-describedby="subscriptionHelp"><button class="reveal-button" type="button" data-reveal="subscriptionUrl" aria-label="显示订阅链接">显示</button></span></label>
+            <button id="importSubscription" class="button primary" type="submit">导入并更新节点</button>
+          </form>
+          <div class="subscription-foot"><small id="subscriptionHelp">链接不会保存在浏览器；服务器通过 ShellCrash 生成智能分流配置，通常需要 10–60 秒。</small><p id="subscriptionStatus" role="status" aria-live="polite"></p></div>
+        </article>
+        <article class="surface node-overview">
+          <div class="node-current">
+            <span class="node-current-icon" aria-hidden="true"><svg><use href="/icons.svg#icon-wifi"></use></svg></span>
+            <div><p class="kicker">ACTIVE ROUTE</p><h3 id="activeNodeName">正在读取当前线路</h3><p id="activeNodeHint">正在连接 ShellCrash 本机 API</p></div>
+            <span id="nodeApiState" class="status-pill checking"><i></i>读取中</span>
+          </div>
+          <div class="node-controls">
+            <label for="nodeGroupSelect">策略组<select id="nodeGroupSelect" aria-describedby="groupHelp"></select><small id="groupHelp">切换节点时会自动启用这个策略组</small></label>
+            <label for="nodeSearch">搜索节点<input id="nodeSearch" type="search" maxlength="80" autocomplete="off" placeholder="输入地区、线路或倍率"></label>
+            <div class="node-stat"><span>节点总数</span><strong id="nodeTotal">—</strong><small id="nodeTestSummary">尚未测速</small></div>
+          </div>
+        </article>
+        <div id="nodeGrid" class="node-grid" aria-live="polite" aria-busy="false"></div>
+        <div id="nodeEmpty" class="surface node-empty hidden"><span aria-hidden="true"><svg><use href="/icons.svg#icon-wifi"></use></svg></span><h3>没有找到节点</h3><p>请更换策略组或清除搜索条件。</p></div>
+      </section>
+
+      <section id="node" class="page" aria-labelledby="nodeTitle" hidden>
+        <div class="section-toolbar"><div><h2 id="nodeTitle" class="sr-only">代理节点</h2><p>填写你合法取得的节点信息。应用前会自动检查配置，失败时保留上一份可用配置。</p></div><button id="saveNode" class="button primary" type="button">保存并应用</button></div>
+        <div class="form-layout">
+          <article class="surface form-surface">
+            <div class="surface-head"><div><span class="section-number">01</span><h3>连接信息</h3></div><span id="protocolHint" class="soft-badge">SOCKS5</span></div>
+            <div class="field-grid two">
+              <label for="proxyType">协议<select id="proxyType"><option value="socks">SOCKS5</option><option value="http">HTTP</option><option value="shadowsocks">Shadowsocks</option><option value="vless">VLESS</option><option value="vmess">VMess</option><option value="trojan">Trojan</option><option value="hysteria2">Hysteria 2</option><option value="anytls">AnyTLS</option></select></label>
+              <label for="proxyName">显示名称<input id="proxyName" maxlength="80" placeholder="例如：东京 · 主线路"></label>
+              <label for="proxyServer">服务器地址<input id="proxyServer" autocomplete="off" maxlength="253" inputmode="url" placeholder="gateway.example.com"><small>不要包含 http:// 或路径</small></label>
+              <label for="proxyPort">服务器端口<input id="proxyPort" type="number" min="1" max="65535" inputmode="numeric" placeholder="443"></label>
+              <label class="protocol uuid-field" for="proxyUuid">UUID<input id="proxyUuid" autocomplete="off" maxlength="1024" spellcheck="false" placeholder="xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"></label>
+              <label class="protocol user-field" for="proxyUsername">用户名<input id="proxyUsername" autocomplete="off" maxlength="1024"></label>
+              <label class="protocol password-field" for="proxyPassword">节点密码<div class="password-control"><input id="proxyPassword" type="password" autocomplete="new-password" maxlength="1024"><button class="reveal-button" type="button" data-reveal="proxyPassword" aria-label="显示节点密码">显示</button></div></label>
+              <label class="protocol method-field" for="proxyMethod">加密方式<select id="proxyMethod"><option>2022-blake3-aes-128-gcm</option><option>2022-blake3-aes-256-gcm</option><option>aes-128-gcm</option><option>aes-256-gcm</option><option>chacha20-ietf-poly1305</option></select></label>
+            </div>
+          </article>
+          <article class="surface form-surface">
+            <div class="surface-head"><div><span class="section-number">02</span><h3>安全与传输</h3></div></div>
+            <label class="switch-row" for="proxyTls"><span><b>启用 TLS</b><small>加密节点与服务器之间的连接</small></span><input id="proxyTls" type="checkbox" role="switch"><i></i></label>
+            <label for="proxySni">服务器名称（SNI）<input id="proxySni" autocomplete="off" maxlength="253" placeholder="通常与服务器域名相同"></label>
+            <label class="switch-row danger-switch" for="proxyInsecure"><span><b>跳过证书验证</b><small>会降低安全性，仅用于短期排错</small></span><input id="proxyInsecure" type="checkbox" role="switch"><i></i></label>
+            <label for="proxyAdvanced">高级参数（JSON）<textarea id="proxyAdvanced" rows="7" maxlength="65536" spellcheck="false" placeholder='例如：{"flow":"xtls-rprx-vision"}'></textarea><small id="jsonStatus">留空即可使用协议默认设置</small></label>
+            <div class="notice"><span>i</span><p><b>你的节点信息只保存在本机</b><small>请使用有权访问的线路，并遵守所在地法律和服务条款。</small></p></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="rules" class="page" aria-labelledby="rulesTitle" hidden>
+        <div class="section-toolbar"><div><h2 id="rulesTitle" class="sr-only">分流策略</h2><p>推荐目录负责广覆盖；你仍可逐行增删域名。越靠前的显式规则优先级越高。</p></div><button id="saveRules" class="button primary" type="button">保存并应用</button></div>
+        <article class="surface catalog-banner">
+          <div><p class="kicker">RECOMMENDED CATALOG</p><h3>为真实家庭使用场景准备</h3><p>覆盖常见影音、云盘、电商、生活、AI、开发、社交、流媒体服务，并由中国域名与 IP 规则集兜底。</p></div>
+          <div class="catalog-actions"><span><b id="directCatalogCount">—</b> 国内直连</span><span><b id="proxyCatalogCount">—</b> 国际代理</span></div>
+        </article>
+        <div class="strategy-grid">
+          <article class="surface rule-editor direct-editor">
+            <div class="rule-editor-head"><span class="editor-icon">↘</span><div><h3>强制直连</h3><p>优先使用本地宽带</p></div><span id="directCount" class="count-badge">0 条</span></div>
+            <div id="directGroups" class="service-groups" aria-label="国内直连服务分类"></div>
+            <label for="directDomains" class="sr-only">强制直连域名，每行一个</label>
+            <textarea id="directDomains" spellcheck="false" aria-describedby="directHelp" placeholder="baidu.com&#10;bilibili.com&#10;douyin.com"></textarea>
+            <div class="editor-foot"><small id="directHelp">每行一个域名，不要填写协议或路径</small><button id="restoreDirectPreset" class="text-button" type="button">恢复推荐目录</button></div>
+          </article>
+          <article class="surface rule-editor proxy-editor">
+            <div class="rule-editor-head"><span class="editor-icon">↗</span><div><h3>强制代理</h3><p>优先使用国际节点</p></div><span id="proxyCount" class="count-badge">0 条</span></div>
+            <div id="proxyGroups" class="service-groups" aria-label="国际代理服务分类"></div>
+            <label for="proxyDomains" class="sr-only">强制代理域名，每行一个</label>
+            <textarea id="proxyDomains" spellcheck="false" aria-describedby="proxyHelp" placeholder="openai.com&#10;chatgpt.com&#10;google.com"></textarea>
+            <div class="editor-foot"><small id="proxyHelp">显式代理规则会优先于中国规则集</small><button id="restoreProxyPreset" class="text-button" type="button">恢复推荐目录</button></div>
+          </article>
+        </div>
+        <article class="surface advanced-surface">
+          <div><p class="kicker">ADVANCED</p><h3>高级网络规则</h3><p>私有网段默认绕过，中国大陆域名和 IP 默认直连。</p></div>
+          <label for="directCidrs">额外直连网段<textarea id="directCidrs" rows="4" spellcheck="false" placeholder="10.10.0.0/16"></textarea><small>支持 IPv4/IPv6 CIDR，每行一个</small></label>
+          <label class="switch-row" for="blockQuic"><span><b>阻止 QUIC（UDP/443）</b><small>必要时让连接回退到更容易识别的 TCP</small></span><input id="blockQuic" type="checkbox" role="switch"><i></i></label>
+        </article>
+      </section>
+
+      <section id="system" class="page" aria-labelledby="systemTitle" hidden>
+        <div class="section-toolbar"><div><h2 id="systemTitle" class="sr-only">系统与安全</h2><p>管理网络接口、运行日志和控制台凭据。</p></div><button id="saveSystem" class="button primary" type="button">保存并应用</button></div>
+        <div class="form-layout">
+          <article class="surface form-surface">
+            <div class="surface-head"><div><span class="section-number">01</span><h3>网关设置</h3></div></div>
+            <label for="lanInterface">LAN 网卡名称<input id="lanInterface" maxlength="32" placeholder="例如 enp2s0；留空自动处理"><small>接收家庭设备流量的物理或桥接接口</small></label>
+            <label for="mixedPort">本机测试代理端口<input id="mixedPort" type="number" min="1024" max="65535" inputmode="numeric"></label>
+            <label for="logLevel">日志等级<select id="logLevel"><option value="info">信息 · 推荐</option><option value="warn">仅警告</option><option value="error">仅错误</option><option value="debug">调试详情</option></select></label>
+            <label class="switch-row" for="enableIpv6"><span><b>启用 IPv6 分流</b><small>仅在宽带与节点均支持 IPv6 时开启</small></span><input id="enableIpv6" type="checkbox" role="switch"><i></i></label>
+          </article>
+          <article class="surface form-surface">
+            <div class="surface-head"><div><span class="section-number">02</span><h3>管理密码</h3></div></div>
+            <label for="currentPassword">当前密码<div class="password-control"><input id="currentPassword" type="password" autocomplete="current-password" maxlength="256"><button class="reveal-button" type="button" data-reveal="currentPassword" aria-label="显示当前密码">显示</button></div></label>
+            <label for="newPassword">新密码<div class="password-control"><input id="newPassword" type="password" autocomplete="new-password" minlength="8" maxlength="256"><button class="reveal-button" type="button" data-reveal="newPassword" aria-label="显示新密码">显示</button></div><small id="passwordStrength">建议使用 12 位以上、包含多种字符的密码</small></label>
+            <button id="changePassword" class="button secondary" type="button">更新管理密码</button>
+            <div class="notice warm"><span>!</span><p><b>不要把管理端口暴露到公网</b><small>远程管理请先通过 WireGuard 或 Tailscale 接入家庭网络。</small></p></div>
+          </article>
+        </div>
+        <article class="surface logs-surface">
+          <div class="surface-head"><div><p class="kicker">运行诊断</p><h3>sing-box 最近日志</h3></div><button id="loadLogs" class="button tertiary small" type="button">刷新日志</button></div>
+          <pre id="logs" tabindex="0" aria-live="polite">点击“刷新日志”读取最近 120 行</pre>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"><span id="toastMessage"></span><button id="toastClose" type="button" aria-label="关闭提示">×</button></div>
+  <div id="busy" class="busy hidden" role="status" aria-live="polite"><span class="spinner"></span><p id="busyMessage">正在应用配置…</p></div>
+  <dialog id="confirmDialog" class="confirm-dialog">
+    <form method="dialog"><span class="dialog-icon" aria-hidden="true"><svg><use href="/icons.svg#icon-shield-check"></use></svg></span><h2 id="confirmTitle">确认操作</h2><p id="confirmMessage">此操作可能短暂中断连接。</p><div><button class="button tertiary" value="cancel">取消</button><button id="confirmAccept" class="button primary" value="confirm">继续</button></div></form>
+  </dialog>
+  <dialog id="mobileNavDialog" class="mobile-nav-dialog" aria-labelledby="mobileNavTitle">
+    <div class="mobile-nav-sheet">
+      <header><div><p>更多设置</p><h2 id="mobileNavTitle">管理与高级选项</h2></div><button id="mobileNavClose" type="button" aria-label="关闭更多设置">×</button></header>
+      <nav aria-label="更多管理页面">
+        <button type="button" data-mobile-page="node"><span><svg aria-hidden="true"><use href="/icons.svg#icon-server"></use></svg></span><b>代理设置</b><small>线路凭据与传输安全</small><i>›</i></button>
+        <button type="button" data-mobile-page="rules"><span><svg aria-hidden="true"><use href="/icons.svg#icon-route"></use></svg></span><b>分流策略</b><small>国内直连与国际代理规则</small><i>›</i></button>
+        <button type="button" data-mobile-page="system"><span><svg aria-hidden="true"><use href="/icons.svg#icon-settings-2"></use></svg></span><b>系统与安全</b><small>网卡、日志与管理密码</small><i>›</i></button>
+      </nav>
+    </div>
+  </dialog>
+  <script src="/login-effects.js?v=11" defer></script>
+  <script src="/effects.js?v=14" defer></script>
+  <script src="/app.js?v=14" defer></script>
+</body>
+</html>

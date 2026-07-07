@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+node_modules/
+dist/
+
+# Local runtime state and editor files
+.env
+.env.*
+!.env.example
+*.local.json
+.idea/
+.vscode/
+
+# Reproducible browser artifacts; keep the test scripts, not screenshots.
+qa/browser/
+qa/frontend-300-live.json
+qa/frontend-300-live.md
+qa/reveal-replay-report.json
+qa/subscription-ui-report.json

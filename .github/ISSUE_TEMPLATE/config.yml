@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 文档总览
+    url: https://github.com/chongpeng-tech/home-gateway/blob/main/docs/REFERENCE.md
+    about: 先从这里定位安装、配置、排障和 API 文档。
+  - name: 安全报告说明
+    url: https://github.com/chongpeng-tech/home-gateway/blob/main/SECURITY.md
+    about: 报告安全问题前请先阅读，避免泄露敏感信息。

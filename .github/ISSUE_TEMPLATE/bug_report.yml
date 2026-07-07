@@ -1,0 +1,71 @@
+name: Bug 报告
+description: 报告可复现的问题
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先确认没有贴出密码、订阅链接、节点链接、API token、家庭公网 IP 或 `/etc/home-gateway.env` 原文。
+  - type: textarea
+    id: summary
+    attributes:
+      label: 问题概述
+      description: 用一句话说明哪里不对。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望行为
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际行为
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 项目版本 / commit
+      placeholder: "0.1.0 或 git commit"
+  - type: input
+    id: os
+    attributes:
+      label: 系统版本
+      placeholder: "Ubuntu 24.04 / Debian 12"
+  - type: checkboxes
+    id: integrations
+    attributes:
+      label: 使用的集成
+      options:
+        - label: ShellCrash
+        - label: Tailscale
+        - label: AdGuard Home
+        - label: v2rayA 增强版
+        - label: Docker / Kubernetes / 其他 VPN
+  - type: textarea
+    id: logs
+    attributes:
+      label: 已打码日志
+      description: 可以贴 `journalctl -u home-gateway.service -n 80 --no-pager` 的打码输出。
+      render: shell
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: 隐私确认
+      options:
+        - label: 我已打码所有密码、订阅链接、节点链接、API token、家庭公网 IP 和 MAC 地址。
+          required: true
