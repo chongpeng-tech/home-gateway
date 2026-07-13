@@ -438,8 +438,8 @@ match = re.search(r"(?<!\d)(\d+)\.(\d+)\.(\d+)(?!\d)", sys.argv[1])
 if not match:
     raise SystemExit("无法识别 sing-box 版本")
 version = tuple(map(int, match.groups()))
-if not (version >= (1, 12, 0) and version < (1, 13, 0)):
-    raise SystemExit(f"Home Gateway 当前只支持 sing-box 1.12.x，当前为 {version}")
+if not (version >= (1, 12, 0) and version < (1, 14, 0)):
+    raise SystemExit(f"Home Gateway 当前只支持 sing-box 1.12.x–1.13.x，当前为 {version}")
 PY
 }
 
@@ -499,7 +499,7 @@ PY
 import sys
 
 value = open(sys.argv[1], encoding="utf-8", errors="strict").read().replace("\r\n", "\n")
-expected = """# Managed by Home Gateway
+allowed = {"""# Managed by Home Gateway
 Package: sing-box
 Pin: version 1.12.*
 Pin-Priority: 1001
@@ -507,8 +507,16 @@ Pin-Priority: 1001
 Package: *
 Pin: origin "deb.sagernet.org"
 Pin-Priority: -1
-"""
-raise SystemExit(0 if value == expected else 1)
+""", """# Managed by Home Gateway
+Package: sing-box
+Pin: version 1.13.*
+Pin-Priority: 1001
+
+Package: *
+Pin: origin "deb.sagernet.org"
+Pin-Priority: -1
+"""}
+raise SystemExit(0 if value in allowed else 1)
 PY
   then
     echo "现有 sing-box APT preference 不是栖流管理的限制文件，已拒绝覆盖。" >&2
@@ -597,7 +605,7 @@ EOF
   cat >"${SAGERNET_PREFERENCES_TEMP}" <<'EOF'
 # Managed by Home Gateway
 Package: sing-box
-Pin: version 1.12.*
+Pin: version 1.13.*
 Pin-Priority: 1001
 
 Package: *
@@ -616,12 +624,12 @@ import re, sys
 for line in sys.stdin:
     value = line.strip()
     upstream = value.split(":", 1)[-1]
-    if re.fullmatch(r"1\.12\.\d+(?:[-+~][A-Za-z0-9.+~:-]+)?", upstream):
+    if re.fullmatch(r"1\.13\.\d+(?:[-+~][A-Za-z0-9.+~:-]+)?", upstream):
         print(value)
         break
 ')"
   [[ -n "${SINGBOX_PACKAGE_VERSION}" ]] || {
-    echo "官方仓库当前没有受支持的 sing-box 1.12.x 包，已拒绝安装未审计的新主次版本。" >&2
+    echo "官方仓库当前没有受支持的 sing-box 1.13.x 包，已拒绝安装未审计的新主次版本。" >&2
     exit 1
   }
   DEBIAN_FRONTEND=noninteractive apt-get install -y "sing-box=${SINGBOX_PACKAGE_VERSION}"

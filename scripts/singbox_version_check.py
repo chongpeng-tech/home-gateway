@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Managed by Home Gateway
-"""Fail closed when the installed sing-box leaves the audited 1.12 series."""
+"""Fail closed when sing-box leaves the audited 1.12-1.13 series."""
 
 from __future__ import annotations
 
@@ -19,8 +19,8 @@ def parse_supported_version(output: str) -> tuple[int, int, int]:
     if not match:
         raise ValueError("无法识别 sing-box 版本")
     version = tuple(map(int, match.groups()))
-    if not ((1, 12, 0) <= version < (1, 13, 0)):
-        raise ValueError(f"Home Gateway 当前只支持 sing-box 1.12.x，当前为 {version}")
+    if not ((1, 12, 0) <= version < (1, 14, 0)):
+        raise ValueError(f"Home Gateway 当前只支持 sing-box 1.12.x–1.13.x，当前为 {version}")
     return version
 
 
