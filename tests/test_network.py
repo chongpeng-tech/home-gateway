@@ -1,3 +1,4 @@
+import copy
 import json
 import subprocess
 import tempfile
@@ -10,6 +11,47 @@ import gateway.network as network_module
 import tools.telemetry_collector as telemetry_module
 from gateway.network import NetworkOverview, _iso_epoch
 from tools.telemetry_collector import build_devices
+
+
+def legacy_telemetry_table(cidr: str = "192.168.1.0/24") -> dict:
+    address, prefix = cidr.split("/", 1)
+
+    def payload(field: str) -> dict:
+        return {"payload": {"protocol": "ip", "field": field}}
+
+    def rule(handle: int, field: str, set_name: str) -> dict:
+        return {"rule": {
+            "family": "inet", "table": telemetry_module.TABLE, "chain": "account_forward",
+            "handle": handle,
+            "expr": [
+                {"match": {
+                    "op": "==", "left": payload(field),
+                    "right": {"prefix": {"addr": address, "len": int(prefix)}},
+                }},
+                {"set": {"op": "update", "set": f"@{set_name}", "elem": payload(field)}},
+            ],
+        }}
+
+    def nft_set(handle: int, name: str, device: str) -> dict:
+        return {"set": {
+            "family": "inet", "table": telemetry_module.TABLE, "name": name,
+            "handle": handle, "type": "ipv4_addr", "flags": ["dynamic"], "size": 65535,
+            "stmt": [{"counter": None}],
+            "elem": [{"elem": {"val": device, "counter": {"packets": 7, "bytes": 1024}}}],
+        }}
+
+    return {"nftables": [
+        {"metainfo": {"version": "1.0.9", "release_name": "Old Doc Yak", "json_schema_version": 1}},
+        {"table": {"family": "inet", "name": telemetry_module.TABLE, "handle": 41}},
+        nft_set(42, "upload", "192.168.1.20"),
+        nft_set(43, "download", "192.168.1.21"),
+        {"chain": {
+            "family": "inet", "table": telemetry_module.TABLE, "name": "account_forward", "handle": 44,
+            "type": "filter", "hook": "forward", "prio": -5, "policy": "accept",
+        }},
+        rule(45, "saddr", "upload"),
+        rule(46, "daddr", "download"),
+    ]}
 
 
 class NetworkIntegrationTests(unittest.TestCase):
@@ -199,6 +241,59 @@ class NetworkIntegrationTests(unittest.TestCase):
         ):
             with self.subTest(value=value):
                 self.assertFalse(telemetry_module._owned_comment(value))
+
+    def test_exact_legacy_telemetry_table_is_adopted_and_rebuilt(self):
+        document = json.dumps(legacy_telemetry_table())
+        responses = [
+            subprocess.CompletedProcess([], 0, "", ""),
+            subprocess.CompletedProcess([], 0, document, ""),
+            subprocess.CompletedProcess([], 0, "", ""),
+            subprocess.CompletedProcess([], 0, "", ""),
+        ]
+        token = "c" * 32
+        with patch.object(telemetry_module, "run", side_effect=responses) as run:
+            owner = telemetry_module.install_nft("192.168.1.0/24", token)
+        self.assertEqual(owner, f"home-gateway-telemetry-v2:192.168.1.0/24:{token}")
+        self.assertEqual(run.call_count, 4)
+        self.assertEqual(
+            run.call_args_list[2].args[0],
+            [telemetry_module.NFT_BINARY, "delete", "table", "inet", telemetry_module.TABLE],
+        )
+        self.assertIn(owner, run.call_args_list[3].kwargs["input_text"])
+
+    def test_legacy_telemetry_near_matches_are_never_adopted(self):
+        valid = legacy_telemetry_table()
+        attacks = {}
+
+        attacks["extra rule"] = copy.deepcopy(valid)
+        attacks["extra rule"]["nftables"].append(copy.deepcopy(valid["nftables"][-1]))
+
+        attacks["extra expression"] = copy.deepcopy(valid)
+        attacks["extra expression"]["nftables"][-2]["rule"]["expr"].append({"counter": None})
+
+        attacks["wrong update set"] = copy.deepcopy(valid)
+        attacks["wrong update set"]["nftables"][-2]["rule"]["expr"][1]["set"]["set"] = "@download"
+
+        attacks["additional set flag"] = copy.deepcopy(valid)
+        attacks["additional set flag"]["nftables"][2]["set"]["flags"].append("timeout")
+
+        attacks["table comment"] = copy.deepcopy(valid)
+        attacks["table comment"]["nftables"][1]["table"]["comment"] = "almost-home-gateway"
+
+        attacks["different cidr"] = copy.deepcopy(valid)
+        attacks["different cidr"]["nftables"][-1]["rule"]["expr"][0]["match"]["right"] = {
+            "prefix": {"addr": "192.168.2.0", "len": 24},
+        }
+
+        for name, attack in attacks.items():
+            responses = [
+                subprocess.CompletedProcess([], 0, "", ""),
+                subprocess.CompletedProcess([], 0, json.dumps(attack), ""),
+            ]
+            with self.subTest(name=name), patch.object(telemetry_module, "run", side_effect=responses) as run, \
+                    self.assertRaisesRegex(RuntimeError, "nftables"):
+                telemetry_module.install_nft("192.168.1.0/24", "d" * 32)
+            self.assertEqual(run.call_count, 2)
 
     def test_stopping_old_telemetry_instance_does_not_delete_new_table(self):
         old = "home-gateway-telemetry-v2:192.168.50.0/24:" + "a" * 32

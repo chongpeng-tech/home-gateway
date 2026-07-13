@@ -1533,13 +1533,72 @@ if reply_id != transaction or not flags & 0x8000 or flags & 0x000F or answers < 
 PY
 echo "[5/6] 启动实时设备与流量统计"
 systemctl enable home-gateway-telemetry.service >/dev/null
+if [[ -L /run/home-gateway/telemetry.json || -f /run/home-gateway/telemetry.json ]]; then
+  rm -f -- /run/home-gateway/telemetry.json
+elif [[ -e /run/home-gateway/telemetry.json ]]; then
+  echo "遥测运行时状态路径不是普通文件，已拒绝覆盖。" >&2
+  exit 1
+fi
 systemctl restart home-gateway-telemetry.service
 systemctl restart home-gateway.service
 
 echo "[6/6] 验证集成状态"
 systemctl is-active --quiet AdGuardHome.service
-systemctl is-active --quiet home-gateway-telemetry.service
 systemctl is-active --quiet home-gateway.service
+telemetry_ready=0
+telemetry_stable=0
+for _ in $(seq 1 30); do
+  if systemctl is-active --quiet home-gateway-telemetry.service && \
+     [[ "$(systemctl show home-gateway-telemetry.service --property=SubState --value)" == "running" ]] && \
+     /usr/bin/python3 - /run/home-gateway/telemetry.json <<'PY' >/dev/null 2>&1
+import json
+import os
+import stat
+import sys
+import time
+
+flags = os.O_RDONLY | getattr(os, "O_CLOEXEC", 0) | getattr(os, "O_NOFOLLOW", 0)
+descriptor = os.open(sys.argv[1], flags)
+try:
+    metadata = os.fstat(descriptor)
+    if not stat.S_ISREG(metadata.st_mode) or metadata.st_nlink != 1 \
+            or metadata.st_uid != 0 or metadata.st_mode & 0o027 \
+            or not 0 < metadata.st_size <= 2 * 1024 * 1024:
+        raise SystemExit(1)
+    chunks = []
+    remaining = metadata.st_size
+    while remaining:
+        chunk = os.read(descriptor, min(remaining, 1024 * 1024))
+        if not chunk:
+            raise SystemExit(1)
+        chunks.append(chunk)
+        remaining -= len(chunk)
+    if os.read(descriptor, 1):
+        raise SystemExit(1)
+finally:
+    os.close(descriptor)
+value = json.loads(b"".join(chunks).decode("utf-8"))
+updated_at = value.get("updated_at") if isinstance(value, dict) else None
+devices = value.get("devices") if isinstance(value, dict) else None
+if type(updated_at) is not int or abs(int(time.time()) - updated_at) > 15 \
+        or not isinstance(devices, list) or len(devices) > 64:
+    raise SystemExit(1)
+PY
+  then
+    telemetry_stable=$((telemetry_stable + 1))
+    if [[ ${telemetry_stable} -ge 3 ]]; then
+      telemetry_ready=1
+      break
+    fi
+  else
+    telemetry_stable=0
+  fi
+  sleep 0.5
+done
+if [[ ${telemetry_ready} -ne 1 ]]; then
+  echo "实时设备与流量统计服务未能稳定启动或生成新鲜状态。" >&2
+  exit 1
+fi
 home_gateway_ready=0
 for _ in $(seq 1 30); do
   if curl --noproxy '*' -fsS --connect-timeout 1 --max-time 2 \
