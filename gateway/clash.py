@@ -12,6 +12,11 @@ class ClashError(RuntimeError):
     pass
 
 
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, _req, _fp, _code, _msg, _headers, _newurl):
+        return None
+
+
 def _safe_name(value: object, label: str) -> str:
     name = str(value or "").strip()
     if not name or len(name) > 256 or any(ord(char) < 32 for char in name):
@@ -19,20 +24,33 @@ def _safe_name(value: object, label: str) -> str:
     return name
 
 
+def _is_safe_name(value: object) -> bool:
+    return isinstance(value, str) and 0 < len(value) <= 256 \
+        and not any(ord(char) < 32 or ord(char) == 127 for char in value)
+
+
 class ClashController:
     def __init__(self, base_url: str | None = None, secret: str | None = None):
         base = (base_url or os.environ.get("HG_CLASH_API_URL", "http://127.0.0.1:9999")).rstrip("/")
         parsed = urllib.parse.urlparse(base)
+        try:
+            port = parsed.port
+        except ValueError as exc:
+            raise ValueError("ShellCrash API 端口不合法") from exc
         if parsed.scheme != "http" or parsed.hostname not in {"127.0.0.1", "::1", "localhost"} or parsed.path not in {"", "/"}:
             raise ValueError("ShellCrash API 仅允许使用本机 HTTP 地址")
-        if parsed.username or parsed.password or parsed.query or parsed.fragment:
+        if parsed.username or parsed.password or parsed.params or parsed.query or parsed.fragment \
+                or (port is not None and not 1 <= port <= 65535):
             raise ValueError("ShellCrash API 地址不能包含凭据、查询参数或片段")
         self.base_url = base
         self.secret = secret if secret is not None else os.environ.get("HG_CLASH_API_SECRET", "")
+        if len(self.secret) > 4096 or any(ord(char) < 32 or ord(char) == 127 for char in self.secret):
+            raise ValueError("ShellCrash API 密钥格式不合法")
         self.primary_hint = os.environ.get("HG_CLASH_PRIMARY_GROUP", "").strip()
         self.manual_hint = os.environ.get("HG_CLASH_MANUAL_GROUP", "").strip()
         self._test_lock = threading.Lock()
         self._switch_lock = threading.Lock()
+        self._opener = urllib.request.build_opener(urllib.request.ProxyHandler({}), _NoRedirect())
 
     def _request(self, path: str, method: str = "GET", payload: dict | None = None, timeout: float = 10) -> dict:
         headers = {"Accept": "application/json"}
@@ -44,7 +62,7 @@ class ClashController:
             headers["Content-Type"] = "application/json"
         request = urllib.request.Request(self.base_url + path, data=data, headers=headers, method=method)
         try:
-            with urllib.request.urlopen(request, timeout=timeout) as response:
+            with self._opener.open(request, timeout=timeout) as response:
                 raw = response.read(2 * 1024 * 1024 + 1)
                 if len(raw) > 2 * 1024 * 1024:
                     raise ClashError("ShellCrash API 响应过大")
@@ -67,13 +85,16 @@ class ClashController:
     def _selector_groups(proxies: dict) -> list[dict]:
         groups = []
         for name, value in proxies.items():
-            if not isinstance(name, str) or not isinstance(value, dict) or value.get("type") != "Selector" or value.get("hidden"):
+            if not _is_safe_name(name) or not isinstance(value, dict) or value.get("type") != "Selector" or value.get("hidden"):
                 continue
             choices = value.get("all")
             if not isinstance(choices, list) or not choices or len(choices) > 512:
                 continue
-            safe_choices = [choice for choice in choices if isinstance(choice, str) and 0 < len(choice) <= 256]
-            groups.append({"name": name, "now": str(value.get("now") or ""), "all": safe_choices})
+            safe_choices = [choice for choice in choices if _is_safe_name(choice)]
+            if not safe_choices:
+                continue
+            now = value.get("now") if _is_safe_name(value.get("now")) else ""
+            groups.append({"name": name, "now": now, "all": safe_choices})
         return groups
 
     def _choose_groups(self, groups: list[dict]) -> tuple[dict, dict]:

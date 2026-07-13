@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-07-05T17:30:53.304640+00:00",
-  "duration_seconds": 0.693,
+  "generated_at": "2026-07-11T06:39:15.267040+00:00",
+  "duration_seconds": 0.201,
   "summary": {
     "tailscale": {
       "passed": 300,

@@ -1,0 +1,29 @@
+# Managed by Home Gateway
+[Unit]
+Description=Collect Home Gateway Wi-Fi status
+After=home-gateway-wifi-ap.service
+
+[Service]
+Type=oneshot
+Group=home-gateway
+ExecStart=/usr/bin/python3 /opt/home-gateway/scripts/home-gateway-wifi.py status
+NoNewPrivileges=true
+CapabilityBoundingSet=
+PrivateTmp=true
+PrivateDevices=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/run/home-gateway
+ReadOnlyPaths=/var/lib/home-gateway-status
+InaccessiblePaths=/etc/sing-box /var/lib/home-gateway
+ProtectKernelLogs=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+ProtectProc=invisible
+RestrictAddressFamilies=AF_INET AF_UNIX AF_NETLINK
+RestrictNamespaces=true
+RestrictRealtime=true
+RestrictSUIDSGID=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+SystemCallArchitectures=native

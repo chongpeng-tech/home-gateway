@@ -77,11 +77,24 @@ curl -fsS --max-time 12 --proxy socks5h://127.0.0.1:7890 https://www.gstatic.com
 建议至少备份：
 
 ```bash
-sudo tar -czf /var/backups/home-gateway-$(date +%Y%m%d%H%M%S).tar.gz \
-  /etc/home-gateway.env \
-  /var/lib/home-gateway/config.json \
-  /etc/sing-box/config.json
+sudo bash -c '
+  set -e
+  umask 077
+  destination="/var/backups/home-gateway-$(date +%Y%m%d%H%M%S).tar.gz"
+  temporary="$(mktemp /var/backups/.home-gateway-backup.XXXXXX)"
+  trap '\''rm -f -- "$temporary"'\'' EXIT
+  tar -czf "$temporary" \
+    /etc/home-gateway.env \
+    /var/lib/home-gateway/config.json \
+    /etc/sing-box/config.json
+  chmod 0600 "$temporary"
+  mv -fT -- "$temporary" "$destination"
+  trap - EXIT
+  printf "备份已保存：%s\n" "$destination"
+'
 ```
+
+备份包含管理凭据和节点密钥，必须保持 `root:root 0600`，不要上传到公开网盘或 issue。
 
 如果使用 ShellCrash，还应按 ShellCrash 自身方式备份订阅和配置。
 

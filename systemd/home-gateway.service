@@ -1,3 +1,4 @@
+# Managed by Home Gateway
 [Unit]
 Description=Home Gateway Web Management
 After=network-online.target
@@ -7,9 +8,10 @@ Wants=network-online.target
 Type=simple
 User=home-gateway
 Group=home-gateway
-SupplementaryGroups=systemd-journal
+SupplementaryGroups=home-gateway-singbox
 WorkingDirectory=/opt/home-gateway
 EnvironmentFile=/etc/home-gateway.env
+ExecStartPre=/usr/bin/test -s ${HG_STATE_PATH}
 ExecStart=/usr/bin/python3 /opt/home-gateway/app.py
 Restart=on-failure
 RestartSec=3
@@ -33,11 +35,21 @@ ProtectKernelLogs=true
 ProtectKernelModules=true
 ProtectKernelTunables=true
 ProtectProc=invisible
-ProcSubset=pid
 RuntimeDirectory=home-gateway-subscription
 RuntimeDirectoryMode=0700
-ReadWritePaths=/var/lib/home-gateway /etc/sing-box /run/home-gateway-subscription
+ReadWritePaths=/var/lib/home-gateway
+ReadWritePaths=/var/lib/home-gateway-status
+ReadWritePaths=/etc/sing-box
+ReadWritePaths=/run/home-gateway-subscription
 RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX AF_NETLINK
+IPAddressDeny=any
+IPAddressAllow=localhost
+IPAddressAllow=10.0.0.0/8
+IPAddressAllow=172.16.0.0/12
+IPAddressAllow=192.168.0.0/16
+IPAddressAllow=100.64.0.0/10
+IPAddressAllow=fc00::/7
+IPAddressAllow=fe80::/10
 RestrictNamespaces=true
 RestrictRealtime=true
 RestrictSUIDSGID=true
@@ -47,3 +59,4 @@ SystemCallArchitectures=native
 
 [Install]
 WantedBy=multi-user.target
+[Unit]

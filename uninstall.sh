@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
+umask 077
+PATH=/usr/sbin:/usr/bin:/sbin:/bin
+export PATH
 
 SOURCE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" >/dev/null 2>&1 && pwd -P)"
 
@@ -9,9 +12,11 @@ usage() {
 
 用法：
   sudo bash uninstall.sh
+  sudo bash uninstall.sh --purge
 
 说明：
-  只移除栖流 Home Gateway 管理服务、systemd 单元和 /opt/home-gateway。
+  默认移除栖流 Home Gateway 服务、规则和程序，保留登录及代理配置，方便重装。
+  --purge 还会删除 /etc/home-gateway.env、/var/lib/home-gateway 和环境备份。
   不会卸载 sing-box、ShellCrash、Tailscale 或 AdGuard Home，避免误伤已有网络环境。
 
 环境变量：
@@ -19,10 +24,17 @@ usage() {
 EOF
 }
 
-case "${1:-}" in
+MODE="${1:-}"
+case "${MODE}" in
+  "") ;;
+  --purge) ;;
   -h|--help)
     usage
     exit 0
+    ;;
+  *)
+    usage >&2
+    exit 2
     ;;
 esac
 
@@ -36,7 +48,12 @@ if [[ ! -f "${SOURCE_DIR}/scripts/uninstall.sh" ]]; then
   exit 1
 fi
 
-echo "这会移除栖流 Home Gateway 管理服务，但不会卸载 sing-box、ShellCrash、Tailscale 或 AdGuard Home。"
+if [[ "${MODE}" == "--purge" ]]; then
+  echo "这会移除栖流 Home Gateway，并永久删除栖流自身保存的登录和面板配置。"
+else
+  echo "这会移除栖流 Home Gateway 服务并撤销网络规则，但保留配置以便重装。"
+fi
+echo "sing-box、ShellCrash、Tailscale 和 AdGuard Home 不会被卸载。"
 if [[ "${HG_YES:-0}" != "1" && -t 0 ]]; then
   read -r -p "确认继续？[y/N] " answer
   case "${answer}" in
@@ -45,4 +62,4 @@ if [[ "${HG_YES:-0}" != "1" && -t 0 ]]; then
   esac
 fi
 
-exec bash "${SOURCE_DIR}/scripts/uninstall.sh"
+exec bash "${SOURCE_DIR}/scripts/uninstall.sh" "${MODE}"

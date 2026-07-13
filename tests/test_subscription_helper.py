@@ -1,4 +1,5 @@
 import importlib.util
+import signal
 import unittest
 from pathlib import Path
 
@@ -11,8 +12,12 @@ SPEC.loader.exec_module(helper)
 
 
 class SubscriptionHelperTests(unittest.TestCase):
+    def test_termination_signal_enters_transaction_rollback_path(self):
+        with self.assertRaises(helper.TerminationRequested):
+            helper._handle_termination(signal.SIGTERM, None)
+
     def test_replaces_only_the_requested_setting(self):
-        original = "Url='old'\nHttps='old-direct'\ncrashcore=meta\n"
+        original = "Url='old'\nHttps='old-direct'\nUrl='shadowed'\ncrashcore=meta\n"
         updated = helper.replace_setting(original, "Url", "'new'")
         self.assertEqual(updated.count("Url="), 1)
         self.assertIn("Url='new'", updated)

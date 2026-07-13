@@ -69,7 +69,11 @@ class ClashControllerTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             ClashController("https://127.0.0.1:9999")
         with self.assertRaises(ValueError):
-            ClashController("http://192.168.1.5:9999")
+            ClashController("http://192.168.50.10:9999")
+        with self.assertRaises(ValueError):
+            ClashController("http://127.0.0.1:not-a-port")
+        with self.assertRaises(ValueError):
+            ClashController("http://127.0.0.1:9999", "bad\r\nsecret")
 
     def test_snapshot_detects_manual_group_and_sanitizes_nodes(self):
         result = self.controller.snapshot()

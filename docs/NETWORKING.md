@@ -15,7 +15,7 @@ Ubuntu + 栖流 + sing-box
 
 ## 固定服务器 IP
 
-最推荐：在主路由器后台给服务器设置 DHCP 地址保留。例如服务器 MAC 固定分配到 `192.168.1.5`。
+最推荐：在主路由器后台给服务器设置 DHCP 地址保留。例如把服务器 MAC 固定分配到 `192.168.50.10`（请按你家的网段修改）。
 
 如果不能设置主路由：
 
@@ -80,18 +80,22 @@ sudo systemctl restart home-gateway.service
 
 ## Tailscale 远程回家
 
-增强包会尝试配置：
+增强包只检测现有 Tailscale、为 8088 对账项目自己的 UFW 规则；不会覆盖 `accept-dns`、`advertise-routes` 或已有 Serve 配置：
 
 ```bash
 sudo bash install.sh --with-integrations
 ```
 
-之后仍需要你在 Tailscale 管理台做两件事：
+仅从外面打开 8088 不需要发布或批准家庭子网路由。建议在 Tailscale 管理台检查 ACL 和 key expiry；若还要访问 NAS 等其他家庭设备，再单独评估子网路由。
 
-1. 批准服务器发布的家庭子网路由；
-2. 关闭这台服务器的 key expiry，避免过期后远程不可用。
+直接使用 `http://100.x.x.x:8088` 时，Tailscale 隧道本身已加密，但浏览器不是 HTTPS 安全上下文。更完整的方式是先确认没有冲突的 Serve 配置，再由管理员显式启用 Tailscale Serve：
 
-8088 面板里会显示 Tailscale `100.x.x.x:8088` 远程地址。不要把 8088 直接映射到公网。
+```bash
+sudo tailscale serve status
+sudo tailscale serve --bg http://127.0.0.1:8088
+```
+
+随后使用 Tailscale 输出的 `https://…ts.net/` 地址。Home Gateway 只信任来自本机反向代理的 `X-Forwarded-Proto: https`，并自动改用 `Secure`、`__Host-` 会话 Cookie。不要使用 Funnel；Funnel 会把服务公开到互联网。也不要把 8088 直接做公网端口映射。
 
 ## AdGuard Home
 
@@ -99,7 +103,8 @@ sudo bash install.sh --with-integrations
 
 - Web 管理端口默认只监听 `127.0.0.1:3000`；
 - DNS 端口是本机 `127.0.0.1:53`；
-- sing-box 将 TUN 内 DNS 流量先交给 AdGuard，再由 AdGuard 转到 sing-box 的智能上游。
+- 已配置真实代理时，sing-box 将 TUN 内 DNS 先交给 AdGuard，再由 AdGuard 转到 sing-box 智能上游；
+- 仍是默认占位代理时，增强包不会启动透明路由，AdGuard 临时使用直连加密 DNS，避免把全家 DNS 指向不存在的代理。
 
 8088 面板只展示归一化统计：查询数、拦截数、Top 域名和客户端。不记录访问内容。
 

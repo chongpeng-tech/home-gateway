@@ -10,6 +10,7 @@ class SettingsTests(unittest.TestCase):
         self.assertEqual(settings.port, 8088)
         self.assertTrue(settings.execute)
         self.assertFalse(settings.secure_cookie)
+        self.assertEqual(settings.initial_password, "")
 
     def test_environment_values_are_typed(self):
         settings = Settings.from_env({
@@ -21,16 +22,20 @@ class SettingsTests(unittest.TestCase):
             "HG_DEMO": "1",
             "HG_MAX_WORKERS": "12",
             "HG_SECURE_COOKIE": "1",
+            "HG_ALLOWED_HOSTS": "gateway.example, gateway.internal",
         })
         self.assertEqual(settings.port, 18088)
         self.assertEqual(settings.max_workers, 12)
         self.assertFalse(settings.execute)
         self.assertTrue(settings.secure_cookie)
+        self.assertEqual(settings.allowed_hosts, ("gateway.example", "gateway.internal"))
 
     def test_invalid_numeric_values_fail_early(self):
-        for env in ({"HG_LISTEN_PORT": "abc"}, {"HG_LISTEN_PORT": "70000"}, {"HG_MAX_WORKERS": "2"}):
+        for env in ({"HG_LISTEN_PORT": "abc"}, {"HG_LISTEN_PORT": "70000"}, {"HG_MAX_WORKERS": "7"}):
             with self.subTest(env=env), self.assertRaises(ValueError):
                 Settings.from_env(env)
+        with self.assertRaises(ValueError):
+            Settings.from_env({"HG_ALLOWED_HOSTS": ",".join(f"host-{index}" for index in range(33))})
 
 
 if __name__ == "__main__":

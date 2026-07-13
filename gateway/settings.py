@@ -23,16 +23,27 @@ def _integer(env: Mapping[str, str], name: str, default: int, minimum: int, maxi
     return value
 
 
+def _allowed_hosts(env: Mapping[str, str]) -> tuple[str, ...]:
+    values = tuple(item.strip() for item in env.get("HG_ALLOWED_HOSTS", "").split(",") if item.strip())
+    if len(values) > 32 or any(len(item) > 255 or any(ord(char) < 32 for char in item) for item in values):
+        raise ValueError("HG_ALLOWED_HOSTS 最多包含 32 个合法主机名或 IP")
+    return values
+
+
 @dataclass(frozen=True)
 class Settings:
     host: str = "0.0.0.0"
     port: int = 8088
     state_path: str = "/var/lib/home-gateway/config.json"
     singbox_path: str = "/etc/sing-box/config.json"
-    initial_password: str = "change-me-now"
+    # No known fallback password: a fresh state must be bootstrapped explicitly.
+    # Existing state files remain startable because ConfigStore only consumes
+    # this value when it creates the file for the first time.
+    initial_password: str = ""
     execute: bool = True
     max_workers: int = 16
     secure_cookie: bool = False
+    allowed_hosts: tuple[str, ...] = ()
 
     @classmethod
     def from_env(cls, env: Mapping[str, str] | None = None) -> "Settings":
@@ -47,8 +58,9 @@ class Settings:
             singbox_path=source.get("HG_SINGBOX_CONFIG", cls.singbox_path),
             initial_password=source.get("HG_INITIAL_PASSWORD", cls.initial_password),
             execute=source.get("HG_DEMO", "0") != "1",
-            max_workers=_integer(source, "HG_MAX_WORKERS", cls.max_workers, 4, 64),
+            max_workers=_integer(source, "HG_MAX_WORKERS", cls.max_workers, 8, 64),
             secure_cookie=source.get("HG_SECURE_COOKIE", "0") == "1",
+            allowed_hosts=_allowed_hosts(source),
         )
 
     def run_kwargs(self) -> dict:

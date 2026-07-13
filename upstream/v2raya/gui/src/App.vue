@@ -66,7 +66,8 @@
             <span class="no-select">{{ username }}</span>
             <i class="iconfont icon-caret-down" style="position: relative; top: 1px; left: 2px"></i>
           </a>
-          <b-dropdown-item custom aria-role="menuitem" v-html="$t('common.loggedAs', { username })">
+          <b-dropdown-item custom aria-role="menuitem">
+            {{ $t("common.loggedAs", { username }) }}
           </b-dropdown-item>
           <hr class="dropdown-divider" />
           <b-dropdown-item value="logout" aria-role="menuitem" class="no-select" @click="handleClickLogout">

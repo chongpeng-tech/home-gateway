@@ -2,7 +2,7 @@
 import argparse
 import sys
 
-from gateway.config import ConfigStore
+from gateway.config import ConfigStore, validate_config
 from gateway.singbox import SystemController
 
 
@@ -11,8 +11,8 @@ def main() -> int:
     parser.add_argument("--state", default="/var/lib/home-gateway/config.json")
     parser.add_argument("--sing-box", default="/etc/sing-box/config.json")
     args = parser.parse_args()
-    store = ConfigStore(args.state, "unused-bootstrap-password")
-    ok, message = SystemController(args.sing_box, execute=True).apply(store.load())
+    store = ConfigStore(args.state, "", create=False)
+    ok, message = SystemController(args.sing_box, execute=True).apply(validate_config(store.load()))
     print(message)
     return 0 if ok else 1
 

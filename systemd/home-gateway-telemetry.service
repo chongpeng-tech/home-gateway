@@ -1,3 +1,4 @@
+# Managed by Home Gateway
 [Unit]
 Description=Home Gateway privacy-preserving traffic telemetry
 After=network-online.target nftables.service

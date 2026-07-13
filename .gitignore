@@ -7,6 +7,8 @@ node_modules/
 dist/
 
 # Local runtime state and editor files
+.local/
+.tmp-release-*/
 .env
 .env.*
 !.env.example

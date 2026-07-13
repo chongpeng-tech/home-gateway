@@ -17,6 +17,8 @@ class SubscriptionValidationTests(unittest.TestCase):
         invalid = [
             "", "http://example.com/sub", "https://localhost/sub", "https://user:pass@example.com/sub",
             "https://example.com/sub#token", "https://example.com/a|https://other.example/b",
+            "https://127.0.0.1/sub", "https://192.168.50.10/sub", "https://[::1]/sub",
+            "https://127.1/sub", "https://2130706433/sub", "https://0x7f.0.0.1/sub",
         ]
         for value in invalid:
             with self.subTest(value=value), self.assertRaises(ValueError):

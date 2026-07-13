@@ -104,8 +104,8 @@ def percentile(values: list[float], percentile_value: float) -> float:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--lan", default="192.168.1.5")
-    parser.add_argument("--tailscale", default="100.71.92.98")
+    parser.add_argument("--lan", default="192.0.2.15", help="LAN 地址；默认值仅为 RFC 5737 文档示例")
+    parser.add_argument("--tailscale", default="100.64.0.1", help="Tailscale 地址；默认值仅为测试示例")
     parser.add_argument("--port", type=int, default=8088)
     parser.add_argument("--rounds", type=int, default=300)
     parser.add_argument("--output", default="/tmp/home-gateway-runtime-300.json")
