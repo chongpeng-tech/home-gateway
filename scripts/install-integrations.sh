@@ -1540,7 +1540,19 @@ echo "[6/6] 验证集成状态"
 systemctl is-active --quiet AdGuardHome.service
 systemctl is-active --quiet home-gateway-telemetry.service
 systemctl is-active --quiet home-gateway.service
-curl --noproxy '*' -fsS --max-time 5 "http://127.0.0.1:${LISTEN_PORT}/" >/dev/null
+home_gateway_ready=0
+for _ in $(seq 1 30); do
+  if curl --noproxy '*' -fsS --connect-timeout 1 --max-time 2 \
+    "http://127.0.0.1:${LISTEN_PORT}/" >/dev/null 2>&1; then
+    home_gateway_ready=1
+    break
+  fi
+  sleep 0.5
+done
+if [[ ${home_gateway_ready} -ne 1 ]]; then
+  echo "栖流管理服务在重启后未能及时通过本机 HTTP 健康检查。" >&2
+  exit 1
+fi
 if [[ ${ADGUARD_CONFIG_MANAGED} -eq 1 && ! -e "${ADGUARD_MANAGED_MARKER}" ]]; then
   marker_temp="$(mktemp "${SYSTEM_STATE_DIR}/.adguard-config-managed.XXXXXX")"
   printf 'home-gateway-adguard-config-v1\n' >"${marker_temp}"
