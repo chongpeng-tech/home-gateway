@@ -38,6 +38,8 @@ SYSTEM_STATE_DIR=/var/lib/home-gateway-system
 OWNERSHIP_STATE_PATH=${SYSTEM_STATE_DIR}/ownership-before-install.json
 SYSCTL_STATE_PATH=${SYSTEM_STATE_DIR}/sysctl-before-install.env
 SINGBOX_ENABLE_STATE_PATH=${SYSTEM_STATE_DIR}/sing-box-enabled-before-install
+WIFI_MODE_STATUS_DIR=/var/lib/home-gateway-status
+WIFI_MODE_MARKER_PATH=${WIFI_MODE_STATUS_DIR}/wifi-mode.json
 SINGBOX_ENABLE_RESTORE=""
 if [[ -f "${SINGBOX_ENABLE_STATE_PATH}" && ! -L "${SINGBOX_ENABLE_STATE_PATH}" ]]; then
   singbox_state_owner="$(stat -c '%u' "${SINGBOX_ENABLE_STATE_PATH}" 2>/dev/null || printf 'invalid')"
@@ -90,6 +92,112 @@ remove_managed_file() {
   else
     echo "${path} 缺少安全的项目所有权标记，已保留而未删除。" >&2
   fi
+}
+
+remove_wifi_mode_marker() {
+  /usr/bin/python3 - "${WIFI_MODE_STATUS_DIR}" "${WIFI_MODE_MARKER_PATH}" <<'PY'
+import grp
+import json
+import os
+import pwd
+import re
+import stat
+import sys
+
+directory_path, marker_path = sys.argv[1:3]
+marker_name = os.path.basename(marker_path)
+nofollow = getattr(os, "O_NOFOLLOW", 0)
+cloexec = getattr(os, "O_CLOEXEC", 0)
+
+
+def fail(message):
+    raise SystemExit(message)
+
+
+if not os.path.lexists(directory_path):
+    raise SystemExit(0)
+try:
+    account = pwd.getpwnam("home-gateway")
+    group = grp.getgrnam("home-gateway")
+except KeyError:
+    fail("home-gateway 账户或组不存在，无法证明 Wi-Fi 模式标记的归属")
+if account.pw_gid != group.gr_gid:
+    fail("home-gateway 账户的主组不符合预期")
+
+try:
+    directory_fd = os.open(
+        directory_path,
+        os.O_RDONLY | getattr(os, "O_DIRECTORY", 0) | cloexec | nofollow,
+    )
+except FileNotFoundError:
+    raise SystemExit(0)
+except OSError as exc:
+    fail(f"Wi-Fi 模式状态路径不是可安全清理的真实目录：{exc}")
+try:
+    directory = os.fstat(directory_fd)
+    if not stat.S_ISDIR(directory.st_mode) or directory.st_uid != account.pw_uid \
+            or directory.st_gid != group.gr_gid or stat.S_IMODE(directory.st_mode) != 0o750:
+        fail("Wi-Fi 模式状态目录的属主或权限不符合项目格式")
+    try:
+        before = os.stat(marker_name, dir_fd=directory_fd, follow_symlinks=False)
+    except FileNotFoundError:
+        raise SystemExit(0)
+    if not stat.S_ISREG(before.st_mode) or before.st_nlink != 1:
+        fail("Wi-Fi 模式标记不是项目管理的单链接普通文件")
+    if before.st_uid != account.pw_uid or before.st_gid != group.gr_gid \
+            or stat.S_IMODE(before.st_mode) != 0o640 or before.st_size > 128:
+        fail("Wi-Fi 模式标记的属主、权限或大小不符合项目格式")
+    try:
+        descriptor = os.open(marker_name, os.O_RDONLY | cloexec | nofollow, dir_fd=directory_fd)
+    except OSError as exc:
+        fail(f"无法安全打开 Wi-Fi 模式标记：{exc}")
+    try:
+        opened = os.fstat(descriptor)
+        if (opened.st_dev, opened.st_ino) != (before.st_dev, before.st_ino):
+            fail("Wi-Fi 模式标记在校验期间发生变化")
+        chunks = []
+        remaining = 129
+        while remaining:
+            chunk = os.read(descriptor, remaining)
+            if not chunk:
+                break
+            chunks.append(chunk)
+            remaining -= len(chunk)
+        raw = b"".join(chunks)
+        after = os.fstat(descriptor)
+        if len(raw) > 128 or after.st_size != len(raw) or \
+                (after.st_dev, after.st_ino, after.st_mtime_ns, after.st_ctime_ns) != \
+                (opened.st_dev, opened.st_ino, opened.st_mtime_ns, opened.st_ctime_ns):
+            fail("Wi-Fi 模式标记在读取期间发生变化或大小超限")
+    finally:
+        os.close(descriptor)
+    try:
+        payload = json.loads(raw.decode("utf-8", errors="strict"))
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+        fail(f"Wi-Fi 模式标记不是有效的严格 JSON：{exc}")
+    if type(payload) is not dict or set(payload) != {"interface", "mode", "version"}:
+        fail("Wi-Fi 模式标记的字段不符合项目格式")
+    if type(payload["interface"]) is not str or \
+            re.fullmatch(r"[A-Za-z0-9_.-]{1,15}", payload["interface"]) is None:
+        fail("Wi-Fi 模式标记的接口名不符合项目格式")
+    if type(payload["mode"]) is not str or payload["mode"] not in {"smart", "direct"}:
+        fail("Wi-Fi 模式标记的模式不符合项目格式")
+    if type(payload["version"]) is not int or payload["version"] != 1:
+        fail("Wi-Fi 模式标记的版本不符合项目格式")
+    canonical = (json.dumps(payload, separators=(",", ":"), sort_keys=True) + "\n").encode("utf-8")
+    if raw != canonical:
+        fail("Wi-Fi 模式标记不是项目生成的规范格式")
+    current = os.stat(marker_name, dir_fd=directory_fd, follow_symlinks=False)
+    if (current.st_dev, current.st_ino, current.st_mode, current.st_nlink, current.st_uid,
+            current.st_gid, current.st_size, current.st_mtime_ns, current.st_ctime_ns) != \
+            (before.st_dev, before.st_ino, before.st_mode, before.st_nlink, before.st_uid,
+             before.st_gid, before.st_size, before.st_mtime_ns, before.st_ctime_ns):
+        fail("Wi-Fi 模式标记在删除前发生变化")
+    os.unlink(marker_name, dir_fd=directory_fd)
+    os.fsync(directory_fd)
+finally:
+    os.close(directory_fd)
+PY
 }
 
 has_nested_mount() {
@@ -545,6 +653,11 @@ for managed_helper in \
 done
 rmdir -- /etc/systemd/system/sing-box.service.d /usr/local/libexec 2>/dev/null || true
 rm -rf -- /run/home-gateway /run/home-gateway-subscription /run/home-gateway-subscription-root
+if remove_wifi_mode_marker; then
+  rmdir -- "${WIFI_MODE_STATUS_DIR}" 2>/dev/null || true
+else
+  echo "${WIFI_MODE_MARKER_PATH} 未通过严格的项目格式校验，已原样保留。" >&2
+fi
 if [[ -d /opt/home-gateway && ! -L /opt/home-gateway && \
       -f /opt/home-gateway/.home-gateway-managed && ! -L /opt/home-gateway/.home-gateway-managed ]] && \
    [[ "$(stat -c '%u:%a:%h' /opt/home-gateway/.home-gateway-managed)" == "0:644:1" ]] && \

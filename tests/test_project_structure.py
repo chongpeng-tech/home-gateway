@@ -188,6 +188,8 @@ class ProjectStructureTests(unittest.TestCase):
         installer = (ROOT / "scripts/install.sh").read_text(encoding="utf-8")
         uninstaller = (ROOT / "scripts/uninstall.sh").read_text(encoding="utf-8")
         helper = (ROOT / "scripts/home-gateway-wifi.py").read_text(encoding="utf-8")
+        web_unit = (ROOT / "systemd/home-gateway.service").read_text(encoding="utf-8")
+        status_unit = (ROOT / "systemd/home-gateway-wifi-status.service").read_text(encoding="utf-8")
 
         required_configs = [
             "/etc/home-gateway-wifi.env",
@@ -230,6 +232,34 @@ class ProjectStructureTests(unittest.TestCase):
         self.assertIn("if [[ ${PURGE} -eq 1 ]]; then", uninstaller)
         self.assertIn("/var/lib/home-gateway-wifi", uninstaller)
         self.assertIn("# Managed by Home Gateway", helper.splitlines()[:3])
+
+        self.assertIn("WIFI_MODE_STATUS_DIR=/var/lib/home-gateway-status", installer)
+        self.assertIn('WIFI_MODE_MARKER_PATH=${WIFI_MODE_STATUS_DIR}/wifi-mode.json', installer)
+        self.assertIn('  "${WIFI_MODE_STATUS_DIR}"', installer)
+        self.assertIn("validate_wifi_mode_status_dir adopt", installer)
+        self.assertIn(
+            'install -d -o home-gateway -g home-gateway -m 0750 "${WIFI_MODE_STATUS_DIR}"',
+            installer,
+        )
+        self.assertIn("validate_wifi_mode_status_dir installed", installer)
+        self.assertIn('stat.S_IMODE(before.st_mode) != 0o640', installer)
+        self.assertIn("before.st_size > 128", installer)
+        self.assertIn(r'[A-Za-z0-9_.-]{1,15}', installer)
+        self.assertIn('set(payload) != {"interface", "mode", "version"}', installer)
+        self.assertIn('json.dumps(payload, separators=(",", ":"), sort_keys=True)', installer)
+
+        self.assertIn("remove_wifi_mode_marker()", uninstaller)
+        self.assertIn("follow_symlinks=False", uninstaller)
+        self.assertIn("before.st_nlink != 1", uninstaller)
+        self.assertIn('stat.S_IMODE(directory.st_mode) != 0o750', uninstaller)
+        self.assertIn('stat.S_IMODE(before.st_mode) != 0o640', uninstaller)
+        self.assertIn("os.unlink(marker_name, dir_fd=directory_fd)", uninstaller)
+        self.assertIn('rmdir -- "${WIFI_MODE_STATUS_DIR}"', uninstaller)
+
+        self.assertIn("ReadWritePaths=/var/lib/home-gateway-status", web_unit.splitlines())
+        self.assertIn("ReadOnlyPaths=/var/lib/home-gateway-status", status_unit.splitlines())
+        self.assertIn("InaccessiblePaths=/etc/sing-box /var/lib/home-gateway", status_unit.splitlines())
+        self.assertNotIn("home-gateway-singbox", status_unit)
 
 
 if __name__ == "__main__":

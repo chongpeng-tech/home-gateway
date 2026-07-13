@@ -9,7 +9,9 @@ import grp
 import ipaddress
 import json
 import os
+import pwd
 import re
+import stat
 import subprocess
 import sys
 import tempfile
@@ -19,12 +21,13 @@ from pathlib import Path
 
 CONFIG_PATH = Path("/etc/home-gateway-wifi.env")
 STATUS_PATH = Path("/run/home-gateway/wifi.json")
-SINGBOX_CONFIG_PATH = Path("/etc/sing-box/config.json")
+MODE_MARKER_PATH = Path("/var/lib/home-gateway-status/wifi-mode.json")
 FILTER_TABLE = ("inet", "home_gateway_wifi")
 NAT_TABLE = ("ip", "home_gateway_wifi_nat")
 IFACE_RE = re.compile(r"^[A-Za-z0-9_.-]{1,15}$")
 MAC_RE = re.compile(r"^[0-9a-f]{2}(?::[0-9a-f]{2}){5}$")
 TOKEN_RE = re.compile(r"^[0-9a-f]{32}$")
+MAX_MODE_MARKER_BYTES = 128
 
 
 def run(args: list[str], *, data: str | None = None, check: bool = True) -> subprocess.CompletedProcess:
@@ -205,38 +208,92 @@ def _service_active(unit: str) -> bool:
     return run(["/usr/bin/systemctl", "is-active", "--quiet", unit], check=False).returncode == 0
 
 
-def applied_mode(interface: str) -> str:
+def _canonical_mode_marker(interface: str, mode: str) -> bytes:
+    return (
+        json.dumps(
+            {"interface": interface, "mode": mode, "version": 1},
+            ensure_ascii=True,
+            separators=(",", ":"),
+            sort_keys=True,
+        ) + "\n"
+    ).encode("ascii")
+
+
+def _read_mode_marker(path: Path, interface: str) -> str | None:
     try:
+        account = pwd.getpwnam("home-gateway")
+        group = grp.getgrnam("home-gateway")
+        current_parent = path.parent.lstat()
+    except (FileNotFoundError, KeyError):
+        return None
+    if stat.S_ISLNK(current_parent.st_mode) or not stat.S_ISDIR(current_parent.st_mode) \
+            or stat.S_IMODE(current_parent.st_mode) != 0o750 \
+            or current_parent.st_uid != account.pw_uid or current_parent.st_gid != group.gr_gid:
+        raise ValueError("unsafe Wi-Fi mode state directory")
+    directory_flags = os.O_RDONLY | getattr(os, "O_CLOEXEC", 0) \
+        | getattr(os, "O_DIRECTORY", 0) | getattr(os, "O_NOFOLLOW", 0)
+    directory = os.open(path.parent, directory_flags)
+    try:
+        parent = os.fstat(directory)
+        latest_parent = path.parent.lstat()
+        if not stat.S_ISDIR(parent.st_mode) or stat.S_IMODE(parent.st_mode) != 0o750 \
+                or parent.st_uid != account.pw_uid or parent.st_gid != group.gr_gid \
+                or (parent.st_dev, parent.st_ino) != (current_parent.st_dev, current_parent.st_ino) \
+                or (latest_parent.st_dev, latest_parent.st_ino) != (parent.st_dev, parent.st_ino):
+            raise ValueError("Wi-Fi mode state directory changed while opening")
+        try:
+            current = os.stat(path.name, dir_fd=directory, follow_symlinks=False)
+        except FileNotFoundError:
+            return None
+        if not stat.S_ISREG(current.st_mode) or current.st_nlink != 1 \
+                or stat.S_IMODE(current.st_mode) != 0o640 \
+                or current.st_uid != account.pw_uid or current.st_gid != group.gr_gid \
+                or current.st_size > MAX_MODE_MARKER_BYTES:
+            raise ValueError("unsafe Wi-Fi mode marker")
         flags = os.O_RDONLY | getattr(os, "O_CLOEXEC", 0) | getattr(os, "O_NOFOLLOW", 0)
-        descriptor = os.open(SINGBOX_CONFIG_PATH, flags)
+        descriptor = os.open(path.name, flags, dir_fd=directory)
         try:
             metadata = os.fstat(descriptor)
-            if metadata.st_size > 8 * 1024 * 1024:
-                raise ValueError("sing-box config too large")
-            chunks = []
-            remaining = metadata.st_size
-            while remaining:
-                chunk = os.read(descriptor, min(remaining, 1024 * 1024))
-                if not chunk:
-                    break
-                chunks.append(chunk)
-                remaining -= len(chunk)
+            latest = os.stat(path.name, dir_fd=directory, follow_symlinks=False)
+            if not stat.S_ISREG(metadata.st_mode) or metadata.st_nlink != 1 \
+                    or stat.S_IMODE(metadata.st_mode) != 0o640 \
+                    or metadata.st_uid != account.pw_uid or metadata.st_gid != group.gr_gid \
+                    or (metadata.st_dev, metadata.st_ino) != (current.st_dev, current.st_ino) \
+                    or (latest.st_dev, latest.st_ino) != (metadata.st_dev, metadata.st_ino) \
+                    or metadata.st_size != current.st_size:
+                raise ValueError("Wi-Fi mode marker changed while opening")
+            payload = os.read(descriptor, MAX_MODE_MARKER_BYTES + 1)
+            after = os.fstat(descriptor)
+            latest_after = os.stat(path.name, dir_fd=directory, follow_symlinks=False)
+            if os.read(descriptor, 1) or len(payload) != metadata.st_size \
+                    or (after.st_dev, after.st_ino, after.st_size, after.st_mtime_ns, after.st_ctime_ns) != \
+                    (metadata.st_dev, metadata.st_ino, metadata.st_size,
+                     metadata.st_mtime_ns, metadata.st_ctime_ns) \
+                    or (latest_after.st_dev, latest_after.st_ino) != \
+                    (metadata.st_dev, metadata.st_ino):
+                raise ValueError("Wi-Fi mode marker changed while reading")
         finally:
             os.close(descriptor)
-        document = json.loads(b"".join(chunks).decode("utf-8"))
-        inbounds = document.get("inbounds") if isinstance(document, dict) else []
-        for inbound in inbounds if isinstance(inbounds, list) else []:
-            if isinstance(inbound, dict) and inbound.get("tag") == "tun-in":
-                excluded = inbound.get("exclude_interface")
-                included = inbound.get("include_interface")
-                if isinstance(excluded, list) and interface in excluded:
-                    return "direct"
-                if isinstance(included, list) and interface not in included:
-                    return "direct"
-                return "smart"
-    except (OSError, ValueError, UnicodeDecodeError, json.JSONDecodeError):
-        pass
-    return "unknown"
+    finally:
+        os.close(directory)
+    try:
+        value = json.loads(payload.decode("ascii"))
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+        raise ValueError("invalid Wi-Fi mode marker") from exc
+    if not isinstance(value, dict) or set(value) != {"interface", "mode", "version"} \
+            or type(value.get("version")) is not int or value["version"] != 1 \
+            or value.get("interface") != interface \
+            or value.get("mode") not in {"smart", "direct"} \
+            or payload != _canonical_mode_marker(interface, value["mode"]):
+        raise ValueError("invalid Wi-Fi mode marker schema")
+    return value["mode"]
+
+
+def applied_mode(interface: str) -> str:
+    try:
+        return _read_mode_marker(MODE_MARKER_PATH, interface) or "unknown"
+    except (OSError, ValueError):
+        return "unknown"
 
 
 def collect_status(config: dict[str, str]) -> dict:
@@ -255,8 +312,10 @@ def collect_status(config: dict[str, str]) -> dict:
         message = "热点服务当前未运行"
     elif mode == "direct":
         message = "手动代理模式：热点直连，可在设备上开启小火箭"
-    else:
+    elif mode == "smart":
         message = "智能分流模式：国内直连，国际流量自动代理"
+    else:
+        message = "热点模式正在同步，请稍后刷新"
     return {
         "active": active,
         "interface": interface,

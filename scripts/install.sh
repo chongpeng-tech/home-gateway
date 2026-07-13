@@ -18,6 +18,8 @@ SOURCE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 ENV_PATH=/etc/home-gateway.env
 SYSTEM_STATE_DIR=/var/lib/home-gateway-system
 OWNERSHIP_STATE_PATH=${SYSTEM_STATE_DIR}/ownership-before-install.json
+WIFI_MODE_STATUS_DIR=/var/lib/home-gateway-status
+WIFI_MODE_MARKER_PATH=${WIFI_MODE_STATUS_DIR}/wifi-mode.json
 APT_UPDATED=0
 APT_BOOTSTRAP_COMPLETE=1
 APT_BACKUP_DIR=""
@@ -889,10 +891,115 @@ restore_membership() {
   fi
 }
 
+validate_wifi_mode_status_dir() {
+  local phase="$1"
+  /usr/bin/python3 - "${WIFI_MODE_STATUS_DIR}" "${WIFI_MODE_MARKER_PATH}" "${phase}" \
+    "$(id -u home-gateway)" "$(id -g home-gateway)" <<'PY'
+import json
+import os
+import re
+import stat
+import sys
+
+directory_path, marker_path, phase = sys.argv[1:4]
+expected_uid, expected_gid = map(int, sys.argv[4:6])
+marker_name = os.path.basename(marker_path)
+nofollow = getattr(os, "O_NOFOLLOW", 0)
+cloexec = getattr(os, "O_CLOEXEC", 0)
+
+
+def fail(message):
+    raise SystemExit(message)
+
+
+def validate_marker(directory_fd):
+    try:
+        before = os.stat(marker_name, dir_fd=directory_fd, follow_symlinks=False)
+    except FileNotFoundError:
+        return
+    if not stat.S_ISREG(before.st_mode) or before.st_nlink != 1:
+        fail("Wi-Fi 模式标记必须是单链接普通文件，不能是符号链接")
+    if before.st_uid != expected_uid or before.st_gid != expected_gid \
+            or stat.S_IMODE(before.st_mode) != 0o640 or before.st_size > 128:
+        fail("Wi-Fi 模式标记的属主、权限或大小不安全")
+    try:
+        descriptor = os.open(marker_name, os.O_RDONLY | cloexec | nofollow, dir_fd=directory_fd)
+    except OSError as exc:
+        fail(f"无法安全打开 Wi-Fi 模式标记：{exc}")
+    try:
+        opened = os.fstat(descriptor)
+        if (opened.st_dev, opened.st_ino) != (before.st_dev, before.st_ino):
+            fail("Wi-Fi 模式标记在校验期间发生变化")
+        chunks = []
+        remaining = 129
+        while remaining:
+            chunk = os.read(descriptor, remaining)
+            if not chunk:
+                break
+            chunks.append(chunk)
+            remaining -= len(chunk)
+        raw = b"".join(chunks)
+        after = os.fstat(descriptor)
+        if len(raw) > 128 or after.st_size != len(raw) or \
+                (after.st_dev, after.st_ino, after.st_mtime_ns, after.st_ctime_ns) != \
+                (opened.st_dev, opened.st_ino, opened.st_mtime_ns, opened.st_ctime_ns):
+            fail("Wi-Fi 模式标记在读取期间发生变化或大小超限")
+    finally:
+        os.close(descriptor)
+    try:
+        payload = json.loads(raw.decode("utf-8", errors="strict"))
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+        fail(f"Wi-Fi 模式标记不是有效的严格 JSON：{exc}")
+    if type(payload) is not dict or set(payload) != {"interface", "mode", "version"}:
+        fail("Wi-Fi 模式标记只能包含 interface、mode 和 version")
+    if type(payload["interface"]) is not str or \
+            re.fullmatch(r"[A-Za-z0-9_.-]{1,15}", payload["interface"]) is None:
+        fail("Wi-Fi 模式标记包含无效接口名")
+    if type(payload["mode"]) is not str or payload["mode"] not in {"smart", "direct"}:
+        fail("Wi-Fi 模式标记包含无效模式")
+    if type(payload["version"]) is not int or payload["version"] != 1:
+        fail("Wi-Fi 模式标记包含不受支持的版本")
+    canonical = (json.dumps(payload, separators=(",", ":"), sort_keys=True) + "\n").encode("utf-8")
+    if raw != canonical:
+        fail("Wi-Fi 模式标记不是项目生成的规范格式")
+
+
+if not os.path.lexists(directory_path):
+    if phase == "installed":
+        fail("Wi-Fi 模式状态目录没有成功创建")
+    raise SystemExit(0)
+try:
+    directory_fd = os.open(
+        directory_path,
+        os.O_RDONLY | getattr(os, "O_DIRECTORY", 0) | cloexec | nofollow,
+    )
+except OSError as exc:
+    fail(f"Wi-Fi 模式状态路径必须是真实目录：{exc}")
+try:
+    metadata = os.fstat(directory_fd)
+    if not stat.S_ISDIR(metadata.st_mode):
+        fail("Wi-Fi 模式状态路径必须是真实目录")
+    mode = stat.S_IMODE(metadata.st_mode)
+    if phase == "installed":
+        if metadata.st_uid != expected_uid or metadata.st_gid != expected_gid or mode != 0o750:
+            fail("Wi-Fi 模式状态目录必须是 home-gateway:home-gateway 0750")
+    elif metadata.st_uid not in {0, expected_uid} or metadata.st_gid not in {0, expected_gid} \
+            or mode & 0o022:
+        fail("既有 Wi-Fi 模式状态目录的属主或权限不安全")
+    entries = os.listdir(directory_fd)
+    if any(entry != marker_name for entry in entries):
+        fail("Wi-Fi 模式状态目录包含未知文件，已拒绝接管")
+    validate_marker(directory_fd)
+finally:
+    os.close(directory_fd)
+PY
+}
+
 CORE_METADATA_DIRS=(
   /etc/sing-box
   /var/lib/sing-box
   /var/lib/home-gateway
+  "${WIFI_MODE_STATUS_DIR}"
   /var/lib/home-gateway-system
   /usr/local/libexec
   /etc/systemd/system/sing-box.service.d
@@ -1059,6 +1166,9 @@ printf 'home-gateway-install-root-v1\n' >/opt/home-gateway/.home-gateway-managed
 chown root:root /opt/home-gateway/.home-gateway-managed
 chmod 0644 /opt/home-gateway/.home-gateway-managed
 install -d -o home-gateway -g home-gateway -m 0700 /var/lib/home-gateway
+validate_wifi_mode_status_dir adopt
+install -d -o home-gateway -g home-gateway -m 0750 "${WIFI_MODE_STATUS_DIR}"
+validate_wifi_mode_status_dir installed
 if id -u sing-box >/dev/null 2>&1; then
   install -d -o sing-box -g sing-box -m 0750 /var/lib/sing-box
 else
