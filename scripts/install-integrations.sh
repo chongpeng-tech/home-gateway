@@ -57,7 +57,6 @@ ADGUARD_DATA_DIR_UID=""
 ADGUARD_DATA_DIR_GID=""
 ADGUARD_DATA_DIR_MODE=""
 ADGUARD_DATA_MIGRATION_STARTED=0
-ADGUARD_DATA_MIGRATION_CREATED=0
 ADGUARD_DATA_MIGRATION_STAGING=""
 ADGUARD_DATA_MIGRATION_STATE=""
 ADGUARD_USER_CREATED=0
@@ -302,8 +301,12 @@ cleanup() {
     else
       systemctl disable home-gateway-telemetry.service >/dev/null 2>&1 || true
     fi
-    [[ ${ADGUARD_USER_CREATED} -eq 1 ]] && userdel adguardhome >/dev/null 2>&1 || true
-    [[ ${ADGUARD_GROUP_CREATED} -eq 1 ]] && groupdel adguardhome >/dev/null 2>&1 || true
+    if [[ ${ADGUARD_USER_CREATED} -eq 1 ]]; then
+      userdel adguardhome >/dev/null 2>&1 || true
+    fi
+    if [[ ${ADGUARD_GROUP_CREATED} -eq 1 ]]; then
+      groupdel adguardhome >/dev/null 2>&1 || true
+    fi
   fi
   if [[ "${TEMP_DIR}" == /tmp/home-gateway-adguard.* && -d "${TEMP_DIR}" && ! -L "${TEMP_DIR}" ]]; then
     rm -rf -- "${TEMP_DIR}"
@@ -1389,7 +1392,6 @@ finally:
     os.close(parent_fd)
     os.close(source_fd)
 PY
-    ADGUARD_DATA_MIGRATION_CREATED=1
   fi
 fi
 

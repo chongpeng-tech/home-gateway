@@ -47,7 +47,9 @@ find_local_source() {
   # Require the complete, locally verified Release package.  A lone script
   # from stdin or another directory is intentionally insufficient.
   [[ -n "${script_path}" && -f "${script_path}" ]] || return 1
-  dir="$(cd "$(dirname "${script_path}")" >/dev/null 2>&1 && pwd -P || true)"
+  if ! dir="$(cd "$(dirname "${script_path}")" >/dev/null 2>&1 && pwd -P)"; then
+    dir=""
+  fi
   if [[ -n "${dir}" && -f "${dir}/scripts/install.sh" && ! -L "${dir}/scripts/install.sh" ]]; then
     printf '%s\n' "${dir}"
     return 0

@@ -861,10 +861,18 @@ core_cleanup() {
     else
       systemctl disable home-gateway-subscription.path >/dev/null 2>&1 || true
     fi
-    [[ ${HOME_GATEWAY_WAS_ACTIVE:-0} -eq 1 ]] && systemctl start home-gateway.service >/dev/null 2>&1 || true
-    [[ ${SUBSCRIPTION_PATH_WAS_ACTIVE:-0} -eq 1 ]] && systemctl start home-gateway-subscription.path >/dev/null 2>&1 || true
-    [[ ${TELEMETRY_WAS_ACTIVE:-0} -eq 1 ]] && systemctl start home-gateway-telemetry.service >/dev/null 2>&1 || true
-    [[ ${ROUTING_WAS_ACTIVE:-0} -eq 1 ]] && systemctl start home-gateway-routing.service >/dev/null 2>&1 || true
+    if [[ ${HOME_GATEWAY_WAS_ACTIVE:-0} -eq 1 ]]; then
+      systemctl start home-gateway.service >/dev/null 2>&1 || true
+    fi
+    if [[ ${SUBSCRIPTION_PATH_WAS_ACTIVE:-0} -eq 1 ]]; then
+      systemctl start home-gateway-subscription.path >/dev/null 2>&1 || true
+    fi
+    if [[ ${TELEMETRY_WAS_ACTIVE:-0} -eq 1 ]]; then
+      systemctl start home-gateway-telemetry.service >/dev/null 2>&1 || true
+    fi
+    if [[ ${ROUTING_WAS_ACTIVE:-0} -eq 1 ]]; then
+      systemctl start home-gateway-routing.service >/dev/null 2>&1 || true
+    fi
   fi
   if [[ "${CORE_BACKUP_DIR:-}" == /var/backups/.home-gateway-install.* && \
         -d "${CORE_BACKUP_DIR:-}" && ! -L "${CORE_BACKUP_DIR:-}" ]]; then
