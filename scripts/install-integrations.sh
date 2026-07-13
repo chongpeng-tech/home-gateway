@@ -888,8 +888,76 @@ if [[ ${INSTALL_ADGUARD_BINARY} -eq 1 ]]; then
     -o "${archive}" \
     "https://github.com/AdguardTeam/AdGuardHome/releases/download/v${ADGUARD_VERSION}/AdGuardHome_linux_${ADGUARD_ARCH}.tar.gz"
   printf '%s  %s\n' "${ADGUARD_SHA256}" "${archive}" | sha256sum -c -
-  tar -xzf "${archive}" -C "${extract_dir}" --no-same-owner --no-same-permissions AdGuardHome/AdGuardHome
-  if [[ -L "${extract_dir}/AdGuardHome/AdGuardHome" || ! -f "${extract_dir}/AdGuardHome/AdGuardHome" ]]; then
+  extracted_binary="${extract_dir}/AdGuardHome"
+  /usr/bin/python3 - "${archive}" "${extracted_binary}" <<'PY'
+import os
+import sys
+import tarfile
+from pathlib import PurePosixPath
+
+archive_path, destination = sys.argv[1:]
+try:
+    with tarfile.open(archive_path, mode="r:gz") as bundle:
+        members = bundle.getmembers()
+        if not members or len(members) > 256:
+            raise ValueError("unexpected member count")
+        candidates = []
+        total_regular_size = 0
+        for member in members:
+            name = member.name
+            path = PurePosixPath(name)
+            if not name or name.startswith("/") or "\\" in name or ".." in path.parts:
+                raise ValueError("unsafe member path")
+            if member.issym() or member.islnk() or member.isdev() or member.isfifo():
+                raise ValueError("unsafe member type")
+            if member.isfile():
+                if member.size < 0 or member.size > 128 * 1024 * 1024:
+                    raise ValueError("unsafe member size")
+                total_regular_size += member.size
+                if total_regular_size > 256 * 1024 * 1024:
+                    raise ValueError("archive is too large")
+                if path.name == "AdGuardHome":
+                    candidates.append(member)
+            elif not member.isdir():
+                raise ValueError("unsupported member type")
+        if len(candidates) != 1 or candidates[0].size < 1024 * 1024:
+            raise ValueError("missing unique AdGuardHome binary")
+
+        source = bundle.extractfile(candidates[0])
+        if source is None:
+            raise ValueError("cannot read AdGuardHome binary")
+        flags = os.O_WRONLY | os.O_CREAT | os.O_EXCL | getattr(os, "O_CLOEXEC", 0)
+        descriptor = os.open(destination, flags, 0o700)
+        written = 0
+        try:
+            while True:
+                chunk = source.read(1024 * 1024)
+                if not chunk:
+                    break
+                view = memoryview(chunk)
+                while view:
+                    count = os.write(descriptor, view)
+                    if count <= 0:
+                        raise OSError("short write")
+                    written += count
+                    view = view[count:]
+            os.fsync(descriptor)
+        except BaseException:
+            os.close(descriptor)
+            descriptor = -1
+            os.unlink(destination)
+            raise
+        finally:
+            if descriptor >= 0:
+                os.close(descriptor)
+            source.close()
+        if written != candidates[0].size:
+            os.unlink(destination)
+            raise ValueError("truncated AdGuardHome binary")
+except (OSError, tarfile.TarError, ValueError) as exc:
+    raise SystemExit(f"AdGuard Home 发布包结构不安全：{exc}") from exc
+PY
+  if [[ -L "${extracted_binary}" || ! -f "${extracted_binary}" ]]; then
     echo "AdGuard Home 发布包结构不安全。" >&2
     exit 1
   fi
@@ -904,7 +972,7 @@ if [[ ${INSTALL_ADGUARD_BINARY} -eq 1 ]]; then
     exit 1
   fi
   ADGUARD_NEW_BINARY="$(mktemp /opt/AdGuardHome/.AdGuardHome.new.XXXXXX)"
-  install -o root -g root -m 0755 "${extract_dir}/AdGuardHome/AdGuardHome" "${ADGUARD_NEW_BINARY}"
+  install -o root -g root -m 0755 "${extracted_binary}" "${ADGUARD_NEW_BINARY}"
   installed_version="$(timeout 5 "${ADGUARD_NEW_BINARY}" --version 2>/dev/null || true)"
   if ! /usr/bin/python3 - "${ADGUARD_VERSION}" "${installed_version}" <<'PY'
 import re
