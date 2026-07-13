@@ -18,7 +18,7 @@ $env:HG_DEMO='1'
 $env:HG_LISTEN_HOST='127.0.0.1'
 $env:HG_LISTEN_PORT='18088'
 $env:HG_STATE_PATH="$env:TEMP\home-gateway-state.json"
-$env:HG_INITIAL_PASSWORD='change-this-local-password'
+$env:HG_INITIAL_PASSWORD=[Convert]::ToHexString([Security.Cryptography.RandomNumberGenerator]::GetBytes(16))
 python -m gateway
 ```
 
@@ -29,7 +29,7 @@ HG_DEMO=1 \
 HG_LISTEN_HOST=127.0.0.1 \
 HG_LISTEN_PORT=18088 \
 HG_STATE_PATH=/tmp/home-gateway-state.json \
-HG_INITIAL_PASSWORD=change-this-local-password \
+HG_INITIAL_PASSWORD="$(python3 -c 'import secrets; print(secrets.token_urlsafe(24))')" \
 python3 -m gateway
 ```
 

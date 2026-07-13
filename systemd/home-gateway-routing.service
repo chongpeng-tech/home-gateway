@@ -1,3 +1,4 @@
+# Managed by Home Gateway
 [Unit]
 Description=Home Gateway UFW compatibility rules
 After=network-online.target ufw.service
@@ -5,6 +6,7 @@ After=network-online.target ufw.service
 [Service]
 Type=oneshot
 User=root
+EnvironmentFile=/etc/home-gateway-routing.env
 ExecStart=/usr/local/libexec/home-gateway-routing
 ExecStop=/usr/local/libexec/home-gateway-routing --clear
 RemainAfterExit=yes
@@ -12,8 +14,10 @@ NoNewPrivileges=true
 CapabilityBoundingSet=CAP_NET_ADMIN CAP_NET_RAW
 AmbientCapabilities=CAP_NET_ADMIN CAP_NET_RAW
 PrivateTmp=true
+PrivateDevices=true
 ProtectHome=true
 ProtectSystem=strict
+ReadWritePaths=/run/xtables.lock
 ProtectKernelTunables=true
 ProtectKernelModules=true
 ProtectControlGroups=true

@@ -1,0 +1,32 @@
+# Managed by Home Gateway
+[Unit]
+Description=Home Gateway dedicated Wi-Fi access point
+Requires=home-gateway-wifi-network.service
+After=home-gateway-wifi-network.service
+
+[Service]
+Type=simple
+ExecStart=/usr/sbin/hostapd /etc/home-gateway-wifi/hostapd.conf
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=15s
+NoNewPrivileges=true
+CapabilityBoundingSet=CAP_NET_ADMIN CAP_NET_RAW
+AmbientCapabilities=CAP_NET_ADMIN CAP_NET_RAW
+PrivateTmp=true
+PrivateDevices=true
+ProtectHome=true
+ProtectSystem=strict
+ProtectKernelLogs=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_PACKET AF_UNIX AF_NETLINK
+RestrictNamespaces=true
+RestrictRealtime=true
+RestrictSUIDSGID=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+SystemCallArchitectures=native
+
+[Install]
+WantedBy=multi-user.target

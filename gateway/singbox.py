@@ -1,6 +1,7 @@
 import copy
 import json
 import os
+import stat
 import subprocess
 import tempfile
 import threading
@@ -9,6 +10,75 @@ from pathlib import Path
 
 
 RULE_BASE = "https://raw.githubusercontent.com/SagerNet"
+GEOSITE_REVISION = "78b3060edf15391f4eb3df2a4a02e5a18870097e"
+GEOIP_REVISION = "a508a0a09d30111e0ab5a0d9a3de1aff832d72b4"
+MAX_CONFIG_BYTES = 8 * 1024 * 1024
+
+
+def _fsync_directory(path: Path) -> None:
+    if os.name != "posix":
+        return
+    descriptor = os.open(path, os.O_RDONLY | getattr(os, "O_DIRECTORY", 0))
+    try:
+        os.fsync(descriptor)
+    finally:
+        os.close(descriptor)
+
+
+def _atomic_bytes(path: Path, payload: bytes, mode: int = 0o640) -> None:
+    descriptor, temporary = tempfile.mkstemp(prefix=".home-gateway-rollback-", dir=path.parent)
+    try:
+        if hasattr(os, "fchmod"):
+            os.fchmod(descriptor, mode)
+        else:  # Windows-only compatibility for repository tests.
+            os.chmod(temporary, mode)
+        view = memoryview(payload)
+        while view:
+            written = os.write(descriptor, view)
+            if written <= 0:
+                raise OSError("cannot write sing-box configuration")
+            view = view[written:]
+        os.fsync(descriptor)
+        os.close(descriptor)
+        descriptor = -1
+        os.replace(temporary, path)
+        _fsync_directory(path.parent)
+    finally:
+        if descriptor >= 0:
+            os.close(descriptor)
+        try:
+            os.unlink(temporary)
+        except FileNotFoundError:
+            pass
+
+
+def _read_existing_config(path: Path) -> bytes | None:
+    try:
+        current = path.lstat()
+    except FileNotFoundError:
+        return None
+    if stat.S_ISLNK(current.st_mode) or not stat.S_ISREG(current.st_mode):
+        raise ValueError("现有 sing-box 配置不是安全的普通文件")
+    flags = os.O_RDONLY | getattr(os, "O_CLOEXEC", 0) | getattr(os, "O_NOFOLLOW", 0)
+    descriptor = os.open(path, flags)
+    try:
+        metadata = os.fstat(descriptor)
+        latest = path.lstat()
+        if not stat.S_ISREG(metadata.st_mode) or metadata.st_nlink != 1 \
+                or metadata.st_size > MAX_CONFIG_BYTES \
+                or latest.st_dev != metadata.st_dev or latest.st_ino != metadata.st_ino:
+            raise ValueError("现有 sing-box 配置的类型、链接数或大小不安全")
+        payload = b""
+        while len(payload) <= MAX_CONFIG_BYTES:
+            chunk = os.read(descriptor, min(1024 * 1024, MAX_CONFIG_BYTES - len(payload) + 1))
+            if not chunk:
+                break
+            payload += chunk
+        if len(payload) > MAX_CONFIG_BYTES:
+            raise ValueError("现有 sing-box 配置过大")
+        return payload
+    finally:
+        os.close(descriptor)
 
 
 def _adguard_dns() -> tuple[str, int] | None:
@@ -26,9 +96,16 @@ def _adguard_dns() -> tuple[str, int] | None:
 
 
 def _tls(proxy: dict) -> dict | None:
-    if not proxy.get("tls", False):
+    raw = proxy.get("tls", False)
+    if isinstance(raw, dict):
+        if raw.get("enabled", True) is False:
+            return None
+        tls = copy.deepcopy(raw)
+        tls["enabled"] = True
+    elif raw is True:
+        tls = {"enabled": True}
+    else:
         return None
-    tls = {"enabled": True}
     if proxy.get("server_name"):
         tls["server_name"] = proxy["server_name"]
     if proxy.get("insecure"):
@@ -45,8 +122,6 @@ def normalize_outbound(proxy: dict) -> dict:
     tls = _tls(proxy)
     if tls:
         p["tls"] = tls
-    elif isinstance(proxy.get("tls"), dict):
-        p["tls"] = copy.deepcopy(proxy["tls"])
     if p["type"] == "socks":
         p.setdefault("version", "5")
     base = {k: v for k, v in p.items() if v not in ("", None, False)}
@@ -60,7 +135,9 @@ def render_singbox(cfg: dict) -> dict:
         "type": "tun",
         "tag": "tun-in",
         "interface_name": "hg-tun0",
-        "address": ["172.19.0.1/30"],
+        # Keep the TUN point-to-point link away from Docker's commonly allocated
+        # 172.17.0.0/16-172.30.0.0/16 bridge ranges.
+        "address": ["172.31.255.1/30"],
         "mtu": 1500,
         "auto_route": True,
         "auto_redirect": True,
@@ -69,24 +146,36 @@ def render_singbox(cfg: dict) -> dict:
     }
     if gateway.get("enable_ipv6"):
         tun["address"].append("fdfe:dcba:9876::1/126")
-    if gateway.get("lan_interface"):
-        tun["include_interface"] = [gateway["lan_interface"]]
+    lan_interface = gateway.get("lan_interface")
+    wifi_interface = gateway.get("wifi_interface")
+    wifi_direct = wifi_interface and gateway.get("wifi_mode") == "direct"
+    if lan_interface:
+        # An explicit LAN allowlist must include the hotspot in smart mode.
+        # In direct mode, limiting capture to the wired LAN naturally leaves
+        # hotspot clients for Shadowrocket or another device-local proxy.
+        tun["include_interface"] = [lan_interface]
+        if wifi_interface and not wifi_direct and wifi_interface != lan_interface:
+            tun["include_interface"].append(wifi_interface)
+    elif wifi_direct:
+        tun["exclude_interface"] = [wifi_interface]
     if gateway.get("exclude_uid"):
         tun["exclude_uid"] = gateway["exclude_uid"]
 
     rules = [
         {"action": "sniff"},
         {"type": "logical", "mode": "or", "rules": [{"protocol": "dns"}, {"port": 53}], "action": "hijack-dns"},
-        {"ip_is_private": True, "action": "route", "outbound": "direct"},
     ]
+    # Reject QUIC before route rules can match it. Browsers then fall back to
+    # TCP/TLS, which makes domain-based split routing deterministic.
+    if routing.get("block_quic"):
+        rules.append({"network": "udp", "port": 443, "action": "reject"})
+    rules.append({"ip_is_private": True, "action": "route", "outbound": "direct"})
     if routing["proxy_domains"]:
         rules.append({"domain_suffix": routing["proxy_domains"], "action": "route", "outbound": "proxy"})
     if routing["direct_domains"]:
         rules.append({"domain_suffix": routing["direct_domains"], "action": "route", "outbound": "direct"})
     if routing["direct_cidrs"]:
         rules.append({"ip_cidr": routing["direct_cidrs"], "action": "route", "outbound": "direct"})
-    if routing.get("block_quic"):
-        rules.append({"network": "udp", "port": 443, "action": "reject"})
     rules.extend([
         {"rule_set": "geosite-cn", "action": "route", "outbound": "direct"},
         {"rule_set": "geoip-cn", "action": "route", "outbound": "direct"},
@@ -126,8 +215,8 @@ def render_singbox(cfg: dict) -> dict:
         "route": {
             "rules": rules,
             "rule_set": [
-                {"type": "remote", "tag": "geosite-cn", "format": "binary", "url": f"{RULE_BASE}/sing-geosite/rule-set/geosite-geolocation-cn.srs", "download_detour": "proxy", "update_interval": "1d"},
-                {"type": "remote", "tag": "geoip-cn", "format": "binary", "url": f"{RULE_BASE}/sing-geoip/rule-set/geoip-cn.srs", "download_detour": "proxy", "update_interval": "1d"},
+                {"type": "remote", "tag": "geosite-cn", "format": "binary", "url": f"{RULE_BASE}/sing-geosite/{GEOSITE_REVISION}/geosite-geolocation-cn.srs", "download_detour": "proxy"},
+                {"type": "remote", "tag": "geoip-cn", "format": "binary", "url": f"{RULE_BASE}/sing-geoip/{GEOIP_REVISION}/geoip-cn.srs", "download_detour": "proxy"},
             ],
             "default_domain_resolver": "dns-cn",
             "auto_detect_interface": True,
@@ -160,8 +249,8 @@ class SystemController:
             now = time.monotonic()
             if self._status_cache and now - self._status_cache[0] < self.status_cache_ttl:
                 return dict(self._status_cache[1])
-            version = self._run(["sing-box", "version"])
-            active = self._run(["systemctl", "is-active", "sing-box"])
+            version = self._run(["/usr/bin/sing-box", "version"])
+            active = self._run(["/usr/bin/systemctl", "is-active", "sing-box"])
             forwarding = Path("/proc/sys/net/ipv4/ip_forward")
             status = {
                 "installed": version.returncode == 0,
@@ -178,27 +267,31 @@ class SystemController:
         with self._lock:
             rendered = render_singbox(cfg)
             self.singbox_config.parent.mkdir(parents=True, exist_ok=True)
-            previous = self.singbox_config.read_bytes() if self.singbox_config.exists() else None
+            try:
+                previous = _read_existing_config(self.singbox_config)
+            except (OSError, ValueError) as exc:
+                return False, str(exc)
             fd, temp_path = tempfile.mkstemp(prefix=".home-gateway-", suffix=".json", dir=self.singbox_config.parent)
             try:
                 with os.fdopen(fd, "w", encoding="utf-8") as handle:
                     json.dump(rendered, handle, ensure_ascii=False, separators=(",", ":"))
                     handle.flush()
                     os.fsync(handle.fileno())
-                check = self._run(["sing-box", "check", "-c", temp_path])
+                check = self._run(["/usr/bin/sing-box", "check", "-c", temp_path])
                 if check.returncode != 0:
                     return False, (check.stderr or check.stdout or "sing-box 配置检查失败")[-3000:]
                 if self.execute:
                     os.chmod(temp_path, 0o640)
                     os.replace(temp_path, self.singbox_config)
-                restart = self._run(["systemctl", "restart", "sing-box"])
+                    _fsync_directory(self.singbox_config.parent)
+                restart = self._run(["/usr/bin/systemctl", "restart", "sing-box"])
                 if restart.returncode != 0:
                     if self.execute and previous is not None:
-                        self.singbox_config.write_bytes(previous)
-                        os.chmod(self.singbox_config, 0o640)
-                        self._run(["systemctl", "restart", "sing-box"])
+                        _atomic_bytes(self.singbox_config, previous)
+                        self._run(["/usr/bin/systemctl", "restart", "sing-box"])
                     elif self.execute:
                         self.singbox_config.unlink(missing_ok=True)
+                        _fsync_directory(self.singbox_config.parent)
                     return False, (restart.stderr or restart.stdout or "sing-box 重启失败")[-3000:]
                 self._status_cache = None
                 return True, "配置已通过检查并应用"
@@ -207,17 +300,27 @@ class SystemController:
                     os.unlink(temp_path)
 
     def service(self, action: str) -> tuple[bool, str]:
+        if action == "wifi-restart":
+            with self._lock:
+                result = self._run(["/usr/bin/systemctl", "restart", "home-gateway-wifi-ap.service"])
+                return result.returncode == 0, (
+                    result.stderr or result.stdout or "Wi-Fi 热点已重启"
+                )[-3000:]
         if action not in {"start", "stop", "restart"}:
             return False, "不支持的服务操作"
         with self._lock:
-            result = self._run(["systemctl", action, "sing-box"])
+            result = self._run(["/usr/bin/systemctl", action, "sing-box"])
             self._status_cache = None
             return result.returncode == 0, (result.stderr or result.stdout or f"已执行 {action}")[-3000:]
 
     def logs(self) -> str:
-        result = self._run(["journalctl", "-u", "sing-box", "--no-pager", "-n", "120", "--output", "short-iso"])
+        result = self._run(["/usr/bin/journalctl", "-u", "sing-box", "--no-pager", "-n", "120", "--output", "short-iso"])
         return (result.stdout or result.stderr or "暂无日志")[-24000:]
 
     def connectivity_test(self, port: int) -> tuple[bool, str]:
-        result = self._run(["curl", "-fsS", "--max-time", "12", "--proxy", f"socks5h://127.0.0.1:{port}", "https://www.gstatic.com/generate_204"])
+        result = self._run([
+            "/usr/bin/curl", "--noproxy", "", "-fsS", "--output", "/dev/null",
+            "--max-time", "12", "--proxy", f"socks5h://127.0.0.1:{port}",
+            "https://www.gstatic.com/generate_204",
+        ])
         return result.returncode == 0, "国际网络连通正常" if result.returncode == 0 else (result.stderr.strip() or "连接测试失败")

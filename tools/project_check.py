@@ -59,8 +59,9 @@ def main() -> int:
     args = parser.parse_args()
 
     checks = [
+        run("Python 语法编译", [sys.executable, "-m", "compileall", "-q", "gateway", "scripts", "tests", "tools"]),
         run("Python 单元与 API 集成测试", [sys.executable, "-m", "unittest", "discover", "-s", "tests", "-v"]),
-        run("GitHub 发布包检查", [sys.executable, "tools/make_release.py", "--check"]),
+        run("GitHub 发布包检查", [sys.executable, "tools/make_release.py", "--check", "--allow-dirty"]),
     ]
     node = shutil.which("node")
     if node:

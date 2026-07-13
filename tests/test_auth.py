@@ -1,6 +1,7 @@
+import hashlib
 import unittest
 
-from gateway.auth import SessionStore, hash_password, verify_password
+from gateway.auth import ITERATIONS, SessionStore, hash_password, password_needs_rehash, verify_password
 
 
 class AuthTests(unittest.TestCase):
@@ -9,10 +10,27 @@ class AuthTests(unittest.TestCase):
         self.assertTrue(verify_password("correct horse battery staple", record))
         self.assertFalse(verify_password("wrong password", record))
         self.assertNotIn("correct", record["hash"])
+        self.assertEqual(record["iterations"], 600_000)
+        self.assertEqual(record["iterations"], ITERATIONS)
+        self.assertFalse(password_needs_rehash(record))
+
+    def test_legacy_pbkdf2_record_is_accepted_and_marked_for_upgrade(self):
+        password = "legacy-password"
+        salt = bytes.fromhex("11" * 16)
+        digest = hashlib.pbkdf2_hmac("sha256", password.encode(), salt, 310_000)
+        record = {"salt": salt.hex(), "hash": digest.hex(), "iterations": 310_000}
+        self.assertTrue(verify_password(password, record))
+        self.assertTrue(password_needs_rehash(record))
 
     def test_short_password_rejected(self):
         with self.assertRaises(ValueError):
             hash_password("short")
+        with self.assertRaises(ValueError):
+            hash_password("eight888")
+        legacy = hash_password("eight888", enforce_policy=False)
+        self.assertTrue(verify_password("eight888", legacy))
+        with self.assertRaises(ValueError):
+            hash_password("change-this-local-password")
 
     def test_excessively_long_password_rejected(self):
         with self.assertRaises(ValueError):

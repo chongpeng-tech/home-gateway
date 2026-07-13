@@ -13,28 +13,45 @@ await page.locator("#loginPassword").fill(password);
 await page.locator("#loginForm").evaluate((form) => form.requestSubmit());
 await page.locator("#app:not(.hidden)").waitFor({ timeout: 10_000 });
 await page.locator('[data-page="nodes"]').click();
+const disclosure = page.locator(".subscription-disclosure");
+const collapsedByDefault = !(await disclosure.getAttribute("open"));
+await disclosure.locator("summary").click();
 await page.locator("#subscriptionForm").waitFor();
 
 const layout = await page.evaluate(() => {
   const form = document.querySelector("#subscriptionForm").getBoundingClientRect();
   const input = document.querySelector("#subscriptionUrl");
   const button = document.querySelector("#importSubscription").getBoundingClientRect();
+  const summary = document.querySelector(".subscription-disclosure > summary").getBoundingClientRect();
   return {
     noHorizontalOverflow: document.documentElement.scrollWidth <= document.documentElement.clientWidth,
     formContained: form.left >= 0 && form.right <= document.documentElement.clientWidth,
-    touchTarget: button.height >= 38,
+    touchTargets: button.height >= 44 && summary.height >= 44,
     secretInput: input.type === "password" && input.autocomplete === "off",
-    noBrowserPersistence: localStorage.length === 0,
   };
 });
 
 await page.locator("#subscriptionUrl").fill("http://unsafe.example/sub");
 await page.locator("#subscriptionForm").evaluate((form) => form.requestSubmit());
 const validation = await page.locator("#subscriptionStatus").innerText();
-const report = { layout, clientRejectsPlainHttp: validation.includes("HTTPS"), validation };
+const noBrowserPersistence = await page.evaluate(() => (
+  Object.entries(localStorage).every(([key, value]) => !`${key}:${value}`.includes("unsafe.example"))
+));
+const report = {
+  collapsedByDefault,
+  expandsOnDemand: await disclosure.getAttribute("open") !== null,
+  layout,
+  clientRejectsPlainHttp: validation.includes("HTTPS"),
+  noBrowserPersistence,
+  validation,
+};
 await page.waitForTimeout(900);
 await page.screenshot({ path: "qa/browser/subscription-ipad.png", fullPage: true });
 await writeFile("qa/subscription-ui-report.json", JSON.stringify(report, null, 2));
 await browser.close();
 
-if (!Object.values(layout).every(Boolean) || !report.clientRejectsPlainHttp) process.exitCode = 1;
+if (!Object.values(layout).every(Boolean)
+  || !report.collapsedByDefault
+  || !report.expandsOnDemand
+  || !report.clientRejectsPlainHttp
+  || !report.noBrowserPersistence) process.exitCode = 1;

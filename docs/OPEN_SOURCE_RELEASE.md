@@ -4,9 +4,9 @@
 
 ## 发布前确认
 
-1. 如果仓库不是 `chongpeng-tech/home-gateway`，先修改根目录 `install.sh` 里的 `DEFAULT_GITHUB_REPO`，并同步更新 `QUICKSTART.md` 的示例命令。
-2. 同步检查 `.github/ISSUE_TEMPLATE/config.yml` 里的 GitHub 链接是否指向真实仓库。
-3. 确认没有真实密码、订阅链接、`.env`、SSH 凭据或家庭网络截图。
+1. 如果仓库不是 `chongpeng-tech/home-gateway`，同步修改 README、下载文档、Issue 模板和安全报告链接中的仓库地址。
+2. 在 GitHub Security 设置中启用 Private vulnerability reporting；未启用前，`SECURITY.md` 只能提供不含细节的公开联络 fallback。
+3. 确认没有真实密码、订阅链接、`.env`、SSH 凭据、家庭网络截图或真实 LAN/Tailscale 地址；扫描当前树、Release 资产和 Git 历史，而不只检查最新文件。
 4. 确认这些开源健康文件存在：
 
    - `LICENSE`
@@ -23,6 +23,7 @@
    - `.github/ISSUE_TEMPLATE/*`
    - `.github/pull_request_template.md`
    - `.github/workflows/ci.yml`
+   - `.github/workflows/codeql.yml`
 
 5. 运行本地检查：
 
@@ -49,16 +50,13 @@
 下载 Release 后：
 
 ```bash
+sha256sum --ignore-missing -c home-gateway-*.sha256
 tar -xzf home-gateway-*.tar.gz
 cd home-gateway-*
 sudo bash install.sh
 ```
 
-从 GitHub main 分支一行安装：
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/chongpeng-tech/home-gateway/main/install.sh | sudo bash
-```
+不要在发布说明中推荐从 `main` 分支执行 `curl | sudo bash`。面向用户的唯一推荐流程是：下载同版本 Release 压缩包和 `.sha256`、先校验，再运行包内 `install.sh`。
 
 如果要把 Tailscale、AdGuard Home 和设备流量统计也装上：
 
@@ -76,20 +74,22 @@ sudo bash install.sh --with-integrations
 
 - `.git/`、`dist/`、`node_modules/`、`__pycache__/`、`.pytest_cache/`；
 - `.env`、`.env.*`、`*.local.json`；
-- 浏览器截图和临时 QA 产物。
+- 浏览器截图、测试与临时 QA 产物；
+- 已停用的 `enhanced/` 安装路径和仅用于来源审计的 `upstream/` 快照。
 
-`upstream/` 和 `third_party/` 会保留，用于许可证和来源审计。
+`third_party/` 的运行时许可证、说明和实际图标会保留；仅供设计溯源的 TypeScript 示例源码不会进入安装包。完整源码仓库仍保留 `upstream/` 供来源审计，但它不会进入面向安装者的运行时压缩包。
 
 ## Release 描述模板
 
 ~~~markdown
-## 栖流 Home Gateway v0.1.0
+## 栖流 Home Gateway v0.1.1
 
 ### 安装
 
 ```bash
-tar -xzf home-gateway-0.1.0.tar.gz
-cd home-gateway-0.1.0
+sha256sum --ignore-missing -c home-gateway-0.1.1.sha256
+tar -xzf home-gateway-0.1.1.tar.gz
+cd home-gateway-0.1.1
 sudo bash install.sh
 ```
 
@@ -99,13 +99,7 @@ sudo bash install.sh
 sudo bash install.sh --with-integrations
 ```
 
-### 校验
-
-下载 `home-gateway-0.1.0.sha256` 后校验：
-
-```bash
-sha256sum -c home-gateway-0.1.0.sha256
-```
+只有先看到 `home-gateway-0.1.1.tar.gz: OK` 才继续解压。
 
 ### 重要提醒
 

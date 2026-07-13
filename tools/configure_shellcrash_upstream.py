@@ -5,81 +5,97 @@ from __future__ import annotations
 
 import argparse
 import getpass
-import http.cookiejar
 import json
-import urllib.error
-import urllib.request
 
-
-def open_json(opener, request):
-    try:
-        with opener.open(request, timeout=75) as response:
-            return response.status, json.loads(response.read().decode("utf-8"))
-    except urllib.error.HTTPError as exc:
-        raw = exc.read().decode("utf-8", "replace")
-        try:
-            return exc.code, json.loads(raw)
-        except json.JSONDecodeError:
-            return exc.code, {"ok": False, "message": raw[:500]}
-
-
-def post(opener, url, payload, headers):
-    return open_json(
-        opener,
-        urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=headers),
-    )
+if __package__:
+    from .safe_admin_client import AdminClient, AdminClientError, response_message
+else:
+    from safe_admin_client import AdminClient, AdminClientError, response_message
 
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("base_url")
+    parser.add_argument("base_url", help="例如 http://192.168.50.10:8088")
     parser.add_argument("--upstream-port", type=int, default=7890)
     parser.add_argument("--mixed-port", type=int, default=7891)
     parser.add_argument("--upstream-uid", type=int, required=True)
+    parser.add_argument(
+        "--allow-host",
+        action="append",
+        default=[],
+        metavar="HOST",
+        help="精确授权一个自有 HTTPS 管理域名；可重复使用",
+    )
     args = parser.parse_args()
-    base = args.base_url.rstrip("/")
+    if not 1 <= args.upstream_port <= 65535 or not 1 <= args.mixed_port <= 65535:
+        parser.error("代理端口必须在 1 到 65535 之间")
+    if args.upstream_port == args.mixed_port:
+        parser.error("ShellCrash 上游端口与 Home Gateway 混合端口不能相同")
+    if not 1 <= args.upstream_uid <= 2_147_483_647:
+        parser.error("上游进程 UID 必须是非 root 的有效 UID")
+    try:
+        client = AdminClient(args.base_url, allowed_hosts=args.allow_host)
+    except AdminClientError as exc:
+        print(json.dumps({"ok": False, "stage": "address", "message": str(exc)}, ensure_ascii=False))
+        return 2
     password = getpass.getpass("管理密码：")
-    jar = http.cookiejar.CookieJar()
-    opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
-    common = {"Content-Type": "application/json", "Origin": base}
+    if not password:
+        print(json.dumps({"ok": False, "stage": "login", "message": "管理密码不能为空"}, ensure_ascii=False))
+        return 1
 
-    status, login = post(opener, base + "/api/login", {"password": password}, common)
+    try:
+        status, login = client.request_json(
+            "/api/login", data={"password": password}, timeout=15
+        )
+    except AdminClientError as exc:
+        print(json.dumps({"ok": False, "stage": "login", "message": str(exc)}, ensure_ascii=False))
+        return 1
     password = ""
-    if status != 200 or not login.get("csrf"):
-        print(json.dumps({"ok": False, "stage": "login", "status": status, "message": login.get("message", "")}, ensure_ascii=False))
+    csrf = login.get("csrf")
+    if status != 200 or not isinstance(csrf, str) or not csrf:
+        print(json.dumps({"ok": False, "stage": "login", "status": status, "message": response_message(login, "登录失败")}, ensure_ascii=False))
         return 1
 
-    status, payload = open_json(opener, urllib.request.Request(base + "/api/config"))
-    if status != 200 or not isinstance(payload.get("config"), dict):
-        print(json.dumps({"ok": False, "stage": "read", "status": status}, ensure_ascii=False))
-        return 1
+    try:
+        status, payload = client.request_json("/api/config")
+        config = payload.get("config")
+        if status != 200 or not isinstance(config, dict) or not isinstance(config.get("gateway"), dict):
+            print(json.dumps({"ok": False, "stage": "read", "status": status}, ensure_ascii=False))
+            return 1
 
-    config = payload["config"]
-    config["gateway"]["mixed_port"] = args.mixed_port
-    config["gateway"]["exclude_uid"] = [args.upstream_uid]
-    config["proxy"] = {
-        "type": "socks",
-        "tag": "proxy",
-        "name": "ShellCrash 本机上游",
-        "server": "127.0.0.1",
-        "server_port": args.upstream_port,
-        "version": "5",
-        "advanced": {},
-    }
-    headers = dict(common)
-    headers["X-CSRF-Token"] = login["csrf"]
-    status, applied = post(opener, base + "/api/apply", {"config": config}, headers)
-    report = {
-        "ok": status == 200 and bool(applied.get("ok")),
-        "stage": "apply",
-        "status": status,
-        "message": applied.get("message", ""),
-        "mixed_port": args.mixed_port,
-        "upstream_port": args.upstream_port,
-        "excluded_uid": args.upstream_uid,
-    }
-    print(json.dumps(report, ensure_ascii=False))
-    return 0 if report["ok"] else 1
+        config["gateway"]["mixed_port"] = args.mixed_port
+        config["gateway"]["exclude_uid"] = [args.upstream_uid]
+        config["proxy"] = {
+            "type": "socks",
+            "tag": "proxy",
+            "name": "ShellCrash 本机上游",
+            "server": "127.0.0.1",
+            "server_port": args.upstream_port,
+            "version": "5",
+            "advanced": {},
+        }
+        status, applied = client.request_json(
+            "/api/apply", data={"config": config}, csrf=csrf, timeout=75
+        )
+        report = {
+            "ok": status == 200 and bool(applied.get("ok")),
+            "stage": "apply",
+            "status": status,
+            "message": response_message(applied),
+            "mixed_port": args.mixed_port,
+            "upstream_port": args.upstream_port,
+            "excluded_uid": args.upstream_uid,
+        }
+        print(json.dumps(report, ensure_ascii=False))
+        return 0 if report["ok"] else 1
+    except AdminClientError as exc:
+        print(json.dumps({"ok": False, "stage": "request", "message": str(exc)}, ensure_ascii=False))
+        return 1
+    finally:
+        try:
+            client.request_json("/api/logout", data={}, csrf=csrf, timeout=5)
+        except AdminClientError:
+            pass
 
 
 if __name__ == "__main__":

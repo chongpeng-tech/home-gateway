@@ -1,5 +1,11 @@
 Write-Host $PSScriptRoot
 
+if ($env:HG_ALLOW_ARCHIVED_UPSTREAM_BUILD -ne "1") {
+    Write-Error "Refusing to build this archived snapshot until its locked dependencies are updated and re-audited."
+    Write-Host "For isolated audit work only, set HG_ALLOW_ARCHIVED_UPSTREAM_BUILD=1."
+    Exit 2
+}
+
 Function Get-build-tools(){
     if ([String]::IsNullOrEmpty($(Get-Command git -ErrorAction ignore))) {
         Write-Output "You don't install git, please install it and add it to your path."

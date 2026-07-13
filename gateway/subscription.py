@@ -1,6 +1,9 @@
+import ipaddress
 import json
 import os
+import re
 import secrets
+import stat
 import threading
 import time
 from pathlib import Path
@@ -13,6 +16,10 @@ class SubscriptionError(RuntimeError):
 
 class SubscriptionBusy(SubscriptionError):
     pass
+
+
+NUMERIC_HOST_RE = re.compile(r"^(?:0x[0-9a-f]+|[0-9]+)(?:\.(?:0x[0-9a-f]+|[0-9]+))*$", re.I)
+DNS_HOST_RE = re.compile(r"^(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$", re.I)
 
 
 def validate_subscription_url(value: object) -> str:
@@ -33,12 +40,29 @@ def validate_subscription_url(value: object) -> str:
     if "|" in value:
         raise ValueError("一次只能导入一个订阅链接")
     try:
-        host = parsed.hostname.encode("idna").decode("ascii").lower()
+        host = parsed.hostname.encode("idna").decode("ascii").lower().rstrip(".")
         port = parsed.port
     except (UnicodeError, ValueError) as exc:
         raise ValueError("订阅链接的域名或端口不正确") from exc
+    if not host or len(host) > 253:
+        raise ValueError("订阅链接的域名或端口不正确")
     if host in {"localhost", "localhost.localdomain"} or host.endswith(".local"):
         raise ValueError("订阅链接不能指向本机地址")
+    try:
+        literal = ipaddress.ip_address(host)
+    except ValueError:
+        literal = None
+    if literal is not None:
+        if not literal.is_global:
+            raise ValueError("订阅链接不能指向内网、本机或保留地址")
+    else:
+        # curl and similar clients accept historical IPv4 spellings such as
+        # 127.1, 2130706433 and 0x7f.0.0.1.  ipaddress deliberately rejects
+        # these, so reject them as ambiguous rather than treating them as DNS.
+        if NUMERIC_HOST_RE.fullmatch(host):
+            raise ValueError("订阅链接不能使用模糊的数字主机地址")
+        if not DNS_HOST_RE.fullmatch(host):
+            raise ValueError("订阅链接必须使用有效的公网域名或 IP")
     netloc = f"[{host}]" if ":" in host else host
     if port is not None:
         netloc += f":{port}"
@@ -52,6 +76,36 @@ class SubscriptionImporter:
         self.queue_dir = Path(queue_dir)
         self.timeout = timeout
         self.lock = threading.Lock()
+        self._production_queue = self.queue_dir == Path("/run/home-gateway-subscription")
+
+    def _read_result(self, path: Path) -> dict:
+        flags = os.O_RDONLY | getattr(os, "O_CLOEXEC", 0) | getattr(os, "O_NOFOLLOW", 0)
+        descriptor = os.open(path, flags)
+        try:
+            metadata = os.fstat(descriptor)
+            current = path.lstat()
+            if not stat.S_ISREG(metadata.st_mode) or metadata.st_nlink != 1 or metadata.st_size > 16 * 1024 \
+                    or current.st_dev != metadata.st_dev or current.st_ino != metadata.st_ino:
+                raise SubscriptionError("订阅更新结果文件不安全")
+            if self._production_queue and (metadata.st_uid != 0 or metadata.st_mode & 0o027):
+                raise SubscriptionError("订阅更新结果的属主或权限不安全")
+            chunks: list[bytes] = []
+            remaining = 16 * 1024 + 1
+            while remaining:
+                chunk = os.read(descriptor, remaining)
+                if not chunk:
+                    break
+                chunks.append(chunk)
+                remaining -= len(chunk)
+            payload = b"".join(chunks)
+            if len(payload) > 16 * 1024:
+                raise SubscriptionError("订阅更新结果过大")
+            value = json.loads(payload.decode("utf-8", errors="strict"))
+            if not isinstance(value, dict):
+                raise SubscriptionError("订阅更新结果格式不正确")
+            return value
+        finally:
+            os.close(descriptor)
 
     def import_url(self, value: object) -> dict:
         url = validate_subscription_url(value)
@@ -81,8 +135,8 @@ class SubscriptionImporter:
             while time.monotonic() < deadline:
                 time.sleep(0.2)
                 try:
-                    result = json.loads(result_path.read_text(encoding="utf-8"))
-                except (FileNotFoundError, PermissionError, json.JSONDecodeError, OSError):
+                    result = self._read_result(result_path)
+                except (FileNotFoundError, PermissionError, UnicodeError, json.JSONDecodeError, OSError):
                     continue
                 if result.get("id") != request_id:
                     continue

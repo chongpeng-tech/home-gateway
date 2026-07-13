@@ -49,7 +49,7 @@ OpenWrt 通常直接运行在路由器上。栖流运行在 Ubuntu 服务器上�
 
 ## 卸载会删掉我的 ShellCrash 或 Tailscale 吗？
 
-不会。`uninstall.sh` 只移除栖流管理服务和相关文件，避免误伤已有网络环境。
+不会。`uninstall.sh` 会移除栖流服务并撤销它添加的路由、防火墙、遥测和持久转发设置，但保留 sing-box、ShellCrash、Tailscale 与 AdGuard Home。默认也保留栖流配置；`--purge` 只删除栖流自身的配置和备份，不会冒充这些外部组件的卸载器。AdGuard 恢复凭据会以 root-only 文件单独保留。
 
 ## 适合公开部署到云服务器吗？
 

@@ -2,9 +2,16 @@
 
 ## 支持范围
 
-当前支持最新 `main` 分支和最新 GitHub Release。家庭软路由会接触网关、DNS、订阅链接和管理密码，请优先保持最新版本。
+| 版本 | 安全支持 |
+|---|---|
+| `0.1.1` 及后续版本 | 支持 |
+| `0.1.0` | 已停止安全支持，不应部署 |
+
+家庭软路由会接触网关、DNS、订阅链接和管理密码，请只使用经过校验的受支持 Release。`main` 用于开发审查，不是 root 安装源。
 
 ## 报告安全问题
+
+如果仓库的 Security 页面显示“Report a vulnerability”，请使用对应的[私密漏洞报告页面](https://github.com/chongpeng-tech/home-gateway/security/advisories/new)，不要先创建包含细节的公开 issue。如果该入口尚未启用，只创建一条不含复现步骤、地址、日志或凭据的公开 issue，请维护者开启私密沟通渠道后再提供详情。
 
 请不要在公开 issue 中贴出：
 

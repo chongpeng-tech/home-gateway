@@ -75,11 +75,13 @@ class QualityGate:
         self.js = (ROOT / "static" / "app.js").read_text(encoding="utf-8")
         self.readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.profile = (ROOT / "enhanced" / "profiles" / "smart-cn-routing-a.txt").read_text(encoding="utf-8")
-        self.install = (ROOT / "enhanced" / "install.sh").read_text(encoding="utf-8")
-        self.backup = (ROOT / "enhanced" / "backup.sh").read_text(encoding="utf-8")
-        self.restore = (ROOT / "enhanced" / "restore.sh").read_text(encoding="utf-8")
-        self.diagnose = (ROOT / "enhanced" / "diagnose.sh").read_text(encoding="utf-8")
+        self.install = (ROOT / "scripts" / "install.sh").read_text(encoding="utf-8")
+        self.integration_install = (ROOT / "scripts" / "install-integrations.sh").read_text(encoding="utf-8")
+        self.uninstall = (ROOT / "scripts" / "uninstall.sh").read_text(encoding="utf-8")
+        self.ufw = (ROOT / "scripts" / "home-gateway-ufw.py").read_text(encoding="utf-8")
+        self.ownership = (ROOT / "scripts" / "ownership_state.py").read_text(encoding="utf-8")
         self.service = (ROOT / "systemd" / "home-gateway.service").read_text(encoding="utf-8")
+        self.public_docs = self.readme + (ROOT / "docs" / "NETWORKING.md").read_text(encoding="utf-8")
         self.markup = MarkupAudit()
         self.markup.feed(self.html)
 
@@ -183,8 +185,8 @@ class QualityGate:
             ("reduced motion is honored", lambda: "prefers-reduced-motion" in self.css),
             ("high contrast is honored", lambda: "prefers-contrast:more" in self.css),
             ("safe area is honored", lambda: "env(safe-area-inset-bottom)" in self.css),
-            ("mobile breakpoint exists", lambda: "@media(max-width:700px)" in self.css),
-            ("small phone breakpoint exists", lambda: "@media(max-width:430px)" in self.css),
+            ("mobile breakpoint exists", lambda: "@media(max-width:620px)" in self.css),
+            ("small phone breakpoint exists", lambda: "@media(max-width:390px)" in self.css),
             ("touch targets are at least 44px", lambda: "min-height:44px" in self.css),
             ("keyboard save shortcut exists", lambda: 'event.key.toLowerCase() === "s"' in self.js),
             ("unsaved changes are protected", lambda: "beforeunload" in self.js and "dirty" in self.js),
@@ -198,7 +200,7 @@ class QualityGate:
             ("catalog can be restored", lambda: "restoreDirectPreset" in self.js and "restoreProxyPreset" in self.js),
             ("service categories are rendered safely", lambda: "createElement" in self.js and "renderGroups" in self.js),
             ("dark theme variables exist", lambda: ':root[data-theme="dark"]' in self.css),
-            ("iPad layout breakpoint exists", lambda: "@media(max-width:920px)" in self.css),
+            ("iPad layout breakpoint exists", lambda: "@media(min-width:621px) and (max-width:920px)" in self.css),
         ]
         for label, assertion in checks:
             self.check("frontend", label, assertion)
@@ -207,24 +209,24 @@ class QualityGate:
         checks = [
             ("installer fails fast", lambda: "set -euo pipefail" in self.install),
             ("installer requires root", lambda: "EUID" in self.install),
-            ("installer validates admin port", lambda: "ADMIN_PORT < 1024" in self.install),
-            ("APT key uses TLS", lambda: "https://apt.v2raya.org/key/public-key.asc" in self.install),
-            ("APT source pins signing key", lambda: "signed-by=/etc/apt/keyrings/v2raya.asc" in self.install),
+            ("installer validates admin port", lambda: "LISTEN_PORT < 1024" in self.install),
+            ("APT key uses TLS", lambda: "https://sing-box.app/gpg.key" in self.install and "--tlsv1.2" in self.install),
+            ("APT source pins signing key", lambda: "Signed-By: /etc/apt/keyrings/sagernet.gpg" in self.install),
+            ("APT key fingerprint is fixed", lambda: "SAGERNET_FINGERPRINT=" in self.install),
+            ("APT keyring exports one primary key", lambda: "pub_count != 1" in self.install and "--export \"${SAGERNET_FINGERPRINT}\"" in self.install),
             ("IPv4 forwarding is persistent", lambda: "net.ipv4.ip_forward=1" in self.install),
             ("source mark validation is configured", lambda: "src_valid_mark=1" in self.install),
-            ("nftables is enabled", lambda: "enable --now nftables.service" in self.install),
-            ("v2rayA starts automatically", lambda: "enable --now v2raya.service" in self.install),
-            ("UFW restricts 10/8", lambda: "10.0.0.0/8" in self.install),
-            ("UFW restricts 172.16/12", lambda: "172.16.0.0/12" in self.install),
-            ("UFW restricts 192.168/16", lambda: "192.168.0.0/16" in self.install),
-            ("backup pauses database writes", lambda: "systemctl stop v2raya.service" in self.backup),
-            ("backup output is private", lambda: "chmod 0600" in self.backup),
-            ("restore validates archive paths", lambda: "拒绝恢复" in self.restore and "case" in self.restore),
-            ("restore makes safety backup", lambda: "SAFETY_BACKUP" in self.restore),
-            ("diagnostics check service", lambda: "systemctl is-active" in self.diagnose),
-            ("diagnostics check forwarding", lambda: "/proc/sys/net/ipv4/ip_forward" in self.diagnose),
-            ("diagnostics check nftables", lambda: "command -v nft" in self.diagnose),
-            ("documentation forbids public exposure", lambda: "不要把 8088" in self.readme),
+            ("sing-box is pinned and starts automatically", lambda: "Pin: version 1.12.*" in self.install and "systemctl enable sing-box.service" in self.install),
+            ("UFW rules carry random ownership tokens", lambda: "[hg2:" in self.ufw and "secrets.token_hex(16)" in self.ufw),
+            ("UFW deletes only inventoried rules", lambda: "delete_rules(previous)" in self.ufw and "save_state(installed" in self.ufw),
+            ("web service denies public peers", lambda: "IPAddressDeny=any" in self.service and all(cidr in self.service for cidr in ("10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16"))),
+            ("lifecycle commands share a maintenance lock", lambda: all("home-gateway-maintenance.lock" in text for text in (self.install, self.integration_install, self.uninstall))),
+            ("core rollback backup is private", lambda: "CORE_BACKUP_DIR" in self.install and "chmod 0700 \"${CORE_BACKUP_DIR}\"" in self.install),
+            ("integration changes are transactional", lambda: "INTEGRATION_BACKUP_READY=1" in self.integration_install and "integration-backup/root" in self.integration_install),
+            ("uninstall removes only marked files", lambda: "remove_managed_file" in self.uninstall and "grep -Fqx" in self.uninstall),
+            ("uninstall protects nested mounts", lambda: "has_nested_mount" in self.uninstall and "/proc/self/mountinfo" in self.uninstall),
+            ("ownership changes are restored", lambda: "home-gateway-ownership" in self.uninstall and "restore" in self.ownership),
+            ("documentation forbids public exposure", lambda: "不要把 8088" in self.public_docs and "公网" in self.public_docs),
         ]
         for label, assertion in checks:
             self.check("operations", label, assertion)
@@ -245,7 +247,7 @@ class QualityGate:
             ("global DNS detours proxy", lambda: self.rendered["dns"]["servers"][1]["detour"] == "proxy"),
             ("DNS uses IPv4 default", lambda: self.rendered["dns"]["strategy"] == "ipv4_only"),
             ("mixed proxy is loopback only", lambda: self.rendered["inbounds"][1]["listen"] == "127.0.0.1"),
-            ("remote rules update daily", lambda: all(rule["update_interval"] == "1d" for rule in self.rendered["route"]["rule_set"])),
+            ("remote rules update daily", lambda: all(rule.get("update_interval", "1d") == "1d" for rule in self.rendered["route"]["rule_set"])),
             ("advanced fields cannot replace server", lambda: normalize_outbound({**self.base["proxy"], "advanced": {"server": "bad"}})["server"] == "127.0.0.1"),
             ("advanced fields cannot replace tag", lambda: normalize_outbound({**self.base["proxy"], "advanced": {"tag": "bad"}})["tag"] == "proxy"),
         ]

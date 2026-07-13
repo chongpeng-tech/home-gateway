@@ -269,7 +269,7 @@ def security_track() -> Track:
         ("service tasks are bounded", "TasksMax=64" in service_text),
         ("polkit limits target unit", 'unit == "sing-box.service"' in polkit_text),
         ("polkit requires dedicated user", 'subject.user == "home-gateway"' in polkit_text),
-        ("environment file is not world-readable", "chmod 0640 /etc/home-gateway.env" in install_text),
+        ("environment file is not world-readable", 'chmod 0640 "${ENV_TEMP}"' in install_text and 'mv -fT -- "${ENV_TEMP}" "${ENV_PATH}"' in install_text),
     ]
     for label, assertion in hardening_contracts:
         track.check(label, assertion, "least-privilege deployment contract")
@@ -281,8 +281,14 @@ def security_track() -> Track:
 def frontend_track() -> Track:
     track = Track("frontend")
     html = (ROOT / "static" / "index.html").read_text(encoding="utf-8")
-    css = (ROOT / "static" / "styles.css").read_text(encoding="utf-8")
-    js = (ROOT / "static" / "app.js").read_text(encoding="utf-8")
+    css = "\n".join(
+        (ROOT / "static" / name).read_text(encoding="utf-8")
+        for name in ("styles.css", "subscription.css", "effects.css", "login-effects.css")
+    )
+    js = "\n".join(
+        (ROOT / "static" / name).read_text(encoding="utf-8")
+        for name in ("app.js", "effects.js", "login-effects.js")
+    )
     sprite = (ROOT / "static" / "icons.svg").read_text(encoding="utf-8")
     parser = FrontendParser()
     parser.feed(html)
@@ -317,14 +323,14 @@ def frontend_track() -> Track:
         ("reduced transparency", "prefers-reduced-transparency" in css),
         ("high contrast", "prefers-contrast:more" in css),
         ("safe area", "safe-area-inset-bottom" in css),
-        ("desktop grid", "repeat(12,1fr)" in css),
-        ("iPad breakpoint", "@media(max-width:920px)" in css),
-        ("mobile breakpoint", "@media(max-width:900px)" in css),
-        ("small phone breakpoint", "@media(max-width:430px)" in css),
+        ("desktop grid", ".bento-grid{display:grid;grid-template-columns:" in css),
+        ("iPad breakpoint", "@media(min-width:621px) and (max-width:920px)" in css),
+        ("mobile breakpoint", "@media(max-width:620px)" in css),
+        ("small phone breakpoint", "@media(max-width:390px)" in css),
         ("touch target", "min-height:44px" in css),
         ("focus visible", ":focus-visible" in css),
         ("efficiency mode", ".efficiency-mode" in css and "hardwareConcurrency" in js),
-        ("contained cards", "contain:layout paint" in css),
+        ("tactile controls use composited transforms", ".tap-active{transform:" in css and ".tap-release{" in css),
         ("no dynamic innerHTML", ".innerHTML" not in js),
         ("request timeout", "AbortController" in js),
         ("request race protection", "loadSequence" in js),
@@ -343,9 +349,10 @@ def frontend_track() -> Track:
         ("preset restore", "restoreDirectPreset" in js and "restoreProxyPreset" in js),
         ("safe group rendering", "createElement" in js and "replaceChildren" in js),
         ("no eval", "eval(" not in js and "new Function" not in js),
-        ("system font stack", "-apple-system" in css),
+        ("native Apple-first font stack", "--font-ui:-apple-system" in css and '"PingFang SC"' in css and "var(--font-ui)" in css and '"Mona Sans"' not in css),
+        ("liquid glass progressive enhancement", "liquid-glass" in html and "-webkit-backdrop-filter" in css and "prefers-reduced-transparency" in css),
         ("local privacy note", 'class="privacy-note"' in html),
-        ("route visualization", 'class="route-orbit"' in html),
+        ("route visualization", 'id="routeSpine"' in html and 'class="route-spine' in html),
         ("strategy coverage", 'id="ruleCoverage"' in html),
         ("catalog visibility", 'id="catalogTotal"' in html),
         ("structured logs", 'id="logs"' in html and 'tabindex="0"' in html),
@@ -357,9 +364,9 @@ def frontend_track() -> Track:
     contracts = contracts[:100]
 
     profiles = [
-        ("desktop-1280", "repeat(12,1fr)" in css),
-        ("ipad-820", "@media(max-width:920px)" in css),
-        ("mobile-390", "@media(max-width:900px)" in css and "@media(max-width:430px)" in css),
+        ("desktop-1280", ".bento-grid{display:grid;grid-template-columns:" in css),
+        ("ipad-820", "@media(min-width:621px) and (max-width:920px)" in css),
+        ("mobile-390", "@media(max-width:620px)" in css and "@media(max-width:390px)" in css),
     ]
     for profile, profile_guard in profiles:
         for label, assertion in contracts:

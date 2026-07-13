@@ -1,0 +1,33 @@
+# Managed by Home Gateway
+[Unit]
+Description=Home Gateway dedicated Wi-Fi network and firewall
+After=network-online.target
+Wants=network-online.target
+Before=home-gateway-wifi-ap.service home-gateway-wifi-dhcp.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/bin/python3 /opt/home-gateway/scripts/home-gateway-wifi.py start
+ExecStop=/usr/bin/python3 /opt/home-gateway/scripts/home-gateway-wifi.py stop
+TimeoutStartSec=30s
+TimeoutStopSec=20s
+NoNewPrivileges=true
+CapabilityBoundingSet=CAP_NET_ADMIN CAP_NET_RAW
+AmbientCapabilities=CAP_NET_ADMIN CAP_NET_RAW
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ProtectKernelLogs=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_UNIX AF_NETLINK
+RestrictNamespaces=true
+RestrictRealtime=true
+RestrictSUIDSGID=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+SystemCallArchitectures=native
+
+[Install]
+WantedBy=multi-user.target

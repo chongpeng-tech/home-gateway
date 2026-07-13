@@ -3,14 +3,14 @@
   "rounds": 300,
   "passed": 300,
   "failed": 0,
-  "generated_at": "2026-07-05T23:19:00+0800",
+  "generated_at": "2026-07-13T16:09:27+0800",
   "results": [
     {
       "round": 1,
       "category": "routing-direct",
       "check": "12306.cn is explicitly direct",
       "status": "passed",
-      "duration_ms": 0.003,
+      "duration_ms": 0.002,
       "detail": ""
     },
     {
@@ -26,7 +26,7 @@
       "category": "routing-direct",
       "check": "163.com is explicitly direct",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -122,7 +122,7 @@
       "category": "routing-direct",
       "check": "biliapi.com is explicitly direct",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -178,7 +178,7 @@
       "category": "routing-direct",
       "check": "cctvpic.com is explicitly direct",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -186,7 +186,7 @@
       "category": "routing-direct",
       "check": "cnki.net is explicitly direct",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -194,7 +194,7 @@
       "category": "routing-direct",
       "check": "csdn.net is explicitly direct",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -202,7 +202,7 @@
       "category": "routing-direct",
       "check": "ctrip.com is explicitly direct",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -210,7 +210,7 @@
       "category": "routing-direct",
       "check": "dianping.com is explicitly direct",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -218,7 +218,7 @@
       "category": "routing-direct",
       "check": "dingtalk.com is explicitly direct",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -226,7 +226,7 @@
       "category": "routing-direct",
       "check": "douyin.com is explicitly direct",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -242,7 +242,7 @@
       "category": "routing-direct",
       "check": "douyinpic.com is explicitly direct",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -250,7 +250,7 @@
       "category": "routing-direct",
       "check": "douyu.com is explicitly direct",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -258,7 +258,7 @@
       "category": "routing-direct",
       "check": "dpfile.com is explicitly direct",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -274,7 +274,7 @@
       "category": "routing-direct",
       "check": "feishu.cn is explicitly direct",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -290,7 +290,7 @@
       "category": "routing-direct",
       "check": "gtimg.com is explicitly direct",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -322,7 +322,7 @@
       "category": "routing-direct",
       "check": "iqiyi.com is explicitly direct",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -674,7 +674,7 @@
       "category": "routing-proxy",
       "check": "chatgpt.com is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -690,7 +690,7 @@
       "category": "routing-proxy",
       "check": "cloudflare.com is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -706,7 +706,7 @@
       "category": "routing-proxy",
       "check": "discord.com is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -714,7 +714,7 @@
       "category": "routing-proxy",
       "check": "discord.gg is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -730,7 +730,7 @@
       "category": "routing-proxy",
       "check": "docker.com is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -738,7 +738,7 @@
       "category": "routing-proxy",
       "check": "docker.io is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -746,7 +746,7 @@
       "category": "routing-proxy",
       "check": "dropbox.com is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -754,7 +754,7 @@
       "category": "routing-proxy",
       "check": "fast.com is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -762,7 +762,7 @@
       "category": "routing-proxy",
       "check": "fbcdn.net is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -770,7 +770,7 @@
       "category": "routing-proxy",
       "check": "facebook.com is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -778,7 +778,7 @@
       "category": "routing-proxy",
       "check": "ggpht.com is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -786,7 +786,7 @@
       "category": "routing-proxy",
       "check": "github.com is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -794,7 +794,7 @@
       "category": "routing-proxy",
       "check": "githubassets.com is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -802,7 +802,7 @@
       "category": "routing-proxy",
       "check": "githubcopilot.com is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -810,7 +810,7 @@
       "category": "routing-proxy",
       "check": "githubusercontent.com is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -818,7 +818,7 @@
       "category": "routing-proxy",
       "check": "gmail.com is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -826,7 +826,7 @@
       "category": "routing-proxy",
       "check": "google.com is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -842,7 +842,7 @@
       "category": "routing-proxy",
       "check": "googleusercontent.com is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -850,7 +850,7 @@
       "category": "routing-proxy",
       "check": "googlemail.com is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -882,7 +882,7 @@
       "category": "routing-proxy",
       "check": "hf.co is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -898,7 +898,7 @@
       "category": "routing-proxy",
       "check": "instagram.com is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -922,7 +922,7 @@
       "category": "routing-proxy",
       "check": "midjourney.com is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -946,7 +946,7 @@
       "category": "routing-proxy",
       "check": "notion.site is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -954,7 +954,7 @@
       "category": "routing-proxy",
       "check": "notion.so is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -962,7 +962,7 @@
       "category": "routing-proxy",
       "check": "npmjs.com is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -994,7 +994,7 @@
       "category": "routing-proxy",
       "check": "perplexity.ai is explicitly proxied",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -1226,7 +1226,7 @@
       "category": "config-valid",
       "check": "valid config variant 1",
       "status": "passed",
-      "duration_ms": 2.044,
+      "duration_ms": 1.383,
       "detail": ""
     },
     {
@@ -1234,7 +1234,7 @@
       "category": "config-valid",
       "check": "valid config variant 2",
       "status": "passed",
-      "duration_ms": 1.764,
+      "duration_ms": 1.366,
       "detail": ""
     },
     {
@@ -1242,7 +1242,7 @@
       "category": "config-valid",
       "check": "valid config variant 3",
       "status": "passed",
-      "duration_ms": 1.76,
+      "duration_ms": 1.424,
       "detail": ""
     },
     {
@@ -1250,7 +1250,7 @@
       "category": "config-valid",
       "check": "valid config variant 4",
       "status": "passed",
-      "duration_ms": 2.161,
+      "duration_ms": 1.388,
       "detail": ""
     },
     {
@@ -1258,7 +1258,7 @@
       "category": "config-valid",
       "check": "valid config variant 5",
       "status": "passed",
-      "duration_ms": 1.73,
+      "duration_ms": 1.343,
       "detail": ""
     },
     {
@@ -1266,7 +1266,7 @@
       "category": "config-valid",
       "check": "valid config variant 6",
       "status": "passed",
-      "duration_ms": 1.74,
+      "duration_ms": 1.424,
       "detail": ""
     },
     {
@@ -1274,7 +1274,7 @@
       "category": "config-valid",
       "check": "valid config variant 7",
       "status": "passed",
-      "duration_ms": 1.775,
+      "duration_ms": 1.406,
       "detail": ""
     },
     {
@@ -1282,7 +1282,7 @@
       "category": "config-valid",
       "check": "valid config variant 8",
       "status": "passed",
-      "duration_ms": 1.767,
+      "duration_ms": 1.42,
       "detail": ""
     },
     {
@@ -1290,7 +1290,7 @@
       "category": "config-valid",
       "check": "valid config variant 9",
       "status": "passed",
-      "duration_ms": 1.595,
+      "duration_ms": 1.383,
       "detail": ""
     },
     {
@@ -1298,7 +1298,7 @@
       "category": "config-valid",
       "check": "valid config variant 10",
       "status": "passed",
-      "duration_ms": 1.585,
+      "duration_ms": 1.382,
       "detail": ""
     },
     {
@@ -1306,7 +1306,7 @@
       "category": "config-valid",
       "check": "valid config variant 11",
       "status": "passed",
-      "duration_ms": 1.568,
+      "duration_ms": 1.38,
       "detail": ""
     },
     {
@@ -1314,7 +1314,7 @@
       "category": "config-valid",
       "check": "valid config variant 12",
       "status": "passed",
-      "duration_ms": 1.583,
+      "duration_ms": 1.383,
       "detail": ""
     },
     {
@@ -1322,7 +1322,7 @@
       "category": "config-valid",
       "check": "valid config variant 13",
       "status": "passed",
-      "duration_ms": 1.588,
+      "duration_ms": 1.349,
       "detail": ""
     },
     {
@@ -1330,7 +1330,7 @@
       "category": "config-valid",
       "check": "valid config variant 14",
       "status": "passed",
-      "duration_ms": 1.59,
+      "duration_ms": 1.366,
       "detail": ""
     },
     {
@@ -1338,7 +1338,7 @@
       "category": "config-valid",
       "check": "valid config variant 15",
       "status": "passed",
-      "duration_ms": 1.909,
+      "duration_ms": 1.372,
       "detail": ""
     },
     {
@@ -1346,7 +1346,7 @@
       "category": "config-valid",
       "check": "valid config variant 16",
       "status": "passed",
-      "duration_ms": 2.861,
+      "duration_ms": 1.371,
       "detail": ""
     },
     {
@@ -1354,7 +1354,7 @@
       "category": "config-valid",
       "check": "valid config variant 17",
       "status": "passed",
-      "duration_ms": 2.905,
+      "duration_ms": 1.383,
       "detail": ""
     },
     {
@@ -1362,7 +1362,7 @@
       "category": "config-valid",
       "check": "valid config variant 18",
       "status": "passed",
-      "duration_ms": 2.827,
+      "duration_ms": 1.345,
       "detail": ""
     },
     {
@@ -1370,7 +1370,7 @@
       "category": "config-valid",
       "check": "valid config variant 19",
       "status": "passed",
-      "duration_ms": 2.263,
+      "duration_ms": 1.368,
       "detail": ""
     },
     {
@@ -1378,7 +1378,7 @@
       "category": "config-valid",
       "check": "valid config variant 20",
       "status": "passed",
-      "duration_ms": 1.912,
+      "duration_ms": 1.38,
       "detail": ""
     },
     {
@@ -1386,7 +1386,7 @@
       "category": "config-valid",
       "check": "valid config variant 21",
       "status": "passed",
-      "duration_ms": 1.888,
+      "duration_ms": 1.367,
       "detail": ""
     },
     {
@@ -1394,7 +1394,7 @@
       "category": "config-valid",
       "check": "valid config variant 22",
       "status": "passed",
-      "duration_ms": 1.846,
+      "duration_ms": 1.409,
       "detail": ""
     },
     {
@@ -1402,7 +1402,7 @@
       "category": "config-valid",
       "check": "valid config variant 23",
       "status": "passed",
-      "duration_ms": 1.747,
+      "duration_ms": 1.382,
       "detail": ""
     },
     {
@@ -1410,7 +1410,7 @@
       "category": "config-valid",
       "check": "valid config variant 24",
       "status": "passed",
-      "duration_ms": 1.646,
+      "duration_ms": 1.38,
       "detail": ""
     },
     {
@@ -1418,7 +1418,7 @@
       "category": "config-invalid",
       "check": "invalid domain variant 1 rejected",
       "status": "passed",
-      "duration_ms": 0.15,
+      "duration_ms": 0.122,
       "detail": ""
     },
     {
@@ -1434,7 +1434,7 @@
       "category": "config-invalid",
       "check": "invalid domain variant 3 rejected",
       "status": "passed",
-      "duration_ms": 0.119,
+      "duration_ms": 0.118,
       "detail": ""
     },
     {
@@ -1442,7 +1442,7 @@
       "category": "config-invalid",
       "check": "invalid domain variant 4 rejected",
       "status": "passed",
-      "duration_ms": 0.125,
+      "duration_ms": 0.119,
       "detail": ""
     },
     {
@@ -1450,7 +1450,7 @@
       "category": "config-invalid",
       "check": "invalid domain variant 5 rejected",
       "status": "passed",
-      "duration_ms": 0.165,
+      "duration_ms": 0.119,
       "detail": ""
     },
     {
@@ -1458,7 +1458,7 @@
       "category": "config-invalid",
       "check": "invalid domain variant 6 rejected",
       "status": "passed",
-      "duration_ms": 0.135,
+      "duration_ms": 0.118,
       "detail": ""
     },
     {
@@ -1466,7 +1466,7 @@
       "category": "config-invalid",
       "check": "invalid domain variant 7 rejected",
       "status": "passed",
-      "duration_ms": 0.124,
+      "duration_ms": 0.117,
       "detail": ""
     },
     {
@@ -1474,7 +1474,7 @@
       "category": "config-invalid",
       "check": "invalid domain variant 8 rejected",
       "status": "passed",
-      "duration_ms": 0.122,
+      "duration_ms": 0.12,
       "detail": ""
     },
     {
@@ -1482,7 +1482,7 @@
       "category": "config-invalid",
       "check": "invalid domain variant 9 rejected",
       "status": "passed",
-      "duration_ms": 0.123,
+      "duration_ms": 0.131,
       "detail": ""
     },
     {
@@ -1490,7 +1490,7 @@
       "category": "config-invalid",
       "check": "invalid domain variant 10 rejected",
       "status": "passed",
-      "duration_ms": 0.141,
+      "duration_ms": 0.125,
       "detail": ""
     },
     {
@@ -1514,7 +1514,7 @@
       "category": "config-invalid",
       "check": "invalid domain variant 13 rejected",
       "status": "passed",
-      "duration_ms": 0.119,
+      "duration_ms": 0.126,
       "detail": ""
     },
     {
@@ -1522,7 +1522,7 @@
       "category": "config-invalid",
       "check": "invalid domain variant 14 rejected",
       "status": "passed",
-      "duration_ms": 0.122,
+      "duration_ms": 0.126,
       "detail": ""
     },
     {
@@ -1530,7 +1530,7 @@
       "category": "config-invalid",
       "check": "invalid domain variant 15 rejected",
       "status": "passed",
-      "duration_ms": 0.129,
+      "duration_ms": 0.126,
       "detail": ""
     },
     {
@@ -1546,7 +1546,7 @@
       "category": "config-invalid",
       "check": "invalid domain variant 17 rejected",
       "status": "passed",
-      "duration_ms": 0.131,
+      "duration_ms": 0.123,
       "detail": ""
     },
     {
@@ -1554,7 +1554,7 @@
       "category": "config-invalid",
       "check": "invalid domain variant 18 rejected",
       "status": "passed",
-      "duration_ms": 0.178,
+      "duration_ms": 0.124,
       "detail": ""
     },
     {
@@ -1562,7 +1562,7 @@
       "category": "config-invalid",
       "check": "invalid domain variant 19 rejected",
       "status": "passed",
-      "duration_ms": 0.197,
+      "duration_ms": 0.134,
       "detail": ""
     },
     {
@@ -1570,7 +1570,7 @@
       "category": "config-invalid",
       "check": "invalid domain variant 20 rejected",
       "status": "passed",
-      "duration_ms": 0.199,
+      "duration_ms": 0.137,
       "detail": ""
     },
     {
@@ -1578,7 +1578,7 @@
       "category": "config-invalid",
       "check": "invalid domain variant 21 rejected",
       "status": "passed",
-      "duration_ms": 0.216,
+      "duration_ms": 0.135,
       "detail": ""
     },
     {
@@ -1586,7 +1586,7 @@
       "category": "config-invalid",
       "check": "invalid domain variant 22 rejected",
       "status": "passed",
-      "duration_ms": 0.186,
+      "duration_ms": 0.136,
       "detail": ""
     },
     {
@@ -1594,7 +1594,7 @@
       "category": "config-invalid",
       "check": "invalid domain variant 23 rejected",
       "status": "passed",
-      "duration_ms": 0.125,
+      "duration_ms": 0.135,
       "detail": ""
     },
     {
@@ -1602,7 +1602,7 @@
       "category": "config-invalid",
       "check": "invalid domain variant 24 rejected",
       "status": "passed",
-      "duration_ms": 0.128,
+      "duration_ms": 0.132,
       "detail": ""
     },
     {
@@ -1610,7 +1610,7 @@
       "category": "auth-password",
       "check": "password round trip 1",
       "status": "passed",
-      "duration_ms": 128.047,
+      "duration_ms": 185.271,
       "detail": ""
     },
     {
@@ -1618,7 +1618,7 @@
       "category": "auth-password",
       "check": "password round trip 2",
       "status": "passed",
-      "duration_ms": 120.272,
+      "duration_ms": 180.091,
       "detail": ""
     },
     {
@@ -1626,7 +1626,7 @@
       "category": "auth-password",
       "check": "password round trip 3",
       "status": "passed",
-      "duration_ms": 146.696,
+      "duration_ms": 181.082,
       "detail": ""
     },
     {
@@ -1634,7 +1634,7 @@
       "category": "auth-password",
       "check": "password round trip 4",
       "status": "passed",
-      "duration_ms": 128.006,
+      "duration_ms": 192.979,
       "detail": ""
     },
     {
@@ -1642,7 +1642,7 @@
       "category": "auth-password",
       "check": "password round trip 5",
       "status": "passed",
-      "duration_ms": 149.056,
+      "duration_ms": 182.415,
       "detail": ""
     },
     {
@@ -1650,7 +1650,7 @@
       "category": "auth-password",
       "check": "password round trip 6",
       "status": "passed",
-      "duration_ms": 125.523,
+      "duration_ms": 181.593,
       "detail": ""
     },
     {
@@ -1658,7 +1658,7 @@
       "category": "auth-password",
       "check": "password round trip 7",
       "status": "passed",
-      "duration_ms": 128.265,
+      "duration_ms": 178.777,
       "detail": ""
     },
     {
@@ -1666,7 +1666,7 @@
       "category": "auth-password",
       "check": "password round trip 8",
       "status": "passed",
-      "duration_ms": 116.661,
+      "duration_ms": 187.524,
       "detail": ""
     },
     {
@@ -1674,7 +1674,7 @@
       "category": "auth-password",
       "check": "password round trip 9",
       "status": "passed",
-      "duration_ms": 125.619,
+      "duration_ms": 189.771,
       "detail": ""
     },
     {
@@ -1682,7 +1682,7 @@
       "category": "auth-password",
       "check": "password round trip 10",
       "status": "passed",
-      "duration_ms": 118.566,
+      "duration_ms": 189.756,
       "detail": ""
     },
     {
@@ -1690,7 +1690,7 @@
       "category": "auth-password",
       "check": "wrong password rejected 1",
       "status": "passed",
-      "duration_ms": 120.915,
+      "duration_ms": 191.532,
       "detail": ""
     },
     {
@@ -1698,7 +1698,7 @@
       "category": "auth-password",
       "check": "wrong password rejected 2",
       "status": "passed",
-      "duration_ms": 137.484,
+      "duration_ms": 190.966,
       "detail": ""
     },
     {
@@ -1706,7 +1706,7 @@
       "category": "auth-password",
       "check": "wrong password rejected 3",
       "status": "passed",
-      "duration_ms": 116.502,
+      "duration_ms": 197.742,
       "detail": ""
     },
     {
@@ -1714,7 +1714,7 @@
       "category": "auth-password",
       "check": "wrong password rejected 4",
       "status": "passed",
-      "duration_ms": 127.234,
+      "duration_ms": 197.258,
       "detail": ""
     },
     {
@@ -1722,7 +1722,7 @@
       "category": "auth-password",
       "check": "wrong password rejected 5",
       "status": "passed",
-      "duration_ms": 116.477,
+      "duration_ms": 203.006,
       "detail": ""
     },
     {
@@ -1730,7 +1730,7 @@
       "category": "auth-password",
       "check": "wrong password rejected 6",
       "status": "passed",
-      "duration_ms": 126.135,
+      "duration_ms": 189.661,
       "detail": ""
     },
     {
@@ -1738,7 +1738,7 @@
       "category": "auth-password",
       "check": "wrong password rejected 7",
       "status": "passed",
-      "duration_ms": 119.575,
+      "duration_ms": 198.105,
       "detail": ""
     },
     {
@@ -1746,7 +1746,7 @@
       "category": "auth-password",
       "check": "wrong password rejected 8",
       "status": "passed",
-      "duration_ms": 116.02,
+      "duration_ms": 187.647,
       "detail": ""
     },
     {
@@ -1754,7 +1754,7 @@
       "category": "auth-password",
       "check": "wrong password rejected 9",
       "status": "passed",
-      "duration_ms": 117.851,
+      "duration_ms": 193.257,
       "detail": ""
     },
     {
@@ -1762,7 +1762,7 @@
       "category": "auth-password",
       "check": "wrong password rejected 10",
       "status": "passed",
-      "duration_ms": 122.676,
+      "duration_ms": 188.795,
       "detail": ""
     },
     {
@@ -1770,7 +1770,7 @@
       "category": "auth-session",
       "check": "session available 1",
       "status": "passed",
-      "duration_ms": 0.005,
+      "duration_ms": 0.004,
       "detail": ""
     },
     {
@@ -1778,7 +1778,7 @@
       "category": "auth-session",
       "check": "session available 2",
       "status": "passed",
-      "duration_ms": 0.002,
+      "duration_ms": 0.001,
       "detail": ""
     },
     {
@@ -1794,7 +1794,7 @@
       "category": "auth-session",
       "check": "session available 4",
       "status": "passed",
-      "duration_ms": 0.002,
+      "duration_ms": 0.001,
       "detail": ""
     },
     {
@@ -1810,7 +1810,7 @@
       "category": "auth-session",
       "check": "session cap enforced 1",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -1858,7 +1858,7 @@
       "category": "frontend",
       "check": "all element IDs are unique",
       "status": "passed",
-      "duration_ms": 0.014,
+      "duration_ms": 0.017,
       "detail": ""
     },
     {
@@ -1874,7 +1874,7 @@
       "category": "frontend",
       "check": "buttons declare behavior",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -1922,7 +1922,7 @@
       "category": "frontend",
       "check": "toast is live region",
       "status": "passed",
-      "duration_ms": 0.021,
+      "duration_ms": 0.017,
       "detail": ""
     },
     {
@@ -1930,7 +1930,7 @@
       "category": "frontend",
       "check": "busy state is live region",
       "status": "passed",
-      "duration_ms": 0.031,
+      "duration_ms": 0.024,
       "detail": ""
     },
     {
@@ -1938,7 +1938,7 @@
       "category": "frontend",
       "check": "navigation exposes current page",
       "status": "passed",
-      "duration_ms": 0.002,
+      "duration_ms": 0.003,
       "detail": ""
     },
     {
@@ -1946,7 +1946,7 @@
       "category": "frontend",
       "check": "password maximum is bounded",
       "status": "passed",
-      "duration_ms": 0.003,
+      "duration_ms": 0.005,
       "detail": ""
     },
     {
@@ -1954,7 +1954,7 @@
       "category": "frontend",
       "check": "node secret maximum is bounded",
       "status": "passed",
-      "duration_ms": 0.017,
+      "duration_ms": 0.015,
       "detail": ""
     },
     {
@@ -1962,7 +1962,7 @@
       "category": "frontend",
       "check": "dangerous action uses dialog",
       "status": "passed",
-      "duration_ms": 0.027,
+      "duration_ms": 0.024,
       "detail": ""
     },
     {
@@ -1970,7 +1970,7 @@
       "category": "frontend",
       "check": "theme control exists",
       "status": "passed",
-      "duration_ms": 0.005,
+      "duration_ms": 0.006,
       "detail": ""
     },
     {
@@ -1978,7 +1978,7 @@
       "category": "frontend",
       "check": "reduced motion is honored",
       "status": "passed",
-      "duration_ms": 0.015,
+      "duration_ms": 0.016,
       "detail": ""
     },
     {
@@ -1994,7 +1994,7 @@
       "category": "frontend",
       "check": "safe area is honored",
       "status": "passed",
-      "duration_ms": 0.011,
+      "duration_ms": 0.009,
       "detail": ""
     },
     {
@@ -2018,7 +2018,7 @@
       "category": "frontend",
       "check": "touch targets are at least 44px",
       "status": "passed",
-      "duration_ms": 0.016,
+      "duration_ms": 0.005,
       "detail": ""
     },
     {
@@ -2026,7 +2026,7 @@
       "category": "frontend",
       "check": "keyboard save shortcut exists",
       "status": "passed",
-      "duration_ms": 0.016,
+      "duration_ms": 0.013,
       "detail": ""
     },
     {
@@ -2050,7 +2050,7 @@
       "category": "frontend",
       "check": "duplicate submissions are disabled",
       "status": "passed",
-      "duration_ms": 0.036,
+      "duration_ms": 0.02,
       "detail": ""
     },
     {
@@ -2058,7 +2058,7 @@
       "category": "frontend",
       "check": "invalid JSON has inline feedback",
       "status": "passed",
-      "duration_ms": 0.014,
+      "duration_ms": 0.011,
       "detail": ""
     },
     {
@@ -2066,7 +2066,7 @@
       "category": "frontend",
       "check": "routing conflicts are detected",
       "status": "passed",
-      "duration_ms": 0.02,
+      "duration_ms": 0.034,
       "detail": ""
     },
     {
@@ -2074,7 +2074,7 @@
       "category": "frontend",
       "check": "offline events are surfaced",
       "status": "passed",
-      "duration_ms": 0.014,
+      "duration_ms": 0.012,
       "detail": ""
     },
     {
@@ -2082,7 +2082,7 @@
       "category": "frontend",
       "check": "URL hash navigation works",
       "status": "passed",
-      "duration_ms": 0.028,
+      "duration_ms": 0.041,
       "detail": ""
     },
     {
@@ -2090,7 +2090,7 @@
       "category": "frontend",
       "check": "password reveal is accessible",
       "status": "passed",
-      "duration_ms": 0.022,
+      "duration_ms": 0.013,
       "detail": ""
     },
     {
@@ -2098,7 +2098,7 @@
       "category": "frontend",
       "check": "catalog can be restored",
       "status": "passed",
-      "duration_ms": 0.02,
+      "duration_ms": 0.025,
       "detail": ""
     },
     {
@@ -2106,7 +2106,7 @@
       "category": "frontend",
       "check": "service categories are rendered safely",
       "status": "passed",
-      "duration_ms": 0.006,
+      "duration_ms": 0.01,
       "detail": ""
     },
     {
@@ -2122,7 +2122,7 @@
       "category": "frontend",
       "check": "iPad layout breakpoint exists",
       "status": "passed",
-      "duration_ms": 0.011,
+      "duration_ms": 0.009,
       "detail": ""
     },
     {
@@ -2138,7 +2138,7 @@
       "category": "operations",
       "check": "installer requires root",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -2146,7 +2146,7 @@
       "category": "operations",
       "check": "installer validates admin port",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.003,
       "detail": ""
     },
     {
@@ -2154,7 +2154,7 @@
       "category": "operations",
       "check": "APT key uses TLS",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.009,
       "detail": ""
     },
     {
@@ -2162,13 +2162,13 @@
       "category": "operations",
       "check": "APT source pins signing key",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.003,
       "detail": ""
     },
     {
       "round": 271,
       "category": "operations",
-      "check": "IPv4 forwarding is persistent",
+      "check": "APT key fingerprint is fixed",
       "status": "passed",
       "duration_ms": 0.003,
       "detail": ""
@@ -2176,105 +2176,105 @@
     {
       "round": 272,
       "category": "operations",
-      "check": "source mark validation is configured",
+      "check": "APT keyring exports one primary key",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.008,
       "detail": ""
     },
     {
       "round": 273,
       "category": "operations",
-      "check": "nftables is enabled",
+      "check": "IPv4 forwarding is persistent",
       "status": "passed",
-      "duration_ms": 0.002,
+      "duration_ms": 0.01,
       "detail": ""
     },
     {
       "round": 274,
       "category": "operations",
-      "check": "v2rayA starts automatically",
+      "check": "source mark validation is configured",
       "status": "passed",
-      "duration_ms": 0.002,
+      "duration_ms": 0.011,
       "detail": ""
     },
     {
       "round": 275,
       "category": "operations",
-      "check": "UFW restricts 10/8",
+      "check": "sing-box is pinned and starts automatically",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.008,
       "detail": ""
     },
     {
       "round": 276,
       "category": "operations",
-      "check": "UFW restricts 172.16/12",
+      "check": "UFW rules carry random ownership tokens",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.006,
       "detail": ""
     },
     {
       "round": 277,
       "category": "operations",
-      "check": "UFW restricts 192.168/16",
+      "check": "UFW deletes only inventoried rules",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.009,
       "detail": ""
     },
     {
       "round": 278,
       "category": "operations",
-      "check": "backup pauses database writes",
+      "check": "web service denies public peers",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.005,
       "detail": ""
     },
     {
       "round": 279,
       "category": "operations",
-      "check": "backup output is private",
+      "check": "lifecycle commands share a maintenance lock",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.004,
       "detail": ""
     },
     {
       "round": 280,
       "category": "operations",
-      "check": "restore validates archive paths",
+      "check": "core rollback backup is private",
       "status": "passed",
-      "duration_ms": 0.002,
+      "duration_ms": 0.009,
       "detail": ""
     },
     {
       "round": 281,
       "category": "operations",
-      "check": "restore makes safety backup",
+      "check": "integration changes are transactional",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.006,
       "detail": ""
     },
     {
       "round": 282,
       "category": "operations",
-      "check": "diagnostics check service",
+      "check": "uninstall removes only marked files",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.005,
       "detail": ""
     },
     {
       "round": 283,
       "category": "operations",
-      "check": "diagnostics check forwarding",
+      "check": "uninstall protects nested mounts",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.004,
       "detail": ""
     },
     {
       "round": 284,
       "category": "operations",
-      "check": "diagnostics check nftables",
+      "check": "ownership changes are restored",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.003,
       "detail": ""
     },
     {
@@ -2282,7 +2282,7 @@
       "category": "operations",
       "check": "documentation forbids public exposure",
       "status": "passed",
-      "duration_ms": 0.004,
+      "duration_ms": 0.008,
       "detail": ""
     },
     {
@@ -2290,7 +2290,7 @@
       "category": "sing-box",
       "check": "TUN inbound is first",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0,
       "detail": ""
     },
     {
@@ -2322,7 +2322,7 @@
       "category": "sing-box",
       "check": "DNS hijack exists",
       "status": "passed",
-      "duration_ms": 0.009,
+      "duration_ms": 0.006,
       "detail": ""
     },
     {
@@ -2338,7 +2338,7 @@
       "category": "sing-box",
       "check": "China geosite is direct",
       "status": "passed",
-      "duration_ms": 0.006,
+      "duration_ms": 0.002,
       "detail": ""
     },
     {
@@ -2346,7 +2346,7 @@
       "category": "sing-box",
       "check": "China GeoIP is direct",
       "status": "passed",
-      "duration_ms": 0.002,
+      "duration_ms": 0.001,
       "detail": ""
     },
     {
@@ -2362,7 +2362,7 @@
       "category": "sing-box",
       "check": "global DNS detours proxy",
       "status": "passed",
-      "duration_ms": 0.002,
+      "duration_ms": 0.001,
       "detail": ""
     },
     {
@@ -2386,7 +2386,7 @@
       "category": "sing-box",
       "check": "remote rules update daily",
       "status": "passed",
-      "duration_ms": 0.002,
+      "duration_ms": 0.001,
       "detail": ""
     },
     {
@@ -2394,7 +2394,7 @@
       "category": "sing-box",
       "check": "advanced fields cannot replace server",
       "status": "passed",
-      "duration_ms": 0.024,
+      "duration_ms": 0.021,
       "detail": ""
     },
     {
@@ -2402,7 +2402,7 @@
       "category": "sing-box",
       "check": "advanced fields cannot replace tag",
       "status": "passed",
-      "duration_ms": 0.01,
+      "duration_ms": 0.009,
       "detail": ""
     }
   ]

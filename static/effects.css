@@ -1,44 +1,139 @@
-/* Restored interaction theatre: visible, layered, and still bounded for J4125/iPad. */
-.flow-canvas{opacity:.62}
-:root[data-theme="dark"] .flow-canvas{opacity:.74}
-body:before{content:"";position:fixed;z-index:0;inset:0;background:radial-gradient(circle at 78% -15%,rgba(9,105,218,.17),transparent 36%),radial-gradient(circle at 25% 116%,rgba(130,80,223,.14),transparent 34%);pointer-events:none}
-.login-aurora{display:block;position:absolute;z-index:0;inset:0 38% 0 0;overflow:hidden;pointer-events:none}
-.login-aurora:after{content:"";position:absolute;inset:auto 8% 8% 8%;height:1px;background:linear-gradient(90deg,transparent,#2f81f7,#3fb950,transparent);box-shadow:0 0 36px #2f81f7;opacity:.82}
-.login-aurora i{position:absolute;border-radius:50%;filter:blur(2px);opacity:.62;animation:restored-drift 12s var(--ease) infinite alternate}
-.login-aurora i:nth-child(1){width:65vmin;height:65vmin;left:-24vmin;top:-20vmin;background:radial-gradient(circle at 65% 65%,#1f6feb,transparent 66%)}
-.login-aurora i:nth-child(2){width:62vmin;height:62vmin;right:-23vmin;bottom:-25vmin;background:radial-gradient(circle at 38% 35%,#8250df,transparent 67%);animation-delay:-5s}
-.login-aurora i:nth-child(3){width:40vmin;height:40vmin;left:39%;top:32%;background:radial-gradient(circle,#238636,transparent 68%);opacity:.38;animation-delay:-9s}
-@keyframes restored-drift{to{transform:translate3d(34px,-22px,0) scale(1.1)}}
-.app-shell{z-index:1;background:transparent}
-.ambient-backdrop{display:block;position:fixed;z-index:0;inset:0 0 0 256px;overflow:hidden;background:linear-gradient(145deg,rgba(255,255,255,.28),rgba(246,248,250,.06));pointer-events:none}
-:root[data-theme="dark"] .ambient-backdrop{background:linear-gradient(145deg,rgba(13,17,23,.4),rgba(1,4,9,.14))}
-.ambient-grid{position:absolute;inset:-35%;opacity:.95;background-image:linear-gradient(rgba(9,105,218,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(9,105,218,.09) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse 76% 64% at 72% 30%,#000 0,transparent 78%);transform:perspective(800px) rotateX(55deg) translateY(-12%);transform-origin:50% 0;animation:restored-grid-drift 18s linear infinite}
-:root[data-theme="dark"] .ambient-grid{background-image:linear-gradient(rgba(88,166,255,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(88,166,255,.11) 1px,transparent 1px)}
-@keyframes restored-grid-drift{to{background-position:48px 48px}}
-.ambient-orb{display:block;position:absolute;border-radius:50%;filter:blur(68px);opacity:.3;will-change:transform;animation:restored-ambient-float 14s var(--ease) infinite alternate}
-.orb-blue{width:38vw;height:38vw;right:-12vw;top:-16vw;background:#2f81f7}.orb-purple{width:34vw;height:34vw;left:18%;bottom:-23vw;background:#a371f7;animation-delay:-5s}.orb-green{width:23vw;height:23vw;right:24%;top:42%;background:#3fb950;opacity:.16;animation-delay:-10s}
-@keyframes restored-ambient-float{to{transform:translate3d(5vw,-3vh,0) scale(1.14)}}
-.ambient-glow{position:absolute;width:620px;height:620px;left:calc(var(--ambient-x,70vw) - 310px);top:calc(var(--ambient-y,20vh) - 310px);border-radius:50%;background:radial-gradient(circle,rgba(88,166,255,.15),transparent 68%);transition:left .28s ease-out,top .28s ease-out}
+/* QILIO motion language: persistent route context, tactile controls, quiet content. */
+.flow-canvas{position:fixed;z-index:0;inset:0;width:100%;height:100%;pointer-events:none;opacity:.18}
+:root[data-theme="dark"] .flow-canvas{opacity:.24}
+.ambient-backdrop{position:fixed;z-index:0;inset:0 0 0 232px;overflow:hidden;pointer-events:none}
+.ambient-grid{position:absolute;inset:0;background-image:linear-gradient(to right,color-mix(in srgb,var(--channel) 5%,transparent) 1px,transparent 1px);background-size:72px 100%;mask-image:linear-gradient(90deg,transparent,rgba(0,0,0,.36) 35%,transparent 92%)}
+.ambient-orb,.ambient-glow{display:none}
 .content{position:relative;z-index:2}
-.surface,.metric-card,.node-card{isolation:isolate}
-.surface:before,.metric-card:before,.node-card:before{content:"";position:absolute;z-index:0;width:400px;height:400px;left:calc(var(--pointer-x,-500px) - 200px);top:calc(var(--pointer-y,-500px) - 200px);border-radius:50%;background:radial-gradient(circle,rgba(88,166,255,.18),rgba(163,113,247,.075) 40%,transparent 70%);opacity:0;transition:opacity .25s var(--ease);pointer-events:none}
-.surface.has-pointer:before,.metric-card.has-pointer:before,.node-card.has-pointer:before{opacity:1}.surface>*,.metric-card>*,.node-card>*{position:relative;z-index:1}
-.motion-ready [data-reveal-bound="true"]:not(.node-card):not(.is-revealed){opacity:0;transform:translateY(20px) scale(.982)}
-.motion-ready [data-reveal-bound="true"].is-revealed:not(.node-card){opacity:1;transform:none;transition:opacity .68s var(--ease) var(--reveal-delay,0ms),transform .68s var(--ease) var(--reveal-delay,0ms),border-color .16s var(--ease),box-shadow .16s var(--ease)}
-.interaction-ripple{position:absolute!important;z-index:30!important;width:12px;height:12px;border-radius:50%;background:rgba(88,166,255,.38);box-shadow:0 0 24px rgba(88,166,255,.35);transform:translate(-50%,-50%) scale(0);pointer-events:none;animation:restored-ripple .62s ease-out forwards}
-.primary .interaction-ripple,.ghost-light .interaction-ripple,.nav-item .interaction-ripple{background:rgba(255,255,255,.5)}
-@keyframes restored-ripple{to{opacity:0;transform:translate(-50%,-50%) scale(20)}}
-.tap-active{transform:scale(.982)!important}
-.hero-card:before{display:block;content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:32px 32px;mask-image:linear-gradient(90deg,#000 0,rgba(0,0,0,.8) 58%,transparent 100%);animation:restored-hero-grid 14s linear infinite}
-.hero-card:after{content:"";position:absolute;inset:0;background:radial-gradient(460px circle at var(--pointer-x,72%) var(--pointer-y,28%),rgba(88,166,255,.2),transparent 66%);opacity:.9;pointer-events:none}
-.hero-border-beam{display:block;position:absolute!important;z-index:4!important;left:0;top:0;width:150px;height:2px;border-radius:999px;background:linear-gradient(90deg,transparent,#58a6ff 34%,#d2a8ff 65%,transparent);filter:drop-shadow(0 0 10px #58a6ff);offset-path:rect(0 auto auto 0 round 14px);offset-anchor:50% 50%;animation:restored-hero-beam 6.8s linear infinite;pointer-events:none}
-@keyframes restored-hero-beam{to{offset-distance:100%}}@keyframes restored-hero-grid{to{background-position:32px 32px}}
-.hero-mesh{display:block;position:absolute;inset:0;pointer-events:none}.hero-mesh i{position:absolute;border-radius:50%;filter:blur(4px);animation:restored-mesh-float 8s var(--ease) infinite alternate}
-.hero-mesh i:nth-child(1){width:440px;height:440px;right:-120px;top:-200px;background:radial-gradient(circle,rgba(47,129,247,.58),transparent 66%)}.hero-mesh i:nth-child(2){width:360px;height:360px;left:40%;bottom:-300px;background:radial-gradient(circle,rgba(63,185,80,.34),transparent 70%);animation-delay:-3s}.hero-mesh i:nth-child(3){width:320px;height:320px;right:18%;top:18%;background:radial-gradient(circle,rgba(163,113,247,.4),transparent 70%);animation-delay:-6s}
-@keyframes restored-mesh-float{to{transform:translate3d(22px,-15px,0) scale(1.1)}}
-.route-console{transform:perspective(1000px) rotateX(var(--tilt-x,1deg)) rotateY(var(--tilt-y,-3deg));transition:transform .22s var(--ease),border-color .3s var(--ease)}
-.motion-paused .login-aurora i,.motion-paused .ambient-grid,.motion-paused .ambient-orb,.motion-paused .hero-card:before,.motion-paused .hero-border-beam,.motion-paused .hero-mesh i{animation-play-state:paused!important}
-.motion-paused .interaction-ripple{display:none}.motion-paused .ambient-backdrop{opacity:.58}.motion-paused .flow-canvas{opacity:.24}
-@media(max-width:980px){.ambient-backdrop{left:76px}.hero-border-beam,.hero-mesh{display:block}}
-@media(max-width:720px){.ambient-backdrop{left:0;bottom:68px}.ambient-grid{opacity:.78}.ambient-orb{filter:blur(55px);opacity:.2}.hero-mesh i:nth-child(1){opacity:.72}}
-@media(prefers-reduced-motion:reduce){body:before,.ambient-backdrop{display:block}.flow-canvas{opacity:.24}.login-aurora i,.ambient-grid,.ambient-orb,.hero-card:before,.hero-border-beam,.hero-mesh i{animation:none!important}.motion-ready [data-reveal-bound="true"]{opacity:1!important;transform:none!important}.interaction-ripple{display:none}.route-console{transform:none}}
+
+/* Route Spine is the only continuous brand motion. */
+.route-spine.is-healthy .spine-trunk i{animation:spine-travel 3.6s cubic-bezier(.45,0,.55,1) infinite}
+.route-spine.is-healthy .proxy-route .route-line i{animation:spine-node 3.6s ease-out infinite}
+.route-spine.is-healthy .direct-route .route-line i{animation:spine-node 3.6s ease-out 1.2s infinite}
+.route-spine.is-healthy .private-route .route-line i{animation:spine-node 3.6s ease-out 2.4s infinite}
+.route-spine.route-enter{animation:spine-enter .42s var(--ease) both}
+@keyframes spine-travel{0%,12%{transform:translateX(0);opacity:0}24%{opacity:.9}76%{opacity:.9}100%{transform:translateX(32px);opacity:0}}
+@keyframes spine-node{0%,35%{box-shadow:0 0 0 0 rgba(121,167,242,0)}48%{box-shadow:0 0 0 5px rgba(121,167,242,.15)}65%,100%{box-shadow:0 0 0 8px rgba(121,167,242,0)}}
+@keyframes spine-enter{from{opacity:.55;transform:translateY(5px)}to{opacity:1;transform:none}}
+
+/* Liquid Glass is a functional layer: navigation, controls and transient UI only. */
+:root{
+  --glass-light:rgba(255,255,255,.82);
+  --glass-glow:rgba(255,255,255,.44);
+  --glass-rim:rgba(255,255,255,.58);
+  --glass-shade:rgba(28,36,29,.15);
+  --glass-shadow:rgba(24,31,25,.13)
+}
+:root[data-theme="dark"]{
+  --glass-light:rgba(255,255,255,.34);
+  --glass-glow:rgba(255,255,255,.19);
+  --glass-rim:rgba(255,255,255,.22);
+  --glass-shade:rgba(0,0,0,.42);
+  --glass-shadow:rgba(0,0,0,.34)
+}
+.liquid-glass{--glass-x:50%;--glass-y:16%;--glass-lens-opacity:.38;isolation:isolate}
+.control-strip.liquid-glass,.icon-button.liquid-glass,.quiet-icon.liquid-glass,.confirm-dialog form.liquid-glass,.mobile-nav-sheet.liquid-glass{position:relative}
+.liquid-glass::before,.liquid-glass::after{content:"";position:absolute;z-index:0;inset:1px;border-radius:inherit;pointer-events:none}
+.liquid-glass::before{background:radial-gradient(ellipse 58% 46% at var(--glass-x) var(--glass-y),var(--glass-light) 0,var(--glass-glow) 16%,transparent 56%),linear-gradient(145deg,rgba(255,255,255,.28),transparent 34%,rgba(255,255,255,.08) 72%,rgba(255,255,255,.2));opacity:var(--glass-lens-opacity);transition:opacity .18s ease}
+.liquid-glass::after{box-shadow:inset 0 1px 0 var(--glass-rim),inset 1px 0 0 rgba(255,255,255,.18),inset -1px 0 0 rgba(255,255,255,.08),inset 0 -1px 0 var(--glass-shade)}
+.liquid-glass>*{position:relative;z-index:1}
+.glass-clear{--glass-lens-opacity:.52}
+.glass-clear.glass-tracking,.liquid-glass.glass-contact{--glass-lens-opacity:.82}
+.glass-sidebar,.glass-sidebar.glass-contact{--glass-lens-opacity:.04}
+.glass-toast{--glass-light:rgba(255,255,255,.24);--glass-glow:rgba(255,255,255,.1);--glass-lens-opacity:.1}
+.icon-button.glass-clear{border-radius:12px}
+.control-strip.glass-regular{border-radius:14px}
+.toast.glass-toast{border-radius:14px}
+.confirm-dialog form.glass-regular{border-radius:20px}
+.mobile-nav-sheet.glass-regular{border-radius:22px 22px 0 0}
+
+@supports ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){
+  .glass-regular{background:rgba(252,252,250,.72);background:linear-gradient(145deg,rgba(255,255,255,.3),rgba(255,255,255,.06) 42%,rgba(255,255,255,.14)),color-mix(in srgb,var(--surface) 62%,transparent);-webkit-backdrop-filter:saturate(165%) blur(20px);backdrop-filter:saturate(165%) blur(20px);box-shadow:0 12px 34px var(--glass-shadow)}
+  :root[data-theme="dark"] .glass-regular{background:rgba(25,28,24,.72);background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.015) 46%,rgba(255,255,255,.045)),color-mix(in srgb,var(--surface) 68%,transparent)}
+  .glass-sidebar{background:rgba(19,22,19,.9);background:linear-gradient(152deg,rgba(255,255,255,.075),rgba(255,255,255,.01) 32%,rgba(104,183,147,.025) 72%,rgba(121,167,242,.04)),color-mix(in srgb,var(--sidebar) 90%,transparent);-webkit-backdrop-filter:saturate(145%) blur(20px);backdrop-filter:saturate(145%) blur(20px);box-shadow:10px 0 36px rgba(8,12,9,.18)}
+  .glass-clear{background:rgba(252,252,250,.62);background:linear-gradient(145deg,rgba(255,255,255,.4),rgba(255,255,255,.06) 48%,rgba(255,255,255,.18)),color-mix(in srgb,var(--surface-raised) 54%,transparent);-webkit-backdrop-filter:saturate(180%) blur(16px);backdrop-filter:saturate(180%) blur(16px);box-shadow:0 7px 22px var(--glass-shadow)}
+  :root[data-theme="dark"] .glass-clear{background:rgba(29,32,28,.64);background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.015) 52%,rgba(255,255,255,.055)),color-mix(in srgb,var(--surface-raised) 62%,transparent)}
+  .glass-toast{background:rgba(24,29,24,.74);background:linear-gradient(145deg,rgba(255,255,255,.13),rgba(255,255,255,.025) 48%,rgba(104,183,147,.055)),rgba(21,27,22,.72);-webkit-backdrop-filter:saturate(155%) blur(22px);backdrop-filter:saturate(155%) blur(22px);box-shadow:0 18px 48px rgba(7,10,8,.28);color:#f4f7f2}
+  @media(min-width:621px){
+    .control-strip.glass-regular{position:sticky;z-index:18;top:12px;transition:box-shadow .28s cubic-bezier(.2,.8,.2,1),border-color .2s ease,background-color .2s ease}
+    .shell-scrolled .control-strip.glass-regular{border-color:var(--line-strong);box-shadow:0 18px 46px var(--glass-shadow),0 1px 0 rgba(255,255,255,.2)}
+  }
+}
+.control-strip .control-jump{background:color-mix(in srgb,var(--surface-muted) 78%,transparent)}
+.icon-button.glass-clear[aria-pressed="true"]{border-color:var(--channel);background:color-mix(in srgb,var(--channel-soft) 78%,transparent);color:var(--channel)}
+.sidebar :focus-visible,.toast :focus-visible{outline-color:#9bbef5}
+
+/* Page changes preserve direction and context instead of replaying card reveals. */
+.page[data-motion-state="entering"]{pointer-events:none}
+@keyframes page-enter-forward{from{opacity:.12;transform:translate3d(16px,6px,0) scale(.995)}to{opacity:1;transform:none}}
+@keyframes page-enter-backward{from{opacity:.12;transform:translate3d(-16px,6px,0) scale(.995)}to{opacity:1;transform:none}}
+@keyframes page-enter-neutral{from{opacity:.2;transform:translate3d(0,6px,0) scale(.997)}to{opacity:1;transform:none}}
+.page.motion-enter-forward{animation:page-enter-forward .36s cubic-bezier(.2,.86,.24,1) both}
+.page.motion-enter-backward{animation:page-enter-backward .36s cubic-bezier(.2,.86,.24,1) both}
+.page.motion-enter-neutral{animation:page-enter-neutral .3s cubic-bezier(.2,.86,.24,1) both}
+
+/* Direct-touch feedback: compress on contact, settle once on release. */
+.button,.nav-item,.icon-button,.quiet-icon,.node-card,.action-row,.control-jump,.copy-field button,.subscription-disclosure>summary,.mobile-nav-sheet nav button,.mobile-nav-sheet header button,.switch-row{transform-origin:center;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.tap-active{transform:scale(.972) translateY(1px)!important;transition-duration:.06s!important}
+.tap-release{animation:control-settle .34s cubic-bezier(.18,.82,.22,1.18)}
+@keyframes control-settle{0%{transform:scale(.972)}62%{transform:scale(1.012)}100%{transform:none}}
+
+.metric-card,.surface,.node-card,.network-feature,.device-panel{transition:border-color .18s var(--ease),background-color .18s var(--ease),box-shadow .24s var(--ease),transform .24s var(--ease)}
+.metric-card:hover,.surface:hover,.network-feature:hover,.device-panel:hover{border-color:var(--line-strong)}
+.nav-item .nav-icon,.action-row>i,.mobile-nav-sheet nav button>i{transition:transform .28s cubic-bezier(.2,.86,.24,1),color .18s ease}
+.nav-item.active .nav-icon{transform:scale(1.06)}
+.nav-item.nav-settle .nav-icon{animation:nav-symbol-settle .36s cubic-bezier(.18,.82,.22,1.2)}
+@keyframes nav-symbol-settle{0%{transform:scale(.78)}65%{transform:scale(1.12)}100%{transform:scale(1.06)}}
+
+@media(hover:hover) and (pointer:fine){
+  .node-card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(24,31,25,.08)}
+  .action-row:hover>i,.mobile-nav-sheet nav button:hover>i{transform:translateX(3px)}
+  .icon-button:hover svg,.quiet-icon:hover svg{transform:scale(1.06)}
+}
+
+/* iOS-like control state changes: fast contact, softer settling. */
+.switch-row>i{transition:border-color .18s ease,background-color .18s ease,box-shadow .18s ease}
+.switch-row>i:after{transition:transform .38s cubic-bezier(.2,.9,.22,1.22),background-color .18s ease,box-shadow .18s ease}
+.switch-row:active>i:after{transform:scaleX(1.16)}
+.switch-row:has(input:checked):active>i:after{transform:translateX(15px) scaleX(1.16)}
+.switch-row input:checked+i{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--direct) 70%,transparent)}
+.subscription-disclosure[open] .subscription-import{animation:disclosure-enter .28s cubic-bezier(.2,.86,.24,1) both}
+@keyframes disclosure-enter{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+
+/* Modal and transient feedback move as a layer above the current context. */
+.confirm-dialog[open]{animation:dialog-enter .34s cubic-bezier(.18,.86,.2,1.16) both}
+.confirm-dialog[open]::backdrop,.mobile-nav-dialog[open]::backdrop{animation:backdrop-enter .22s ease-out both}
+.mobile-nav-dialog[open] .mobile-nav-sheet{animation:sheet-enter .42s cubic-bezier(.18,.86,.2,1.08) both}
+.toast{transition:opacity .2s ease,transform .38s cubic-bezier(.18,.86,.2,1.12)!important}
+.toast.show{transform:translate3d(0,0,0) scale(1)!important}
+@keyframes dialog-enter{from{opacity:0;transform:translateY(12px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes sheet-enter{from{opacity:.4;transform:translateY(42px)}to{opacity:1;transform:none}}
+@keyframes backdrop-enter{from{opacity:0}to{opacity:1}}
+
+.motion-paused .spine-trunk i,.motion-paused .route-line i{animation:none!important}
+.motion-paused .flow-canvas{opacity:.08}.efficiency-mode .flow-canvas{opacity:.1}
+@media(min-width:621px) and (max-width:920px){.ambient-backdrop{left:88px}}
+@media(max-width:620px){
+  .ambient-backdrop{left:0;bottom:76px}
+  .route-spine.is-healthy .spine-trunk i{animation-name:spine-travel-mobile}
+  .sidebar.glass-sidebar{background:rgba(19,22,19,.9);background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.008) 44%,rgba(121,167,242,.035)),color-mix(in srgb,var(--sidebar) 90%,transparent);-webkit-backdrop-filter:saturate(150%) blur(22px);backdrop-filter:saturate(150%) blur(22px)}
+  .nav-item.active{background:rgba(255,255,255,.09);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
+  @keyframes spine-travel-mobile{0%,12%{transform:translateY(0);opacity:0}24%{opacity:.9}76%{opacity:.9}100%{transform:translateY(12px);opacity:0}}
+}
+@media(prefers-reduced-motion:reduce){
+  .flow-canvas{opacity:.08}
+  .route-spine,.spine-trunk i,.route-line i,.page,.tap-release,.nav-settle .nav-icon,.subscription-import,.confirm-dialog,.mobile-nav-sheet,.confirm-dialog::backdrop,.mobile-nav-dialog::backdrop{animation:none!important}
+  .page[data-motion-state="entering"]{pointer-events:auto}
+  .liquid-glass::before{transition:none}
+}
+@media(prefers-reduced-transparency:reduce),(prefers-contrast:more){
+  .liquid-glass::before{opacity:.06}
+  .sidebar.glass-sidebar,.control-strip.glass-regular,.icon-button.glass-clear,.quiet-icon.glass-clear,.confirm-dialog form.glass-regular,.mobile-nav-sheet.glass-regular,.toast.glass-toast{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+  .confirm-dialog::backdrop,.mobile-nav-dialog::backdrop{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+  .sidebar.glass-sidebar{background:var(--sidebar)!important}
+  .control-strip.glass-regular,.icon-button.glass-clear,.confirm-dialog form.glass-regular,.mobile-nav-sheet.glass-regular{background:var(--surface)!important}
+  .quiet-icon.glass-clear{background:#222622!important}
+  .toast.glass-toast{background:#1b201b!important}
+}
+@media(forced-colors:active){.liquid-glass::before,.liquid-glass::after{display:none}.liquid-glass{forced-color-adjust:auto}}
+.efficiency-mode .liquid-glass{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}

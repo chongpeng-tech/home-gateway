@@ -55,6 +55,120 @@ class ProjectStructureTests(unittest.TestCase):
         self.assertEqual([name for name in expected if not (ROOT / name).is_file()], [])
         self.assertEqual(list((ROOT / "tools").glob("_deploy*")), [], "临时部署脚本不能留在仓库")
 
+    def test_local_runtime_state_is_ignored(self):
+        patterns = {
+            line.strip()
+            for line in (ROOT / ".gitignore").read_text(encoding="utf-8").splitlines()
+            if line.strip() and not line.lstrip().startswith("#")
+        }
+        self.assertIn(".local/", patterns, "本地状态和生成的节点配置必须整体忽略")
+
+    def test_frontend_clears_and_invalidates_sensitive_state(self):
+        script = (STATIC / "app.js").read_text(encoding="utf-8")
+        required_guards = [
+            'const REDACTED_SECRET = "__REDACTED__";',
+            "function clearSensitiveState()",
+            "function resetRevealControls()",
+            "sessionGeneration += 1;",
+            "nodeRequestSequence += 1;",
+            "networkRequestSequence += 1;",
+            "if (!sameProxyIdentity() && required.has(key) && redactedProxySecrets.has(key) && !typed)",
+        ]
+        self.assertEqual([guard for guard in required_guards if guard not in script], [])
+        self.assertNotIn('$("proxyPassword").value = p.password', script)
+        self.assertNotRegex((STATIC / "index.html").read_text(encoding="utf-8"), r"192\.168\.\d+\.\d+")
+
+    def test_public_qa_uses_sanitized_environment_examples(self):
+        geometric = (ROOT / "qa/GEOMETRIC_MOTION_AUDIT.md").read_text(encoding="utf-8")
+        networking = (ROOT / "qa/NETWORK_INTEGRATION_AUDIT.md").read_text(encoding="utf-8")
+        soak = (ROOT / "qa/runtime_soak_300.py").read_text(encoding="utf-8")
+        frontend = (ROOT / "qa/run_frontend_300.mjs").read_text(encoding="utf-8")
+        self.assertIn("<LAN_IP>", geometric)
+        self.assertIn("<TAILSCALE_IP>", geometric)
+        self.assertNotRegex(geometric, r"/var/backups/home-gateway/[a-z0-9_-]+")
+        self.assertIn("example-gateway", networking)
+        self.assertIn('default="192.0.2.15"', soak)
+        self.assertIn('default="100.64.0.1"', soak)
+        self.assertIn('ip: "100.64.0.1"', frontend)
+        self.assertIn('lan_route: "192.0.2.0/24"', frontend)
+
+    def test_install_and_uninstall_are_reversible_and_supply_chain_checked(self):
+        installer = (ROOT / "scripts/install.sh").read_text(encoding="utf-8")
+        integrations = (ROOT / "scripts/install-integrations.sh").read_text(encoding="utf-8")
+        uninstaller = (ROOT / "scripts/uninstall.sh").read_text(encoding="utf-8")
+        entrypoint = (ROOT / "install.sh").read_text(encoding="utf-8")
+        web_unit = (ROOT / "systemd/home-gateway.service").read_text(encoding="utf-8")
+        subscription_unit = (ROOT / "systemd/home-gateway-subscription.service").read_text(encoding="utf-8")
+
+        self.assertIn("sysctl-before-install.env", installer)
+        self.assertIn("SAGERNET_FINGERPRINT=", installer)
+        self.assertIn("pub_count != 1", installer)
+        self.assertIn("--export \"${SAGERNET_FINGERPRINT}\"", installer)
+        self.assertIn("Pin-Priority: -1", installer)
+        self.assertIn("ownership-before-install.json", installer)
+        self.assertIn("/usr/bin/flock -n 9", installer)
+        self.assertIn("ADGUARD_SHA256=", integrations)
+        self.assertIn("SAFE_EXISTING_BINARY", integrations)
+        self.assertIn("ADGUARD_BINARY_BACKUP", integrations)
+        self.assertIn("--noproxy '*'", integrations)
+        self.assertIn("nft delete table inet home_gateway_telemetry", uninstaller)
+        self.assertIn("Home Gateway via Tailscale", uninstaller)
+        self.assertIn("restore_sysctl net.ipv4.ip_forward", uninstaller)
+        self.assertIn("--purge", uninstaller)
+        self.assertIn("ownership-before-install.json", uninstaller)
+        self.assertIn("has_nested_mount", uninstaller)
+        self.assertIn("IPAddressDeny=any", web_unit)
+        self.assertIn("TimeoutStartSec=180s", subscription_unit)
+        self.assertNotIn("bootstrap_from_github", entrypoint)
+        self.assertNotIn("releases/latest", entrypoint)
+
+    def test_existing_wifi_upgrade_is_gated_transactional_and_reversible(self):
+        installer = (ROOT / "scripts/install.sh").read_text(encoding="utf-8")
+        uninstaller = (ROOT / "scripts/uninstall.sh").read_text(encoding="utf-8")
+        helper = (ROOT / "scripts/home-gateway-wifi.py").read_text(encoding="utf-8")
+
+        required_configs = [
+            "/etc/home-gateway-wifi.env",
+            "WIFI_HOSTAPD_CONFIG=${WIFI_CONFIG_DIR}/hostapd.conf",
+            "WIFI_DNSMASQ_CONFIG=${WIFI_CONFIG_DIR}/dnsmasq.conf",
+        ]
+        self.assertTrue(all(path in installer for path in required_configs))
+        self.assertIn("WIFI_EXISTING_COUNT", installer)
+        self.assertIn("WIFI_UPGRADE=0", installer)
+        self.assertNotIn("WIFI_MAC=", installer)
+        self.assertNotIn("WIFI_SSID=", installer)
+        self.assertNotIn("WIFI_PASSPHRASE=", installer)
+        self.assertIn("dnsmasq-base", installer)
+
+        units = [
+            "home-gateway-wifi-network.service",
+            "home-gateway-wifi-ap.service",
+            "home-gateway-wifi-dhcp.service",
+            "home-gateway-wifi-status.service",
+            "home-gateway-wifi-status.timer",
+        ]
+        self.assertTrue(all(installer.count(unit) >= 3 for unit in units))
+        self.assertTrue(all(unit in uninstaller for unit in units))
+        self.assertLess(
+            installer.index("systemctl start home-gateway-wifi-network.service"),
+            installer.index("systemctl start home-gateway-wifi-ap.service"),
+        )
+        self.assertLess(
+            installer.index("systemctl start home-gateway-wifi-ap.service"),
+            installer.index("systemctl start home-gateway-wifi-dhcp.service"),
+        )
+        self.assertLess(
+            installer.index("systemctl start home-gateway-wifi-dhcp.service"),
+            installer.index("systemctl start home-gateway-wifi-status.timer"),
+        )
+        self.assertLess(
+            uninstaller.index("stop_unit home-gateway-wifi-status.timer"),
+            uninstaller.index("stop_unit home-gateway-wifi-network.service"),
+        )
+        self.assertIn("if [[ ${PURGE} -eq 1 ]]; then", uninstaller)
+        self.assertIn("/var/lib/home-gateway-wifi", uninstaller)
+        self.assertIn("# Managed by Home Gateway", helper.splitlines()[:3])
+
 
 if __name__ == "__main__":
     unittest.main()

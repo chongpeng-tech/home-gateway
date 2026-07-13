@@ -1,6 +1,13 @@
 #!/usr/bin/env bash
 
-set -ex
+set -euo pipefail
+
+if [[ "${HG_ALLOW_ARCHIVED_UPSTREAM_BUILD:-0}" != "1" ]]; then
+  echo "Refusing to build the archived v2rayA snapshot: its locked dependencies require a fresh security review." >&2
+  echo "For isolated audit work only, set HG_ALLOW_ARCHIVED_UPSTREAM_BUILD=1 after updating dependencies." >&2
+  exit 2
+fi
+
 CurrentDir="$(pwd)"
 
 if [ -d "$CurrentDir/.git" ]; then

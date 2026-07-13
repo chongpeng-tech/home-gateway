@@ -12,32 +12,23 @@
 - 一台 iPad、手机或电脑，用浏览器打开管理页面；
 - 你自己的代理节点或机场订阅。
 
-## 方法 A：下载发布包后安装
+## 下载、校验、安装
+
+从 [GitHub Releases](https://github.com/chongpeng-tech/home-gateway/releases/latest) 下载同一版本的 `.tar.gz` 和 `.sha256` 文件，然后运行：
 
 ```bash
+sha256sum --ignore-missing -c home-gateway-*.sha256
 tar -xzf home-gateway-*.tar.gz
-cd home-gateway-*
-sudo bash install.sh
-```
-
-如果你还想顺手装远程回家、广告拦截和设备流量统计：
-
-```bash
+cd home-gateway-*/
 sudo bash install.sh --with-integrations
 ```
 
-## 方法 B：从 GitHub 一行安装
+只有看到 `OK` 才继续安装。不要执行来自持续变化的 `main` 分支的 `curl | sudo bash` 命令。
 
-发布到你的 GitHub 仓库后，把下面命令里的 `chongpeng-tech/home-gateway` 换成你的真实仓库：
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/chongpeng-tech/home-gateway/main/install.sh | sudo bash
-```
-
-完整安装：
+如果只需要 8088 管理台和智能分流，把最后一条命令改成：
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/chongpeng-tech/home-gateway/main/install.sh | sudo bash -s -- --with-integrations
+sudo bash install.sh
 ```
 
 ## 安装成功后做什么
@@ -60,3 +51,11 @@ sudo bash uninstall.sh
 ```
 
 卸载脚本只移除栖流管理服务，不会帮你删除 sing-box、ShellCrash、Tailscale 或 AdGuard Home，避免误伤你已有的网络环境。
+
+默认会保留登录和代理配置，方便以后重装；如果确认连配置和备份也不要了：
+
+```bash
+sudo bash uninstall.sh --purge
+```
+
+卸载会恢复安装前记录的 sing-box 文件权限与组成员关系；`--purge` 还会删除由项目创建的无登录服务账户。

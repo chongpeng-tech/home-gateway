@@ -10,7 +10,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 1 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0041,
+      "duration_ms": 0.0024,
       "evidence": "responsive contract matrix"
     },
     {
@@ -18,7 +18,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 2 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0015,
+      "duration_ms": 0.001,
       "evidence": "responsive contract matrix"
     },
     {
@@ -26,7 +26,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 3 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0004,
       "evidence": "responsive contract matrix"
     },
     {
@@ -34,7 +34,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 4 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -42,7 +42,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 5 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -50,7 +50,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 6 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -58,7 +58,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 7 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -66,7 +66,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 8 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -74,7 +74,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 9 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -82,7 +82,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 10 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -90,7 +90,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 11 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -98,7 +98,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 12 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -106,7 +106,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 13 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -114,7 +114,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 14 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -122,7 +122,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 15 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -130,7 +130,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 16 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -138,7 +138,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 17 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -146,7 +146,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 18 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -154,7 +154,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 19 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -162,7 +162,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 20 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -170,7 +170,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 21 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0004,
       "evidence": "responsive contract matrix"
     },
     {
@@ -178,7 +178,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 22 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -186,7 +186,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 23 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -194,7 +194,7 @@
       "track": "frontend",
       "check": "desktop-1280: control 24 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -202,607 +202,607 @@
       "track": "frontend",
       "check": "desktop-1280: control 25 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0004,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 26,
       "track": "frontend",
-      "check": "desktop-1280: button 1 declares behavior",
+      "check": "desktop-1280: control 26 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0015,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 27,
       "track": "frontend",
-      "check": "desktop-1280: button 2 declares behavior",
+      "check": "desktop-1280: button 1 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0011,
+      "duration_ms": 0.0008,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 28,
       "track": "frontend",
-      "check": "desktop-1280: button 3 declares behavior",
+      "check": "desktop-1280: button 2 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0008,
+      "duration_ms": 0.0006,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 29,
       "track": "frontend",
-      "check": "desktop-1280: button 4 declares behavior",
+      "check": "desktop-1280: button 3 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0008,
+      "duration_ms": 0.0004,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 30,
       "track": "frontend",
-      "check": "desktop-1280: button 5 declares behavior",
+      "check": "desktop-1280: button 4 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0011,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 31,
       "track": "frontend",
-      "check": "desktop-1280: button 6 declares behavior",
+      "check": "desktop-1280: button 5 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 32,
       "track": "frontend",
-      "check": "desktop-1280: button 7 declares behavior",
+      "check": "desktop-1280: button 6 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 33,
       "track": "frontend",
-      "check": "desktop-1280: button 8 declares behavior",
+      "check": "desktop-1280: button 7 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0011,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 34,
       "track": "frontend",
-      "check": "desktop-1280: button 9 declares behavior",
+      "check": "desktop-1280: button 8 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 35,
       "track": "frontend",
-      "check": "desktop-1280: button 10 declares behavior",
+      "check": "desktop-1280: button 9 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 36,
       "track": "frontend",
-      "check": "desktop-1280: button 11 declares behavior",
+      "check": "desktop-1280: button 10 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 37,
       "track": "frontend",
-      "check": "desktop-1280: button 12 declares behavior",
+      "check": "desktop-1280: button 11 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0008,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 38,
       "track": "frontend",
-      "check": "desktop-1280: button 13 declares behavior",
+      "check": "desktop-1280: button 12 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 39,
       "track": "frontend",
-      "check": "desktop-1280: button 14 declares behavior",
+      "check": "desktop-1280: button 13 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0008,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 40,
       "track": "frontend",
-      "check": "desktop-1280: button 15 declares behavior",
+      "check": "desktop-1280: button 14 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 41,
       "track": "frontend",
-      "check": "desktop-1280: button 16 declares behavior",
+      "check": "desktop-1280: button 15 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0008,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 42,
       "track": "frontend",
-      "check": "desktop-1280: button 17 declares behavior",
+      "check": "desktop-1280: button 16 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 43,
       "track": "frontend",
-      "check": "desktop-1280: button 18 declares behavior",
+      "check": "desktop-1280: button 17 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 44,
       "track": "frontend",
-      "check": "desktop-1280: button 19 declares behavior",
+      "check": "desktop-1280: button 18 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 45,
       "track": "frontend",
-      "check": "desktop-1280: button 20 declares behavior",
+      "check": "desktop-1280: button 19 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 46,
       "track": "frontend",
-      "check": "desktop-1280: button 21 declares behavior",
+      "check": "desktop-1280: button 20 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 47,
       "track": "frontend",
-      "check": "desktop-1280: button 22 declares behavior",
+      "check": "desktop-1280: button 21 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 48,
       "track": "frontend",
-      "check": "desktop-1280: button 23 declares behavior",
+      "check": "desktop-1280: button 22 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 49,
       "track": "frontend",
-      "check": "desktop-1280: button 24 declares behavior",
+      "check": "desktop-1280: button 23 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 50,
       "track": "frontend",
-      "check": "desktop-1280: button 25 declares behavior",
+      "check": "desktop-1280: button 24 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 51,
       "track": "frontend",
-      "check": "desktop-1280: button 26 declares behavior",
+      "check": "desktop-1280: button 25 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 52,
       "track": "frontend",
-      "check": "desktop-1280: button 27 declares behavior",
+      "check": "desktop-1280: button 26 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 53,
       "track": "frontend",
-      "check": "desktop-1280: button 28 declares behavior",
+      "check": "desktop-1280: button 27 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 54,
       "track": "frontend",
-      "check": "desktop-1280: button 29 declares behavior",
+      "check": "desktop-1280: button 28 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 55,
       "track": "frontend",
-      "check": "desktop-1280: button 30 declares behavior",
+      "check": "desktop-1280: button 29 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 56,
       "track": "frontend",
-      "check": "desktop-1280: button 31 declares behavior",
+      "check": "desktop-1280: button 30 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 57,
       "track": "frontend",
-      "check": "desktop-1280: button 32 declares behavior",
+      "check": "desktop-1280: button 31 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 58,
       "track": "frontend",
-      "check": "desktop-1280: button 33 declares behavior",
+      "check": "desktop-1280: button 32 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 59,
       "track": "frontend",
-      "check": "desktop-1280: button 34 declares behavior",
+      "check": "desktop-1280: button 33 declares behavior",
       "status": "passed",
-      "duration_ms": 0.001,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 60,
       "track": "frontend",
-      "check": "desktop-1280: button 35 declares behavior",
+      "check": "desktop-1280: button 34 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 61,
       "track": "frontend",
-      "check": "desktop-1280: button 36 declares behavior",
+      "check": "desktop-1280: button 35 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 62,
       "track": "frontend",
-      "check": "desktop-1280: button 37 declares behavior",
+      "check": "desktop-1280: button 36 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 63,
       "track": "frontend",
-      "check": "desktop-1280: button 38 declares behavior",
+      "check": "desktop-1280: button 37 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 64,
       "track": "frontend",
-      "check": "desktop-1280: button 39 declares behavior",
+      "check": "desktop-1280: button 38 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0004,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 65,
       "track": "frontend",
-      "check": "desktop-1280: element id flowCanvas is unique",
+      "check": "desktop-1280: button 39 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0052,
+      "duration_ms": 0.0004,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 66,
       "track": "frontend",
-      "check": "desktop-1280: element id login is unique",
+      "check": "desktop-1280: button 40 declares behavior",
       "status": "passed",
-      "duration_ms": 0.003,
+      "duration_ms": 0.0004,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 67,
       "track": "frontend",
-      "check": "desktop-1280: element id matrixCanvas is unique",
+      "check": "desktop-1280: button 41 declares behavior",
       "status": "passed",
-      "duration_ms": 0.003,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 68,
       "track": "frontend",
-      "check": "desktop-1280: element id matrixRate is unique",
+      "check": "desktop-1280: button 42 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 69,
       "track": "frontend",
-      "check": "desktop-1280: element id matrixPackets is unique",
+      "check": "desktop-1280: button 43 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0029,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 70,
       "track": "frontend",
-      "check": "desktop-1280: element id matrixRoute is unique",
+      "check": "desktop-1280: button 44 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 71,
       "track": "frontend",
-      "check": "desktop-1280: element id loginForm is unique",
+      "check": "desktop-1280: element id flowCanvas is unique",
       "status": "passed",
-      "duration_ms": 0.0029,
+      "duration_ms": 0.0025,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 72,
       "track": "frontend",
-      "check": "desktop-1280: element id loginPassword is unique",
+      "check": "desktop-1280: element id login is unique",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0016,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 73,
       "track": "frontend",
-      "check": "desktop-1280: element id loginPasswordToggle is unique",
+      "check": "desktop-1280: element id matrixCanvas is unique",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0017,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 74,
       "track": "frontend",
-      "check": "desktop-1280: element id loginError is unique",
+      "check": "desktop-1280: element id matrixRate is unique",
       "status": "passed",
-      "duration_ms": 0.003,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 75,
       "track": "frontend",
-      "check": "desktop-1280: element id loginSubmit is unique",
+      "check": "desktop-1280: element id matrixPackets is unique",
       "status": "passed",
-      "duration_ms": 0.003,
+      "duration_ms": 0.0013,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 76,
       "track": "frontend",
-      "check": "desktop-1280: element id app is unique",
+      "check": "desktop-1280: element id matrixRoute is unique",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 77,
       "track": "frontend",
-      "check": "desktop-1280: element id mobileMore is unique",
+      "check": "desktop-1280: element id loginForm is unique",
       "status": "passed",
-      "duration_ms": 0.0031,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 78,
       "track": "frontend",
-      "check": "desktop-1280: element id logout is unique",
+      "check": "desktop-1280: element id loginPassword is unique",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 79,
       "track": "frontend",
-      "check": "desktop-1280: element id mainContent is unique",
+      "check": "desktop-1280: element id loginPasswordToggle is unique",
       "status": "passed",
-      "duration_ms": 0.0029,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 80,
       "track": "frontend",
-      "check": "desktop-1280: element id contextSection is unique",
+      "check": "desktop-1280: element id loginError is unique",
       "status": "passed",
-      "duration_ms": 0.0025,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 81,
       "track": "frontend",
-      "check": "desktop-1280: element id pageGreeting is unique",
+      "check": "desktop-1280: element id loginSubmit is unique",
       "status": "passed",
-      "duration_ms": 0.003,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 82,
       "track": "frontend",
-      "check": "desktop-1280: element id pageTitle is unique",
+      "check": "desktop-1280: element id app is unique",
       "status": "passed",
-      "duration_ms": 0.0031,
+      "duration_ms": 0.0013,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 83,
       "track": "frontend",
-      "check": "desktop-1280: element id pageSubtitle is unique",
+      "check": "desktop-1280: element id mobileMore is unique",
       "status": "passed",
-      "duration_ms": 0.0026,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 84,
       "track": "frontend",
-      "check": "desktop-1280: element id clock is unique",
+      "check": "desktop-1280: element id logout is unique",
       "status": "passed",
-      "duration_ms": 0.0025,
+      "duration_ms": 0.0012,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 85,
       "track": "frontend",
-      "check": "desktop-1280: element id motionToggle is unique",
+      "check": "desktop-1280: element id mainContent is unique",
       "status": "passed",
-      "duration_ms": 0.0029,
+      "duration_ms": 0.0013,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 86,
       "track": "frontend",
-      "check": "desktop-1280: element id themeToggle is unique",
+      "check": "desktop-1280: element id contextSection is unique",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0013,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 87,
       "track": "frontend",
-      "check": "desktop-1280: element id themeIconUse is unique",
+      "check": "desktop-1280: element id pageGreeting is unique",
       "status": "passed",
-      "duration_ms": 0.0031,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 88,
       "track": "frontend",
-      "check": "desktop-1280: element id refresh is unique",
+      "check": "desktop-1280: element id pageTitle is unique",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0013,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 89,
       "track": "frontend",
-      "check": "desktop-1280: element id dashboard is unique",
+      "check": "desktop-1280: element id pageSubtitle is unique",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 90,
       "track": "frontend",
-      "check": "desktop-1280: element id heroStatus is unique",
+      "check": "desktop-1280: element id clock is unique",
       "status": "passed",
-      "duration_ms": 0.0031,
+      "duration_ms": 0.0013,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 91,
       "track": "frontend",
-      "check": "desktop-1280: element id heroGreeting is unique",
+      "check": "desktop-1280: element id motionToggle is unique",
       "status": "passed",
-      "duration_ms": 0.0029,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 92,
       "track": "frontend",
-      "check": "desktop-1280: element id heroHeadline is unique",
+      "check": "desktop-1280: element id themeToggle is unique",
       "status": "passed",
-      "duration_ms": 0.0031,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 93,
       "track": "frontend",
-      "check": "desktop-1280: element id testNetwork is unique",
+      "check": "desktop-1280: element id themeIconUse is unique",
       "status": "passed",
-      "duration_ms": 0.003,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 94,
       "track": "frontend",
-      "check": "desktop-1280: element id serviceState is unique",
+      "check": "desktop-1280: element id refresh is unique",
       "status": "passed",
-      "duration_ms": 0.003,
+      "duration_ms": 0.0012,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 95,
       "track": "frontend",
-      "check": "desktop-1280: element id serviceHint is unique",
+      "check": "desktop-1280: element id globalHealthDot is unique",
       "status": "passed",
-      "duration_ms": 0.0029,
+      "duration_ms": 0.0013,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 96,
       "track": "frontend",
-      "check": "desktop-1280: element id forwardState is unique",
+      "check": "desktop-1280: element id globalHealth is unique",
       "status": "passed",
-      "duration_ms": 0.003,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 97,
       "track": "frontend",
-      "check": "desktop-1280: element id nodeState is unique",
+      "check": "desktop-1280: element id globalMode is unique",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0013,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 98,
       "track": "frontend",
-      "check": "desktop-1280: element id nodeHint is unique",
+      "check": "desktop-1280: element id globalNode is unique",
       "status": "passed",
-      "duration_ms": 0.003,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 99,
       "track": "frontend",
-      "check": "desktop-1280: element id ruleCoverage is unique",
+      "check": "desktop-1280: element id dashboard is unique",
       "status": "passed",
-      "duration_ms": 0.0032,
+      "duration_ms": 0.0013,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 100,
       "track": "frontend",
-      "check": "desktop-1280: element id restartService is unique",
+      "check": "desktop-1280: element id heroStatus is unique",
       "status": "passed",
-      "duration_ms": 0.0029,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
@@ -810,7 +810,7 @@
       "track": "frontend",
       "check": "ipad-820: control 1 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0008,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -818,7 +818,7 @@
       "track": "frontend",
       "check": "ipad-820: control 2 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -826,7 +826,7 @@
       "track": "frontend",
       "check": "ipad-820: control 3 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -834,7 +834,7 @@
       "track": "frontend",
       "check": "ipad-820: control 4 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0008,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -842,7 +842,7 @@
       "track": "frontend",
       "check": "ipad-820: control 5 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -850,7 +850,7 @@
       "track": "frontend",
       "check": "ipad-820: control 6 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -858,7 +858,7 @@
       "track": "frontend",
       "check": "ipad-820: control 7 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -866,7 +866,7 @@
       "track": "frontend",
       "check": "ipad-820: control 8 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -874,7 +874,7 @@
       "track": "frontend",
       "check": "ipad-820: control 9 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -882,7 +882,7 @@
       "track": "frontend",
       "check": "ipad-820: control 10 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -890,7 +890,7 @@
       "track": "frontend",
       "check": "ipad-820: control 11 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -898,7 +898,7 @@
       "track": "frontend",
       "check": "ipad-820: control 12 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -906,7 +906,7 @@
       "track": "frontend",
       "check": "ipad-820: control 13 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -914,7 +914,7 @@
       "track": "frontend",
       "check": "ipad-820: control 14 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -922,7 +922,7 @@
       "track": "frontend",
       "check": "ipad-820: control 15 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -930,7 +930,7 @@
       "track": "frontend",
       "check": "ipad-820: control 16 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -938,7 +938,7 @@
       "track": "frontend",
       "check": "ipad-820: control 17 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -946,7 +946,7 @@
       "track": "frontend",
       "check": "ipad-820: control 18 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -954,7 +954,7 @@
       "track": "frontend",
       "check": "ipad-820: control 19 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -962,7 +962,7 @@
       "track": "frontend",
       "check": "ipad-820: control 20 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -970,7 +970,7 @@
       "track": "frontend",
       "check": "ipad-820: control 21 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -978,7 +978,7 @@
       "track": "frontend",
       "check": "ipad-820: control 22 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -986,7 +986,7 @@
       "track": "frontend",
       "check": "ipad-820: control 23 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0004,
       "evidence": "responsive contract matrix"
     },
     {
@@ -994,7 +994,7 @@
       "track": "frontend",
       "check": "ipad-820: control 24 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0004,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1002,607 +1002,607 @@
       "track": "frontend",
       "check": "ipad-820: control 25 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0013,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 126,
       "track": "frontend",
-      "check": "ipad-820: button 1 declares behavior",
+      "check": "ipad-820: control 26 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0009,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 127,
       "track": "frontend",
-      "check": "ipad-820: button 2 declares behavior",
+      "check": "ipad-820: button 1 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 128,
       "track": "frontend",
-      "check": "ipad-820: button 3 declares behavior",
+      "check": "ipad-820: button 2 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 129,
       "track": "frontend",
-      "check": "ipad-820: button 4 declares behavior",
+      "check": "ipad-820: button 3 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0008,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 130,
       "track": "frontend",
-      "check": "ipad-820: button 5 declares behavior",
+      "check": "ipad-820: button 4 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 131,
       "track": "frontend",
-      "check": "ipad-820: button 6 declares behavior",
+      "check": "ipad-820: button 5 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 132,
       "track": "frontend",
-      "check": "ipad-820: button 7 declares behavior",
+      "check": "ipad-820: button 6 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 133,
       "track": "frontend",
-      "check": "ipad-820: button 8 declares behavior",
+      "check": "ipad-820: button 7 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0018,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 134,
       "track": "frontend",
-      "check": "ipad-820: button 9 declares behavior",
+      "check": "ipad-820: button 8 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 135,
       "track": "frontend",
-      "check": "ipad-820: button 10 declares behavior",
+      "check": "ipad-820: button 9 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 136,
       "track": "frontend",
-      "check": "ipad-820: button 11 declares behavior",
+      "check": "ipad-820: button 10 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 137,
       "track": "frontend",
-      "check": "ipad-820: button 12 declares behavior",
+      "check": "ipad-820: button 11 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 138,
       "track": "frontend",
-      "check": "ipad-820: button 13 declares behavior",
+      "check": "ipad-820: button 12 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 139,
       "track": "frontend",
-      "check": "ipad-820: button 14 declares behavior",
+      "check": "ipad-820: button 13 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 140,
       "track": "frontend",
-      "check": "ipad-820: button 15 declares behavior",
+      "check": "ipad-820: button 14 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 141,
       "track": "frontend",
-      "check": "ipad-820: button 16 declares behavior",
+      "check": "ipad-820: button 15 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 142,
       "track": "frontend",
-      "check": "ipad-820: button 17 declares behavior",
+      "check": "ipad-820: button 16 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 143,
       "track": "frontend",
-      "check": "ipad-820: button 18 declares behavior",
+      "check": "ipad-820: button 17 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 144,
       "track": "frontend",
-      "check": "ipad-820: button 19 declares behavior",
+      "check": "ipad-820: button 18 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 145,
       "track": "frontend",
-      "check": "ipad-820: button 20 declares behavior",
+      "check": "ipad-820: button 19 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 146,
       "track": "frontend",
-      "check": "ipad-820: button 21 declares behavior",
+      "check": "ipad-820: button 20 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 147,
       "track": "frontend",
-      "check": "ipad-820: button 22 declares behavior",
+      "check": "ipad-820: button 21 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 148,
       "track": "frontend",
-      "check": "ipad-820: button 23 declares behavior",
+      "check": "ipad-820: button 22 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0008,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 149,
       "track": "frontend",
-      "check": "ipad-820: button 24 declares behavior",
+      "check": "ipad-820: button 23 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 150,
       "track": "frontend",
-      "check": "ipad-820: button 25 declares behavior",
+      "check": "ipad-820: button 24 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 151,
       "track": "frontend",
-      "check": "ipad-820: button 26 declares behavior",
+      "check": "ipad-820: button 25 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 152,
       "track": "frontend",
-      "check": "ipad-820: button 27 declares behavior",
+      "check": "ipad-820: button 26 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 153,
       "track": "frontend",
-      "check": "ipad-820: button 28 declares behavior",
+      "check": "ipad-820: button 27 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 154,
       "track": "frontend",
-      "check": "ipad-820: button 29 declares behavior",
+      "check": "ipad-820: button 28 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 155,
       "track": "frontend",
-      "check": "ipad-820: button 30 declares behavior",
+      "check": "ipad-820: button 29 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 156,
       "track": "frontend",
-      "check": "ipad-820: button 31 declares behavior",
+      "check": "ipad-820: button 30 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 157,
       "track": "frontend",
-      "check": "ipad-820: button 32 declares behavior",
+      "check": "ipad-820: button 31 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 158,
       "track": "frontend",
-      "check": "ipad-820: button 33 declares behavior",
+      "check": "ipad-820: button 32 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 159,
       "track": "frontend",
-      "check": "ipad-820: button 34 declares behavior",
+      "check": "ipad-820: button 33 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 160,
       "track": "frontend",
-      "check": "ipad-820: button 35 declares behavior",
+      "check": "ipad-820: button 34 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 161,
       "track": "frontend",
-      "check": "ipad-820: button 36 declares behavior",
+      "check": "ipad-820: button 35 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 162,
       "track": "frontend",
-      "check": "ipad-820: button 37 declares behavior",
+      "check": "ipad-820: button 36 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 163,
       "track": "frontend",
-      "check": "ipad-820: button 38 declares behavior",
+      "check": "ipad-820: button 37 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 164,
       "track": "frontend",
-      "check": "ipad-820: button 39 declares behavior",
+      "check": "ipad-820: button 38 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 165,
       "track": "frontend",
-      "check": "ipad-820: element id flowCanvas is unique",
+      "check": "ipad-820: button 39 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0031,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 166,
       "track": "frontend",
-      "check": "ipad-820: element id login is unique",
+      "check": "ipad-820: button 40 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 167,
       "track": "frontend",
-      "check": "ipad-820: element id matrixCanvas is unique",
+      "check": "ipad-820: button 41 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0031,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 168,
       "track": "frontend",
-      "check": "ipad-820: element id matrixRate is unique",
+      "check": "ipad-820: button 42 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0039,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 169,
       "track": "frontend",
-      "check": "ipad-820: element id matrixPackets is unique",
+      "check": "ipad-820: button 43 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0027,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 170,
       "track": "frontend",
-      "check": "ipad-820: element id matrixRoute is unique",
+      "check": "ipad-820: button 44 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 171,
       "track": "frontend",
-      "check": "ipad-820: element id loginForm is unique",
+      "check": "ipad-820: element id flowCanvas is unique",
       "status": "passed",
-      "duration_ms": 0.0027,
+      "duration_ms": 0.0016,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 172,
       "track": "frontend",
-      "check": "ipad-820: element id loginPassword is unique",
+      "check": "ipad-820: element id login is unique",
       "status": "passed",
-      "duration_ms": 0.0026,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 173,
       "track": "frontend",
-      "check": "ipad-820: element id loginPasswordToggle is unique",
+      "check": "ipad-820: element id matrixCanvas is unique",
       "status": "passed",
-      "duration_ms": 0.0023,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 174,
       "track": "frontend",
-      "check": "ipad-820: element id loginError is unique",
+      "check": "ipad-820: element id matrixRate is unique",
       "status": "passed",
-      "duration_ms": 0.0027,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 175,
       "track": "frontend",
-      "check": "ipad-820: element id loginSubmit is unique",
+      "check": "ipad-820: element id matrixPackets is unique",
       "status": "passed",
-      "duration_ms": 0.0027,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 176,
       "track": "frontend",
-      "check": "ipad-820: element id app is unique",
+      "check": "ipad-820: element id matrixRoute is unique",
       "status": "passed",
-      "duration_ms": 0.0024,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 177,
       "track": "frontend",
-      "check": "ipad-820: element id mobileMore is unique",
+      "check": "ipad-820: element id loginForm is unique",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 178,
       "track": "frontend",
-      "check": "ipad-820: element id logout is unique",
+      "check": "ipad-820: element id loginPassword is unique",
       "status": "passed",
-      "duration_ms": 0.0024,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 179,
       "track": "frontend",
-      "check": "ipad-820: element id mainContent is unique",
+      "check": "ipad-820: element id loginPasswordToggle is unique",
       "status": "passed",
-      "duration_ms": 0.0027,
+      "duration_ms": 0.0013,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 180,
       "track": "frontend",
-      "check": "ipad-820: element id contextSection is unique",
+      "check": "ipad-820: element id loginError is unique",
       "status": "passed",
-      "duration_ms": 0.0029,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 181,
       "track": "frontend",
-      "check": "ipad-820: element id pageGreeting is unique",
+      "check": "ipad-820: element id loginSubmit is unique",
       "status": "passed",
-      "duration_ms": 0.003,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 182,
       "track": "frontend",
-      "check": "ipad-820: element id pageTitle is unique",
+      "check": "ipad-820: element id app is unique",
       "status": "passed",
-      "duration_ms": 0.0027,
+      "duration_ms": 0.0013,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 183,
       "track": "frontend",
-      "check": "ipad-820: element id pageSubtitle is unique",
+      "check": "ipad-820: element id mobileMore is unique",
       "status": "passed",
-      "duration_ms": 0.0029,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 184,
       "track": "frontend",
-      "check": "ipad-820: element id clock is unique",
+      "check": "ipad-820: element id logout is unique",
       "status": "passed",
-      "duration_ms": 0.0027,
+      "duration_ms": 0.0013,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 185,
       "track": "frontend",
-      "check": "ipad-820: element id motionToggle is unique",
+      "check": "ipad-820: element id mainContent is unique",
       "status": "passed",
-      "duration_ms": 0.004,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 186,
       "track": "frontend",
-      "check": "ipad-820: element id themeToggle is unique",
+      "check": "ipad-820: element id contextSection is unique",
       "status": "passed",
-      "duration_ms": 0.0023,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 187,
       "track": "frontend",
-      "check": "ipad-820: element id themeIconUse is unique",
+      "check": "ipad-820: element id pageGreeting is unique",
       "status": "passed",
-      "duration_ms": 0.0027,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 188,
       "track": "frontend",
-      "check": "ipad-820: element id refresh is unique",
+      "check": "ipad-820: element id pageTitle is unique",
       "status": "passed",
-      "duration_ms": 0.0023,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 189,
       "track": "frontend",
-      "check": "ipad-820: element id dashboard is unique",
+      "check": "ipad-820: element id pageSubtitle is unique",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 190,
       "track": "frontend",
-      "check": "ipad-820: element id heroStatus is unique",
+      "check": "ipad-820: element id clock is unique",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0013,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 191,
       "track": "frontend",
-      "check": "ipad-820: element id heroGreeting is unique",
+      "check": "ipad-820: element id motionToggle is unique",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 192,
       "track": "frontend",
-      "check": "ipad-820: element id heroHeadline is unique",
+      "check": "ipad-820: element id themeToggle is unique",
       "status": "passed",
-      "duration_ms": 0.0027,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 193,
       "track": "frontend",
-      "check": "ipad-820: element id testNetwork is unique",
+      "check": "ipad-820: element id themeIconUse is unique",
       "status": "passed",
-      "duration_ms": 0.0027,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 194,
       "track": "frontend",
-      "check": "ipad-820: element id serviceState is unique",
+      "check": "ipad-820: element id refresh is unique",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0013,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 195,
       "track": "frontend",
-      "check": "ipad-820: element id serviceHint is unique",
+      "check": "ipad-820: element id globalHealthDot is unique",
       "status": "passed",
-      "duration_ms": 0.0025,
+      "duration_ms": 0.0013,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 196,
       "track": "frontend",
-      "check": "ipad-820: element id forwardState is unique",
+      "check": "ipad-820: element id globalHealth is unique",
       "status": "passed",
-      "duration_ms": 0.0029,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 197,
       "track": "frontend",
-      "check": "ipad-820: element id nodeState is unique",
+      "check": "ipad-820: element id globalMode is unique",
       "status": "passed",
-      "duration_ms": 0.0026,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 198,
       "track": "frontend",
-      "check": "ipad-820: element id nodeHint is unique",
+      "check": "ipad-820: element id globalNode is unique",
       "status": "passed",
-      "duration_ms": 0.0024,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 199,
       "track": "frontend",
-      "check": "ipad-820: element id ruleCoverage is unique",
+      "check": "ipad-820: element id dashboard is unique",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 200,
       "track": "frontend",
-      "check": "ipad-820: element id restartService is unique",
+      "check": "ipad-820: element id heroStatus is unique",
       "status": "passed",
-      "duration_ms": 0.0027,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1610,7 +1610,7 @@
       "track": "frontend",
       "check": "mobile-390: control 1 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1618,7 +1618,7 @@
       "track": "frontend",
       "check": "mobile-390: control 2 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1634,7 +1634,7 @@
       "track": "frontend",
       "check": "mobile-390: control 4 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1642,7 +1642,7 @@
       "track": "frontend",
       "check": "mobile-390: control 5 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1650,7 +1650,7 @@
       "track": "frontend",
       "check": "mobile-390: control 6 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1658,7 +1658,7 @@
       "track": "frontend",
       "check": "mobile-390: control 7 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1666,7 +1666,7 @@
       "track": "frontend",
       "check": "mobile-390: control 8 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1674,7 +1674,7 @@
       "track": "frontend",
       "check": "mobile-390: control 9 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1682,7 +1682,7 @@
       "track": "frontend",
       "check": "mobile-390: control 10 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1690,7 +1690,7 @@
       "track": "frontend",
       "check": "mobile-390: control 11 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1698,7 +1698,7 @@
       "track": "frontend",
       "check": "mobile-390: control 12 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1706,7 +1706,7 @@
       "track": "frontend",
       "check": "mobile-390: control 13 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1714,7 +1714,7 @@
       "track": "frontend",
       "check": "mobile-390: control 14 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1722,7 +1722,7 @@
       "track": "frontend",
       "check": "mobile-390: control 15 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1730,7 +1730,7 @@
       "track": "frontend",
       "check": "mobile-390: control 16 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1738,7 +1738,7 @@
       "track": "frontend",
       "check": "mobile-390: control 17 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1746,7 +1746,7 @@
       "track": "frontend",
       "check": "mobile-390: control 18 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1754,7 +1754,7 @@
       "track": "frontend",
       "check": "mobile-390: control 19 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1762,7 +1762,7 @@
       "track": "frontend",
       "check": "mobile-390: control 20 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1770,7 +1770,7 @@
       "track": "frontend",
       "check": "mobile-390: control 21 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1778,7 +1778,7 @@
       "track": "frontend",
       "check": "mobile-390: control 22 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1786,7 +1786,7 @@
       "track": "frontend",
       "check": "mobile-390: control 23 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1794,7 +1794,7 @@
       "track": "frontend",
       "check": "mobile-390: control 24 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
@@ -1802,607 +1802,607 @@
       "track": "frontend",
       "check": "mobile-390: control 25 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 226,
       "track": "frontend",
-      "check": "mobile-390: button 1 declares behavior",
+      "check": "mobile-390: control 26 has explicit label and id",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 227,
       "track": "frontend",
-      "check": "mobile-390: button 2 declares behavior",
+      "check": "mobile-390: button 1 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 228,
       "track": "frontend",
-      "check": "mobile-390: button 3 declares behavior",
+      "check": "mobile-390: button 2 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 229,
       "track": "frontend",
-      "check": "mobile-390: button 4 declares behavior",
+      "check": "mobile-390: button 3 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 230,
       "track": "frontend",
-      "check": "mobile-390: button 5 declares behavior",
+      "check": "mobile-390: button 4 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 231,
       "track": "frontend",
-      "check": "mobile-390: button 6 declares behavior",
+      "check": "mobile-390: button 5 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 232,
       "track": "frontend",
-      "check": "mobile-390: button 7 declares behavior",
+      "check": "mobile-390: button 6 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 233,
       "track": "frontend",
-      "check": "mobile-390: button 8 declares behavior",
+      "check": "mobile-390: button 7 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 234,
       "track": "frontend",
-      "check": "mobile-390: button 9 declares behavior",
+      "check": "mobile-390: button 8 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 235,
       "track": "frontend",
-      "check": "mobile-390: button 10 declares behavior",
+      "check": "mobile-390: button 9 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 236,
       "track": "frontend",
-      "check": "mobile-390: button 11 declares behavior",
+      "check": "mobile-390: button 10 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 237,
       "track": "frontend",
-      "check": "mobile-390: button 12 declares behavior",
+      "check": "mobile-390: button 11 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 238,
       "track": "frontend",
-      "check": "mobile-390: button 13 declares behavior",
+      "check": "mobile-390: button 12 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 239,
       "track": "frontend",
-      "check": "mobile-390: button 14 declares behavior",
+      "check": "mobile-390: button 13 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 240,
       "track": "frontend",
-      "check": "mobile-390: button 15 declares behavior",
+      "check": "mobile-390: button 14 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 241,
       "track": "frontend",
-      "check": "mobile-390: button 16 declares behavior",
+      "check": "mobile-390: button 15 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 242,
       "track": "frontend",
-      "check": "mobile-390: button 17 declares behavior",
+      "check": "mobile-390: button 16 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 243,
       "track": "frontend",
-      "check": "mobile-390: button 18 declares behavior",
+      "check": "mobile-390: button 17 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 244,
       "track": "frontend",
-      "check": "mobile-390: button 19 declares behavior",
+      "check": "mobile-390: button 18 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 245,
       "track": "frontend",
-      "check": "mobile-390: button 20 declares behavior",
+      "check": "mobile-390: button 19 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 246,
       "track": "frontend",
-      "check": "mobile-390: button 21 declares behavior",
+      "check": "mobile-390: button 20 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 247,
       "track": "frontend",
-      "check": "mobile-390: button 22 declares behavior",
+      "check": "mobile-390: button 21 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0004,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 248,
       "track": "frontend",
-      "check": "mobile-390: button 23 declares behavior",
+      "check": "mobile-390: button 22 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 249,
       "track": "frontend",
-      "check": "mobile-390: button 24 declares behavior",
+      "check": "mobile-390: button 23 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 250,
       "track": "frontend",
-      "check": "mobile-390: button 25 declares behavior",
+      "check": "mobile-390: button 24 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 251,
       "track": "frontend",
-      "check": "mobile-390: button 26 declares behavior",
+      "check": "mobile-390: button 25 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 252,
       "track": "frontend",
-      "check": "mobile-390: button 27 declares behavior",
+      "check": "mobile-390: button 26 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 253,
       "track": "frontend",
-      "check": "mobile-390: button 28 declares behavior",
+      "check": "mobile-390: button 27 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 254,
       "track": "frontend",
-      "check": "mobile-390: button 29 declares behavior",
+      "check": "mobile-390: button 28 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 255,
       "track": "frontend",
-      "check": "mobile-390: button 30 declares behavior",
+      "check": "mobile-390: button 29 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 256,
       "track": "frontend",
-      "check": "mobile-390: button 31 declares behavior",
+      "check": "mobile-390: button 30 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 257,
       "track": "frontend",
-      "check": "mobile-390: button 32 declares behavior",
+      "check": "mobile-390: button 31 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0008,
+      "duration_ms": 0.0004,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 258,
       "track": "frontend",
-      "check": "mobile-390: button 33 declares behavior",
+      "check": "mobile-390: button 32 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 259,
       "track": "frontend",
-      "check": "mobile-390: button 34 declares behavior",
+      "check": "mobile-390: button 33 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 260,
       "track": "frontend",
-      "check": "mobile-390: button 35 declares behavior",
+      "check": "mobile-390: button 34 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0007,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 261,
       "track": "frontend",
-      "check": "mobile-390: button 36 declares behavior",
+      "check": "mobile-390: button 35 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 262,
       "track": "frontend",
-      "check": "mobile-390: button 37 declares behavior",
+      "check": "mobile-390: button 36 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0005,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 263,
       "track": "frontend",
-      "check": "mobile-390: button 38 declares behavior",
+      "check": "mobile-390: button 37 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 264,
       "track": "frontend",
-      "check": "mobile-390: button 39 declares behavior",
+      "check": "mobile-390: button 38 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0006,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 265,
       "track": "frontend",
-      "check": "mobile-390: element id flowCanvas is unique",
+      "check": "mobile-390: button 39 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0034,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 266,
       "track": "frontend",
-      "check": "mobile-390: element id login is unique",
+      "check": "mobile-390: button 40 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0029,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 267,
       "track": "frontend",
-      "check": "mobile-390: element id matrixCanvas is unique",
+      "check": "mobile-390: button 41 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0042,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 268,
       "track": "frontend",
-      "check": "mobile-390: element id matrixRate is unique",
+      "check": "mobile-390: button 42 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0002,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 269,
       "track": "frontend",
-      "check": "mobile-390: element id matrixPackets is unique",
+      "check": "mobile-390: button 43 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0025,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 270,
       "track": "frontend",
-      "check": "mobile-390: element id matrixRoute is unique",
+      "check": "mobile-390: button 44 declares behavior",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0003,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 271,
       "track": "frontend",
-      "check": "mobile-390: element id loginForm is unique",
+      "check": "mobile-390: element id flowCanvas is unique",
       "status": "passed",
-      "duration_ms": 0.0027,
+      "duration_ms": 0.0016,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 272,
       "track": "frontend",
-      "check": "mobile-390: element id loginPassword is unique",
+      "check": "mobile-390: element id login is unique",
       "status": "passed",
-      "duration_ms": 0.0027,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 273,
       "track": "frontend",
-      "check": "mobile-390: element id loginPasswordToggle is unique",
+      "check": "mobile-390: element id matrixCanvas is unique",
       "status": "passed",
-      "duration_ms": 0.0026,
+      "duration_ms": 0.0016,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 274,
       "track": "frontend",
-      "check": "mobile-390: element id loginError is unique",
+      "check": "mobile-390: element id matrixRate is unique",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0016,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 275,
       "track": "frontend",
-      "check": "mobile-390: element id loginSubmit is unique",
+      "check": "mobile-390: element id matrixPackets is unique",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 276,
       "track": "frontend",
-      "check": "mobile-390: element id app is unique",
+      "check": "mobile-390: element id matrixRoute is unique",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 277,
       "track": "frontend",
-      "check": "mobile-390: element id mobileMore is unique",
+      "check": "mobile-390: element id loginForm is unique",
       "status": "passed",
-      "duration_ms": 0.003,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 278,
       "track": "frontend",
-      "check": "mobile-390: element id logout is unique",
+      "check": "mobile-390: element id loginPassword is unique",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 279,
       "track": "frontend",
-      "check": "mobile-390: element id mainContent is unique",
+      "check": "mobile-390: element id loginPasswordToggle is unique",
       "status": "passed",
-      "duration_ms": 0.0029,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 280,
       "track": "frontend",
-      "check": "mobile-390: element id contextSection is unique",
+      "check": "mobile-390: element id loginError is unique",
       "status": "passed",
-      "duration_ms": 0.0028,
+      "duration_ms": 0.0016,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 281,
       "track": "frontend",
-      "check": "mobile-390: element id pageGreeting is unique",
+      "check": "mobile-390: element id loginSubmit is unique",
       "status": "passed",
-      "duration_ms": 0.0032,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 282,
       "track": "frontend",
-      "check": "mobile-390: element id pageTitle is unique",
+      "check": "mobile-390: element id app is unique",
       "status": "passed",
-      "duration_ms": 0.0029,
+      "duration_ms": 0.0013,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 283,
       "track": "frontend",
-      "check": "mobile-390: element id pageSubtitle is unique",
+      "check": "mobile-390: element id mobileMore is unique",
       "status": "passed",
-      "duration_ms": 0.0031,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 284,
       "track": "frontend",
-      "check": "mobile-390: element id clock is unique",
+      "check": "mobile-390: element id logout is unique",
       "status": "passed",
-      "duration_ms": 0.0031,
+      "duration_ms": 0.0012,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 285,
       "track": "frontend",
-      "check": "mobile-390: element id motionToggle is unique",
+      "check": "mobile-390: element id mainContent is unique",
       "status": "passed",
-      "duration_ms": 0.0033,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 286,
       "track": "frontend",
-      "check": "mobile-390: element id themeToggle is unique",
+      "check": "mobile-390: element id contextSection is unique",
       "status": "passed",
-      "duration_ms": 0.0031,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 287,
       "track": "frontend",
-      "check": "mobile-390: element id themeIconUse is unique",
+      "check": "mobile-390: element id pageGreeting is unique",
       "status": "passed",
-      "duration_ms": 0.0043,
+      "duration_ms": 0.0016,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 288,
       "track": "frontend",
-      "check": "mobile-390: element id refresh is unique",
+      "check": "mobile-390: element id pageTitle is unique",
       "status": "passed",
-      "duration_ms": 0.0029,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 289,
       "track": "frontend",
-      "check": "mobile-390: element id dashboard is unique",
+      "check": "mobile-390: element id pageSubtitle is unique",
       "status": "passed",
-      "duration_ms": 0.0029,
+      "duration_ms": 0.0016,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 290,
       "track": "frontend",
-      "check": "mobile-390: element id heroStatus is unique",
+      "check": "mobile-390: element id clock is unique",
       "status": "passed",
-      "duration_ms": 0.0033,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 291,
       "track": "frontend",
-      "check": "mobile-390: element id heroGreeting is unique",
+      "check": "mobile-390: element id motionToggle is unique",
       "status": "passed",
-      "duration_ms": 0.0032,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 292,
       "track": "frontend",
-      "check": "mobile-390: element id heroHeadline is unique",
+      "check": "mobile-390: element id themeToggle is unique",
       "status": "passed",
-      "duration_ms": 0.003,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 293,
       "track": "frontend",
-      "check": "mobile-390: element id testNetwork is unique",
+      "check": "mobile-390: element id themeIconUse is unique",
       "status": "passed",
-      "duration_ms": 0.0031,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 294,
       "track": "frontend",
-      "check": "mobile-390: element id serviceState is unique",
+      "check": "mobile-390: element id refresh is unique",
       "status": "passed",
-      "duration_ms": 0.003,
+      "duration_ms": 0.0013,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 295,
       "track": "frontend",
-      "check": "mobile-390: element id serviceHint is unique",
+      "check": "mobile-390: element id globalHealthDot is unique",
       "status": "passed",
-      "duration_ms": 0.0031,
+      "duration_ms": 0.0013,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 296,
       "track": "frontend",
-      "check": "mobile-390: element id forwardState is unique",
+      "check": "mobile-390: element id globalHealth is unique",
       "status": "passed",
-      "duration_ms": 0.0032,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 297,
       "track": "frontend",
-      "check": "mobile-390: element id nodeState is unique",
+      "check": "mobile-390: element id globalMode is unique",
       "status": "passed",
-      "duration_ms": 0.0031,
+      "duration_ms": 0.0014,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 298,
       "track": "frontend",
-      "check": "mobile-390: element id nodeHint is unique",
+      "check": "mobile-390: element id globalNode is unique",
       "status": "passed",
-      "duration_ms": 0.0031,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 299,
       "track": "frontend",
-      "check": "mobile-390: element id ruleCoverage is unique",
+      "check": "mobile-390: element id dashboard is unique",
       "status": "passed",
-      "duration_ms": 0.0031,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     },
     {
       "round": 300,
       "track": "frontend",
-      "check": "mobile-390: element id restartService is unique",
+      "check": "mobile-390: element id heroStatus is unique",
       "status": "passed",
-      "duration_ms": 0.0031,
+      "duration_ms": 0.0015,
       "evidence": "responsive contract matrix"
     }
   ]

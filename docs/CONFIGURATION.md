@@ -24,10 +24,11 @@
 | `HG_LISTEN_PORT` | `8088` | `1–65535`，安装器限制 `1024–65535` | 管理台端口 |
 | `HG_STATE_PATH` | `/var/lib/home-gateway/config.json` | 文件路径 | Web 状态配置 |
 | `HG_SINGBOX_CONFIG` | `/etc/sing-box/config.json` | 文件路径 | sing-box 输出配置 |
-| `HG_INITIAL_PASSWORD` | `change-me-now` 或安装器生成值 | `8–256` 字符 | 仅首次创建状态文件时使用 |
-| `HG_MAX_WORKERS` | 代码默认 `16`，安装器默认 `12` | `4–64` | Web 并发上限 |
+| `HG_INITIAL_PASSWORD` | 无代码默认值 | `12–256` 字符且不能是保留示例值 | 仅直接开发启动且首次创建状态文件时使用；安装器改用随机生成的 `HG_ADMIN_PASSWORD` |
+| `HG_MAX_WORKERS` | 代码默认 `16`，安装器默认 `12` | `8–64` | Web 并发上限；每个客户端还有限额 |
 | `HG_STATUS_CACHE_TTL` | `3` | `1–60` 秒 | sing-box 状态缓存时间 |
 | `HG_SECURE_COOKIE` | `0` | `0/1` | 仅 HTTPS 反向代理完整终止 TLS 时设为 `1` |
+| `HG_ALLOWED_HOSTS` | 空 | 逗号分隔、最多 32 项 | 额外允许的自定义反向代理域名；默认只接受私网/本机/Tailscale IP、单标签主机名及 `.local`、`.lan`、`.home.arpa`、`.ts.net` |
 | `HG_DEMO` | `0` | `0/1` | 本地演示模式，不执行 systemd/sing-box 命令 |
 
 ShellCrash/Mihomo：
@@ -48,7 +49,7 @@ ShellCrash/Mihomo：
 | `HG_ADGUARD_API_USER` | 空 | 8088 读取统计用 |
 | `HG_ADGUARD_API_PASSWORD` | 空 | 8088 读取统计用 |
 | `HG_TELEMETRY_PATH` | `/run/home-gateway/telemetry.json` | 流量统计快照 |
-| `HG_TAILSCALE_LAN_ROUTE` | `192.168.1.0/24` | 面板展示和批准检查用 |
+| `HG_TAILSCALE_LAN_ROUTE` | 空 | 增强安装器写入实际 LAN 网段；面板只用于展示和批准检查 |
 
 修改后重启：
 

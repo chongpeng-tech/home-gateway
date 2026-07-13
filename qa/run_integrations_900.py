@@ -82,7 +82,9 @@ def tailscale_track() -> Track:
         }
 
         def valid_case(document=raw, expected_ip=address, expected_online=running and self_online, expected_approved=approved, delta=expiry_delta):
-            with patch.object(network_module, "_run", return_value=completed(json.dumps(document))), patch.object(network_module.time, "time", return_value=now):
+            with patch.dict(network_module.os.environ, {"HG_TAILSCALE_LAN_ROUTE": route}, clear=False), \
+                 patch.object(network_module, "_run", return_value=completed(json.dumps(document))), \
+                 patch.object(network_module.time, "time", return_value=now):
                 value = overview.tailscale()
             return (
                 value["ip"] == expected_ip
@@ -116,7 +118,8 @@ def tailscale_track() -> Track:
 
     for index in range(25):
         def command_failure(installed=index % 2 == 0):
-            with patch.object(network_module, "_run", return_value=completed("", 1)), patch.object(network_module.shutil, "which", return_value="/usr/bin/tailscale" if installed else None):
+            with patch.object(network_module, "_run", return_value=completed("", 1)), \
+                 patch.object(network_module.Path, "is_file", return_value=installed):
                 value = overview.tailscale()
             return value["installed"] == installed and value["online"] is False and "remote_url" not in value
 
@@ -137,7 +140,8 @@ def tailscale_track() -> Track:
         raw = {"BackendState": "Running", "TailscaleIPs": ["100.64.0.1"], "Self": {"Online": True, "AllowedIPs": allowed}}
 
         def route_case(document=raw, expected=approved):
-            with patch.object(network_module, "_run", return_value=completed(json.dumps(document))):
+            with patch.dict(network_module.os.environ, {"HG_TAILSCALE_LAN_ROUTE": route}, clear=False), \
+                 patch.object(network_module, "_run", return_value=completed(json.dumps(document))):
                 return overview.tailscale()["route_approved"] == expected
 
         track.check(f"require exact subnet approval {index + 1}", route_case, str(allowed))
@@ -229,7 +233,7 @@ def adguard_track() -> Track:
         overview._adguard_get = lambda _path, exc=failures[index % len(failures)]: (_ for _ in ()).throw(exc)
 
         def failure_case(installed=index % 2 == 0):
-            with patch.object(network_module.Path, "exists", return_value=installed):
+            with patch.object(network_module.Path, "is_file", return_value=installed):
                 value = overview.adguard()
             return value["installed"] == installed and value["running"] is False and value["credentials_configured"] is True
 

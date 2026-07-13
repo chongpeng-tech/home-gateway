@@ -2,13 +2,48 @@ import base64
 import ipaddress
 import json
 import os
-import shutil
+import stat
 import subprocess
 import time
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.request import Request, urlopen
+from urllib.parse import urlparse
+from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_opener
+
+
+MAX_ADGUARD_RESPONSE = 1024 * 1024
+TAILSCALE_BINARY = "/usr/bin/tailscale"
+
+
+class _NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, _req, _fp, _code, _msg, _headers, _newurl):
+        return None
+
+
+ADGUARD_OPENER = build_opener(ProxyHandler({}), _NoRedirect())
+
+
+def _loopback_http_base(value: str) -> str:
+    value = str(value or "").strip().rstrip("/")
+    try:
+        parsed = urlparse(value)
+        port = parsed.port
+    except ValueError as exc:
+        raise ValueError("HG_ADGUARD_API_URL 不是有效 URL") from exc
+    if (
+        parsed.scheme != "http"
+        or parsed.hostname not in {"127.0.0.1", "::1", "localhost"}
+        or parsed.username is not None
+        or parsed.password is not None
+        or parsed.path not in {"", "/"}
+        or parsed.params
+        or parsed.query
+        or parsed.fragment
+        or (port is not None and not 1 <= port <= 65535)
+    ):
+        raise ValueError("AdGuard API 仅允许使用本机 HTTP 地址")
+    return value
 
 
 def _run(args: list[str], timeout: int = 5) -> subprocess.CompletedProcess:
@@ -57,25 +92,96 @@ def _valid_ipv4(value) -> str:
         return ""
 
 
+def _fresh_json_file(path: Path, *, max_size: int = 64 * 1024, max_age: int = 15) -> dict:
+    """Read a small root-produced status file without following symlinks."""
+    flags = os.O_RDONLY | getattr(os, "O_CLOEXEC", 0) | getattr(os, "O_NOFOLLOW", 0)
+    descriptor = os.open(path, flags)
+    try:
+        info = os.fstat(descriptor)
+        if not stat.S_ISREG(info.st_mode) or info.st_size > max_size:
+            raise ValueError("invalid status file")
+        if time.time() - info.st_mtime > max_age:
+            raise ValueError("stale status file")
+        raw = os.read(descriptor, max_size + 1)
+        if len(raw) > max_size:
+            raise ValueError("status file too large")
+    finally:
+        os.close(descriptor)
+    value = json.loads(raw.decode("utf-8"))
+    if not isinstance(value, dict):
+        raise ValueError("invalid status document")
+    return value
+
+
 class NetworkOverview:
     def __init__(self) -> None:
         self.telemetry_path = Path(os.environ.get("HG_TELEMETRY_PATH", "/run/home-gateway/telemetry.json"))
-        self.adguard_url = os.environ.get("HG_ADGUARD_API_URL", "http://127.0.0.1:3000").rstrip("/")
+        self.wifi_path = Path(os.environ.get("HG_WIFI_STATUS_PATH", "/run/home-gateway/wifi.json"))
+        self.adguard_url = _loopback_http_base(os.environ.get("HG_ADGUARD_API_URL", "http://127.0.0.1:3000"))
         self.adguard_user = os.environ.get("HG_ADGUARD_API_USER", "")
         self.adguard_password = os.environ.get("HG_ADGUARD_API_PASSWORD", "")
+        try:
+            listen_port = int(os.environ.get("HG_LISTEN_PORT", "8088"))
+        except ValueError:
+            listen_port = 8088
+        self.listen_port = listen_port if 1 <= listen_port <= 65535 else 8088
 
     def snapshot(self) -> dict:
         return {
             "generated_at": int(time.time()),
             "tailscale": self.tailscale(),
             "adguard": self.adguard(),
+            "wifi": self.wifi(),
             "traffic": self.telemetry(),
         }
 
+    def wifi(self) -> dict:
+        try:
+            value = _fresh_json_file(self.wifi_path)
+            interface = str(value.get("interface") or "")[:32]
+            ssid = str(value.get("ssid") or "")[:32]
+            subnet = str(value.get("subnet") or "")[:64]
+            try:
+                subnet = str(ipaddress.ip_network(subnet, strict=False))
+            except ValueError:
+                subnet = ""
+            band = str(value.get("band") or "")
+            if band not in {"2.4 GHz", "5 GHz"}:
+                band = ""
+            mode = str(value.get("mode") or "")
+            if mode not in {"smart", "direct"}:
+                mode = "unknown"
+            return {
+                "available": True,
+                "active": bool(value.get("active")),
+                "interface": interface,
+                "ssid": ssid,
+                "subnet": subnet,
+                "band": band,
+                "channel": _bounded_int(value.get("channel"), maximum=196),
+                "clients": _bounded_int(value.get("clients"), maximum=256),
+                "mode": mode,
+                "message": str(value.get("message") or "")[:160],
+                "updated_at": _bounded_int(value.get("updated_at")),
+            }
+        except (OSError, ValueError, UnicodeDecodeError, json.JSONDecodeError):
+            return {
+                "available": False,
+                "active": False,
+                "interface": "",
+                "ssid": "",
+                "subnet": "",
+                "band": "",
+                "channel": 0,
+                "clients": 0,
+                "mode": "unknown",
+                "message": "Wi-Fi 热点状态采集服务尚未就绪",
+            }
+
     def tailscale(self) -> dict:
-        result = _run(["tailscale", "status", "--json"])
+        result = _run([TAILSCALE_BINARY, "status", "--json", "--peers=false"])
         if result.returncode != 0:
-            installed = shutil.which("tailscale") is not None
+            installed = Path(TAILSCALE_BINARY).is_file()
             return {
                 "installed": installed,
                 "online": False,
@@ -91,23 +197,25 @@ class NetworkOverview:
         ips = raw.get("TailscaleIPs") or self_node.get("TailscaleIPs") or []
         ipv4 = next((_valid_ipv4(ip) for ip in ips if _valid_ipv4(ip)), "")
         allowed = self_node.get("AllowedIPs") if isinstance(self_node.get("AllowedIPs"), list) else []
-        lan_route = os.environ.get("HG_TAILSCALE_LAN_ROUTE", "192.168.1.0/24")
+        lan_route = os.environ.get("HG_TAILSCALE_LAN_ROUTE", "").strip()
         expiry = _iso_epoch(self_node.get("KeyExpiry"))
         now = int(time.time())
         backend_running = raw.get("BackendState") == "Running"
         online = backend_running and bool(self_node.get("Online", True)) and bool(ipv4)
+        dns_name = str(self_node.get("DNSName") or "").rstrip(".")
+        device_name = dns_name.split(".", 1)[0][:63] if dns_name else ""
         return {
             "installed": True,
             "online": online,
             "ip": ipv4,
-            "dns_name": str(self_node.get("DNSName") or "").rstrip("."),
+            "dns_name": device_name,
             "lan_route": lan_route,
-            "route_approved": lan_route in allowed,
+            "route_approved": bool(lan_route) and lan_route in allowed,
             "key_expiry": expiry,
             "key_expired": bool(expiry and expiry <= now),
             "key_expires_soon": bool(expiry and now < expiry <= now + 7 * 86400),
             "admin_url": "https://login.tailscale.com/admin/machines",
-            "remote_url": f"http://{ipv4}:8088" if ipv4 else "",
+            "remote_url": f"http://{ipv4}:{self.listen_port}" if ipv4 else "",
             "message": "远程连接可用" if online else "Tailscale 当前不可用于远程连接",
         }
 
@@ -116,10 +224,13 @@ class NetworkOverview:
         if self.adguard_user:
             token = base64.b64encode(f"{self.adguard_user}:{self.adguard_password}".encode()).decode()
             request.add_header("Authorization", f"Basic {token}")
-        with urlopen(request, timeout=4) as response:
+        with ADGUARD_OPENER.open(request, timeout=4) as response:
             if response.status != 200:
                 raise HTTPError(request.full_url, response.status, "bad status", response.headers, None)
-            value = json.load(response)
+            raw = response.read(MAX_ADGUARD_RESPONSE + 1)
+            if len(raw) > MAX_ADGUARD_RESPONSE:
+                raise ValueError("AdGuard API 响应过大")
+            value = json.loads(raw.decode("utf-8"))
             return value if isinstance(value, dict) else {}
 
     @staticmethod

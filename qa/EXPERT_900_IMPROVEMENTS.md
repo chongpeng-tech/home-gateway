@@ -329,81 +329,81 @@
 | EXP-323 | frontend | desktop-1280: control 23 has explicit label and id | responsive contract matrix | 已通过 |
 | EXP-324 | frontend | desktop-1280: control 24 has explicit label and id | responsive contract matrix | 已通过 |
 | EXP-325 | frontend | desktop-1280: control 25 has explicit label and id | responsive contract matrix | 已通过 |
-| EXP-326 | frontend | desktop-1280: button 1 declares behavior | responsive contract matrix | 已通过 |
-| EXP-327 | frontend | desktop-1280: button 2 declares behavior | responsive contract matrix | 已通过 |
-| EXP-328 | frontend | desktop-1280: button 3 declares behavior | responsive contract matrix | 已通过 |
-| EXP-329 | frontend | desktop-1280: button 4 declares behavior | responsive contract matrix | 已通过 |
-| EXP-330 | frontend | desktop-1280: button 5 declares behavior | responsive contract matrix | 已通过 |
-| EXP-331 | frontend | desktop-1280: button 6 declares behavior | responsive contract matrix | 已通过 |
-| EXP-332 | frontend | desktop-1280: button 7 declares behavior | responsive contract matrix | 已通过 |
-| EXP-333 | frontend | desktop-1280: button 8 declares behavior | responsive contract matrix | 已通过 |
-| EXP-334 | frontend | desktop-1280: button 9 declares behavior | responsive contract matrix | 已通过 |
-| EXP-335 | frontend | desktop-1280: button 10 declares behavior | responsive contract matrix | 已通过 |
-| EXP-336 | frontend | desktop-1280: button 11 declares behavior | responsive contract matrix | 已通过 |
-| EXP-337 | frontend | desktop-1280: button 12 declares behavior | responsive contract matrix | 已通过 |
-| EXP-338 | frontend | desktop-1280: button 13 declares behavior | responsive contract matrix | 已通过 |
-| EXP-339 | frontend | desktop-1280: button 14 declares behavior | responsive contract matrix | 已通过 |
-| EXP-340 | frontend | desktop-1280: button 15 declares behavior | responsive contract matrix | 已通过 |
-| EXP-341 | frontend | desktop-1280: button 16 declares behavior | responsive contract matrix | 已通过 |
-| EXP-342 | frontend | desktop-1280: button 17 declares behavior | responsive contract matrix | 已通过 |
-| EXP-343 | frontend | desktop-1280: button 18 declares behavior | responsive contract matrix | 已通过 |
-| EXP-344 | frontend | desktop-1280: button 19 declares behavior | responsive contract matrix | 已通过 |
-| EXP-345 | frontend | desktop-1280: button 20 declares behavior | responsive contract matrix | 已通过 |
-| EXP-346 | frontend | desktop-1280: button 21 declares behavior | responsive contract matrix | 已通过 |
-| EXP-347 | frontend | desktop-1280: button 22 declares behavior | responsive contract matrix | 已通过 |
-| EXP-348 | frontend | desktop-1280: button 23 declares behavior | responsive contract matrix | 已通过 |
-| EXP-349 | frontend | desktop-1280: button 24 declares behavior | responsive contract matrix | 已通过 |
-| EXP-350 | frontend | desktop-1280: button 25 declares behavior | responsive contract matrix | 已通过 |
-| EXP-351 | frontend | desktop-1280: button 26 declares behavior | responsive contract matrix | 已通过 |
-| EXP-352 | frontend | desktop-1280: button 27 declares behavior | responsive contract matrix | 已通过 |
-| EXP-353 | frontend | desktop-1280: button 28 declares behavior | responsive contract matrix | 已通过 |
-| EXP-354 | frontend | desktop-1280: button 29 declares behavior | responsive contract matrix | 已通过 |
-| EXP-355 | frontend | desktop-1280: button 30 declares behavior | responsive contract matrix | 已通过 |
-| EXP-356 | frontend | desktop-1280: button 31 declares behavior | responsive contract matrix | 已通过 |
-| EXP-357 | frontend | desktop-1280: button 32 declares behavior | responsive contract matrix | 已通过 |
-| EXP-358 | frontend | desktop-1280: button 33 declares behavior | responsive contract matrix | 已通过 |
-| EXP-359 | frontend | desktop-1280: button 34 declares behavior | responsive contract matrix | 已通过 |
-| EXP-360 | frontend | desktop-1280: button 35 declares behavior | responsive contract matrix | 已通过 |
-| EXP-361 | frontend | desktop-1280: button 36 declares behavior | responsive contract matrix | 已通过 |
-| EXP-362 | frontend | desktop-1280: button 37 declares behavior | responsive contract matrix | 已通过 |
-| EXP-363 | frontend | desktop-1280: button 38 declares behavior | responsive contract matrix | 已通过 |
-| EXP-364 | frontend | desktop-1280: button 39 declares behavior | responsive contract matrix | 已通过 |
-| EXP-365 | frontend | desktop-1280: element id flowCanvas is unique | responsive contract matrix | 已通过 |
-| EXP-366 | frontend | desktop-1280: element id login is unique | responsive contract matrix | 已通过 |
-| EXP-367 | frontend | desktop-1280: element id matrixCanvas is unique | responsive contract matrix | 已通过 |
-| EXP-368 | frontend | desktop-1280: element id matrixRate is unique | responsive contract matrix | 已通过 |
-| EXP-369 | frontend | desktop-1280: element id matrixPackets is unique | responsive contract matrix | 已通过 |
-| EXP-370 | frontend | desktop-1280: element id matrixRoute is unique | responsive contract matrix | 已通过 |
-| EXP-371 | frontend | desktop-1280: element id loginForm is unique | responsive contract matrix | 已通过 |
-| EXP-372 | frontend | desktop-1280: element id loginPassword is unique | responsive contract matrix | 已通过 |
-| EXP-373 | frontend | desktop-1280: element id loginPasswordToggle is unique | responsive contract matrix | 已通过 |
-| EXP-374 | frontend | desktop-1280: element id loginError is unique | responsive contract matrix | 已通过 |
-| EXP-375 | frontend | desktop-1280: element id loginSubmit is unique | responsive contract matrix | 已通过 |
-| EXP-376 | frontend | desktop-1280: element id app is unique | responsive contract matrix | 已通过 |
-| EXP-377 | frontend | desktop-1280: element id mobileMore is unique | responsive contract matrix | 已通过 |
-| EXP-378 | frontend | desktop-1280: element id logout is unique | responsive contract matrix | 已通过 |
-| EXP-379 | frontend | desktop-1280: element id mainContent is unique | responsive contract matrix | 已通过 |
-| EXP-380 | frontend | desktop-1280: element id contextSection is unique | responsive contract matrix | 已通过 |
-| EXP-381 | frontend | desktop-1280: element id pageGreeting is unique | responsive contract matrix | 已通过 |
-| EXP-382 | frontend | desktop-1280: element id pageTitle is unique | responsive contract matrix | 已通过 |
-| EXP-383 | frontend | desktop-1280: element id pageSubtitle is unique | responsive contract matrix | 已通过 |
-| EXP-384 | frontend | desktop-1280: element id clock is unique | responsive contract matrix | 已通过 |
-| EXP-385 | frontend | desktop-1280: element id motionToggle is unique | responsive contract matrix | 已通过 |
-| EXP-386 | frontend | desktop-1280: element id themeToggle is unique | responsive contract matrix | 已通过 |
-| EXP-387 | frontend | desktop-1280: element id themeIconUse is unique | responsive contract matrix | 已通过 |
-| EXP-388 | frontend | desktop-1280: element id refresh is unique | responsive contract matrix | 已通过 |
-| EXP-389 | frontend | desktop-1280: element id dashboard is unique | responsive contract matrix | 已通过 |
-| EXP-390 | frontend | desktop-1280: element id heroStatus is unique | responsive contract matrix | 已通过 |
-| EXP-391 | frontend | desktop-1280: element id heroGreeting is unique | responsive contract matrix | 已通过 |
-| EXP-392 | frontend | desktop-1280: element id heroHeadline is unique | responsive contract matrix | 已通过 |
-| EXP-393 | frontend | desktop-1280: element id testNetwork is unique | responsive contract matrix | 已通过 |
-| EXP-394 | frontend | desktop-1280: element id serviceState is unique | responsive contract matrix | 已通过 |
-| EXP-395 | frontend | desktop-1280: element id serviceHint is unique | responsive contract matrix | 已通过 |
-| EXP-396 | frontend | desktop-1280: element id forwardState is unique | responsive contract matrix | 已通过 |
-| EXP-397 | frontend | desktop-1280: element id nodeState is unique | responsive contract matrix | 已通过 |
-| EXP-398 | frontend | desktop-1280: element id nodeHint is unique | responsive contract matrix | 已通过 |
-| EXP-399 | frontend | desktop-1280: element id ruleCoverage is unique | responsive contract matrix | 已通过 |
-| EXP-400 | frontend | desktop-1280: element id restartService is unique | responsive contract matrix | 已通过 |
+| EXP-326 | frontend | desktop-1280: control 26 has explicit label and id | responsive contract matrix | 已通过 |
+| EXP-327 | frontend | desktop-1280: button 1 declares behavior | responsive contract matrix | 已通过 |
+| EXP-328 | frontend | desktop-1280: button 2 declares behavior | responsive contract matrix | 已通过 |
+| EXP-329 | frontend | desktop-1280: button 3 declares behavior | responsive contract matrix | 已通过 |
+| EXP-330 | frontend | desktop-1280: button 4 declares behavior | responsive contract matrix | 已通过 |
+| EXP-331 | frontend | desktop-1280: button 5 declares behavior | responsive contract matrix | 已通过 |
+| EXP-332 | frontend | desktop-1280: button 6 declares behavior | responsive contract matrix | 已通过 |
+| EXP-333 | frontend | desktop-1280: button 7 declares behavior | responsive contract matrix | 已通过 |
+| EXP-334 | frontend | desktop-1280: button 8 declares behavior | responsive contract matrix | 已通过 |
+| EXP-335 | frontend | desktop-1280: button 9 declares behavior | responsive contract matrix | 已通过 |
+| EXP-336 | frontend | desktop-1280: button 10 declares behavior | responsive contract matrix | 已通过 |
+| EXP-337 | frontend | desktop-1280: button 11 declares behavior | responsive contract matrix | 已通过 |
+| EXP-338 | frontend | desktop-1280: button 12 declares behavior | responsive contract matrix | 已通过 |
+| EXP-339 | frontend | desktop-1280: button 13 declares behavior | responsive contract matrix | 已通过 |
+| EXP-340 | frontend | desktop-1280: button 14 declares behavior | responsive contract matrix | 已通过 |
+| EXP-341 | frontend | desktop-1280: button 15 declares behavior | responsive contract matrix | 已通过 |
+| EXP-342 | frontend | desktop-1280: button 16 declares behavior | responsive contract matrix | 已通过 |
+| EXP-343 | frontend | desktop-1280: button 17 declares behavior | responsive contract matrix | 已通过 |
+| EXP-344 | frontend | desktop-1280: button 18 declares behavior | responsive contract matrix | 已通过 |
+| EXP-345 | frontend | desktop-1280: button 19 declares behavior | responsive contract matrix | 已通过 |
+| EXP-346 | frontend | desktop-1280: button 20 declares behavior | responsive contract matrix | 已通过 |
+| EXP-347 | frontend | desktop-1280: button 21 declares behavior | responsive contract matrix | 已通过 |
+| EXP-348 | frontend | desktop-1280: button 22 declares behavior | responsive contract matrix | 已通过 |
+| EXP-349 | frontend | desktop-1280: button 23 declares behavior | responsive contract matrix | 已通过 |
+| EXP-350 | frontend | desktop-1280: button 24 declares behavior | responsive contract matrix | 已通过 |
+| EXP-351 | frontend | desktop-1280: button 25 declares behavior | responsive contract matrix | 已通过 |
+| EXP-352 | frontend | desktop-1280: button 26 declares behavior | responsive contract matrix | 已通过 |
+| EXP-353 | frontend | desktop-1280: button 27 declares behavior | responsive contract matrix | 已通过 |
+| EXP-354 | frontend | desktop-1280: button 28 declares behavior | responsive contract matrix | 已通过 |
+| EXP-355 | frontend | desktop-1280: button 29 declares behavior | responsive contract matrix | 已通过 |
+| EXP-356 | frontend | desktop-1280: button 30 declares behavior | responsive contract matrix | 已通过 |
+| EXP-357 | frontend | desktop-1280: button 31 declares behavior | responsive contract matrix | 已通过 |
+| EXP-358 | frontend | desktop-1280: button 32 declares behavior | responsive contract matrix | 已通过 |
+| EXP-359 | frontend | desktop-1280: button 33 declares behavior | responsive contract matrix | 已通过 |
+| EXP-360 | frontend | desktop-1280: button 34 declares behavior | responsive contract matrix | 已通过 |
+| EXP-361 | frontend | desktop-1280: button 35 declares behavior | responsive contract matrix | 已通过 |
+| EXP-362 | frontend | desktop-1280: button 36 declares behavior | responsive contract matrix | 已通过 |
+| EXP-363 | frontend | desktop-1280: button 37 declares behavior | responsive contract matrix | 已通过 |
+| EXP-364 | frontend | desktop-1280: button 38 declares behavior | responsive contract matrix | 已通过 |
+| EXP-365 | frontend | desktop-1280: button 39 declares behavior | responsive contract matrix | 已通过 |
+| EXP-366 | frontend | desktop-1280: button 40 declares behavior | responsive contract matrix | 已通过 |
+| EXP-367 | frontend | desktop-1280: button 41 declares behavior | responsive contract matrix | 已通过 |
+| EXP-368 | frontend | desktop-1280: button 42 declares behavior | responsive contract matrix | 已通过 |
+| EXP-369 | frontend | desktop-1280: button 43 declares behavior | responsive contract matrix | 已通过 |
+| EXP-370 | frontend | desktop-1280: button 44 declares behavior | responsive contract matrix | 已通过 |
+| EXP-371 | frontend | desktop-1280: element id flowCanvas is unique | responsive contract matrix | 已通过 |
+| EXP-372 | frontend | desktop-1280: element id login is unique | responsive contract matrix | 已通过 |
+| EXP-373 | frontend | desktop-1280: element id matrixCanvas is unique | responsive contract matrix | 已通过 |
+| EXP-374 | frontend | desktop-1280: element id matrixRate is unique | responsive contract matrix | 已通过 |
+| EXP-375 | frontend | desktop-1280: element id matrixPackets is unique | responsive contract matrix | 已通过 |
+| EXP-376 | frontend | desktop-1280: element id matrixRoute is unique | responsive contract matrix | 已通过 |
+| EXP-377 | frontend | desktop-1280: element id loginForm is unique | responsive contract matrix | 已通过 |
+| EXP-378 | frontend | desktop-1280: element id loginPassword is unique | responsive contract matrix | 已通过 |
+| EXP-379 | frontend | desktop-1280: element id loginPasswordToggle is unique | responsive contract matrix | 已通过 |
+| EXP-380 | frontend | desktop-1280: element id loginError is unique | responsive contract matrix | 已通过 |
+| EXP-381 | frontend | desktop-1280: element id loginSubmit is unique | responsive contract matrix | 已通过 |
+| EXP-382 | frontend | desktop-1280: element id app is unique | responsive contract matrix | 已通过 |
+| EXP-383 | frontend | desktop-1280: element id mobileMore is unique | responsive contract matrix | 已通过 |
+| EXP-384 | frontend | desktop-1280: element id logout is unique | responsive contract matrix | 已通过 |
+| EXP-385 | frontend | desktop-1280: element id mainContent is unique | responsive contract matrix | 已通过 |
+| EXP-386 | frontend | desktop-1280: element id contextSection is unique | responsive contract matrix | 已通过 |
+| EXP-387 | frontend | desktop-1280: element id pageGreeting is unique | responsive contract matrix | 已通过 |
+| EXP-388 | frontend | desktop-1280: element id pageTitle is unique | responsive contract matrix | 已通过 |
+| EXP-389 | frontend | desktop-1280: element id pageSubtitle is unique | responsive contract matrix | 已通过 |
+| EXP-390 | frontend | desktop-1280: element id clock is unique | responsive contract matrix | 已通过 |
+| EXP-391 | frontend | desktop-1280: element id motionToggle is unique | responsive contract matrix | 已通过 |
+| EXP-392 | frontend | desktop-1280: element id themeToggle is unique | responsive contract matrix | 已通过 |
+| EXP-393 | frontend | desktop-1280: element id themeIconUse is unique | responsive contract matrix | 已通过 |
+| EXP-394 | frontend | desktop-1280: element id refresh is unique | responsive contract matrix | 已通过 |
+| EXP-395 | frontend | desktop-1280: element id globalHealthDot is unique | responsive contract matrix | 已通过 |
+| EXP-396 | frontend | desktop-1280: element id globalHealth is unique | responsive contract matrix | 已通过 |
+| EXP-397 | frontend | desktop-1280: element id globalMode is unique | responsive contract matrix | 已通过 |
+| EXP-398 | frontend | desktop-1280: element id globalNode is unique | responsive contract matrix | 已通过 |
+| EXP-399 | frontend | desktop-1280: element id dashboard is unique | responsive contract matrix | 已通过 |
+| EXP-400 | frontend | desktop-1280: element id heroStatus is unique | responsive contract matrix | 已通过 |
 | EXP-401 | frontend | ipad-820: control 1 has explicit label and id | responsive contract matrix | 已通过 |
 | EXP-402 | frontend | ipad-820: control 2 has explicit label and id | responsive contract matrix | 已通过 |
 | EXP-403 | frontend | ipad-820: control 3 has explicit label and id | responsive contract matrix | 已通过 |
@@ -429,81 +429,81 @@
 | EXP-423 | frontend | ipad-820: control 23 has explicit label and id | responsive contract matrix | 已通过 |
 | EXP-424 | frontend | ipad-820: control 24 has explicit label and id | responsive contract matrix | 已通过 |
 | EXP-425 | frontend | ipad-820: control 25 has explicit label and id | responsive contract matrix | 已通过 |
-| EXP-426 | frontend | ipad-820: button 1 declares behavior | responsive contract matrix | 已通过 |
-| EXP-427 | frontend | ipad-820: button 2 declares behavior | responsive contract matrix | 已通过 |
-| EXP-428 | frontend | ipad-820: button 3 declares behavior | responsive contract matrix | 已通过 |
-| EXP-429 | frontend | ipad-820: button 4 declares behavior | responsive contract matrix | 已通过 |
-| EXP-430 | frontend | ipad-820: button 5 declares behavior | responsive contract matrix | 已通过 |
-| EXP-431 | frontend | ipad-820: button 6 declares behavior | responsive contract matrix | 已通过 |
-| EXP-432 | frontend | ipad-820: button 7 declares behavior | responsive contract matrix | 已通过 |
-| EXP-433 | frontend | ipad-820: button 8 declares behavior | responsive contract matrix | 已通过 |
-| EXP-434 | frontend | ipad-820: button 9 declares behavior | responsive contract matrix | 已通过 |
-| EXP-435 | frontend | ipad-820: button 10 declares behavior | responsive contract matrix | 已通过 |
-| EXP-436 | frontend | ipad-820: button 11 declares behavior | responsive contract matrix | 已通过 |
-| EXP-437 | frontend | ipad-820: button 12 declares behavior | responsive contract matrix | 已通过 |
-| EXP-438 | frontend | ipad-820: button 13 declares behavior | responsive contract matrix | 已通过 |
-| EXP-439 | frontend | ipad-820: button 14 declares behavior | responsive contract matrix | 已通过 |
-| EXP-440 | frontend | ipad-820: button 15 declares behavior | responsive contract matrix | 已通过 |
-| EXP-441 | frontend | ipad-820: button 16 declares behavior | responsive contract matrix | 已通过 |
-| EXP-442 | frontend | ipad-820: button 17 declares behavior | responsive contract matrix | 已通过 |
-| EXP-443 | frontend | ipad-820: button 18 declares behavior | responsive contract matrix | 已通过 |
-| EXP-444 | frontend | ipad-820: button 19 declares behavior | responsive contract matrix | 已通过 |
-| EXP-445 | frontend | ipad-820: button 20 declares behavior | responsive contract matrix | 已通过 |
-| EXP-446 | frontend | ipad-820: button 21 declares behavior | responsive contract matrix | 已通过 |
-| EXP-447 | frontend | ipad-820: button 22 declares behavior | responsive contract matrix | 已通过 |
-| EXP-448 | frontend | ipad-820: button 23 declares behavior | responsive contract matrix | 已通过 |
-| EXP-449 | frontend | ipad-820: button 24 declares behavior | responsive contract matrix | 已通过 |
-| EXP-450 | frontend | ipad-820: button 25 declares behavior | responsive contract matrix | 已通过 |
-| EXP-451 | frontend | ipad-820: button 26 declares behavior | responsive contract matrix | 已通过 |
-| EXP-452 | frontend | ipad-820: button 27 declares behavior | responsive contract matrix | 已通过 |
-| EXP-453 | frontend | ipad-820: button 28 declares behavior | responsive contract matrix | 已通过 |
-| EXP-454 | frontend | ipad-820: button 29 declares behavior | responsive contract matrix | 已通过 |
-| EXP-455 | frontend | ipad-820: button 30 declares behavior | responsive contract matrix | 已通过 |
-| EXP-456 | frontend | ipad-820: button 31 declares behavior | responsive contract matrix | 已通过 |
-| EXP-457 | frontend | ipad-820: button 32 declares behavior | responsive contract matrix | 已通过 |
-| EXP-458 | frontend | ipad-820: button 33 declares behavior | responsive contract matrix | 已通过 |
-| EXP-459 | frontend | ipad-820: button 34 declares behavior | responsive contract matrix | 已通过 |
-| EXP-460 | frontend | ipad-820: button 35 declares behavior | responsive contract matrix | 已通过 |
-| EXP-461 | frontend | ipad-820: button 36 declares behavior | responsive contract matrix | 已通过 |
-| EXP-462 | frontend | ipad-820: button 37 declares behavior | responsive contract matrix | 已通过 |
-| EXP-463 | frontend | ipad-820: button 38 declares behavior | responsive contract matrix | 已通过 |
-| EXP-464 | frontend | ipad-820: button 39 declares behavior | responsive contract matrix | 已通过 |
-| EXP-465 | frontend | ipad-820: element id flowCanvas is unique | responsive contract matrix | 已通过 |
-| EXP-466 | frontend | ipad-820: element id login is unique | responsive contract matrix | 已通过 |
-| EXP-467 | frontend | ipad-820: element id matrixCanvas is unique | responsive contract matrix | 已通过 |
-| EXP-468 | frontend | ipad-820: element id matrixRate is unique | responsive contract matrix | 已通过 |
-| EXP-469 | frontend | ipad-820: element id matrixPackets is unique | responsive contract matrix | 已通过 |
-| EXP-470 | frontend | ipad-820: element id matrixRoute is unique | responsive contract matrix | 已通过 |
-| EXP-471 | frontend | ipad-820: element id loginForm is unique | responsive contract matrix | 已通过 |
-| EXP-472 | frontend | ipad-820: element id loginPassword is unique | responsive contract matrix | 已通过 |
-| EXP-473 | frontend | ipad-820: element id loginPasswordToggle is unique | responsive contract matrix | 已通过 |
-| EXP-474 | frontend | ipad-820: element id loginError is unique | responsive contract matrix | 已通过 |
-| EXP-475 | frontend | ipad-820: element id loginSubmit is unique | responsive contract matrix | 已通过 |
-| EXP-476 | frontend | ipad-820: element id app is unique | responsive contract matrix | 已通过 |
-| EXP-477 | frontend | ipad-820: element id mobileMore is unique | responsive contract matrix | 已通过 |
-| EXP-478 | frontend | ipad-820: element id logout is unique | responsive contract matrix | 已通过 |
-| EXP-479 | frontend | ipad-820: element id mainContent is unique | responsive contract matrix | 已通过 |
-| EXP-480 | frontend | ipad-820: element id contextSection is unique | responsive contract matrix | 已通过 |
-| EXP-481 | frontend | ipad-820: element id pageGreeting is unique | responsive contract matrix | 已通过 |
-| EXP-482 | frontend | ipad-820: element id pageTitle is unique | responsive contract matrix | 已通过 |
-| EXP-483 | frontend | ipad-820: element id pageSubtitle is unique | responsive contract matrix | 已通过 |
-| EXP-484 | frontend | ipad-820: element id clock is unique | responsive contract matrix | 已通过 |
-| EXP-485 | frontend | ipad-820: element id motionToggle is unique | responsive contract matrix | 已通过 |
-| EXP-486 | frontend | ipad-820: element id themeToggle is unique | responsive contract matrix | 已通过 |
-| EXP-487 | frontend | ipad-820: element id themeIconUse is unique | responsive contract matrix | 已通过 |
-| EXP-488 | frontend | ipad-820: element id refresh is unique | responsive contract matrix | 已通过 |
-| EXP-489 | frontend | ipad-820: element id dashboard is unique | responsive contract matrix | 已通过 |
-| EXP-490 | frontend | ipad-820: element id heroStatus is unique | responsive contract matrix | 已通过 |
-| EXP-491 | frontend | ipad-820: element id heroGreeting is unique | responsive contract matrix | 已通过 |
-| EXP-492 | frontend | ipad-820: element id heroHeadline is unique | responsive contract matrix | 已通过 |
-| EXP-493 | frontend | ipad-820: element id testNetwork is unique | responsive contract matrix | 已通过 |
-| EXP-494 | frontend | ipad-820: element id serviceState is unique | responsive contract matrix | 已通过 |
-| EXP-495 | frontend | ipad-820: element id serviceHint is unique | responsive contract matrix | 已通过 |
-| EXP-496 | frontend | ipad-820: element id forwardState is unique | responsive contract matrix | 已通过 |
-| EXP-497 | frontend | ipad-820: element id nodeState is unique | responsive contract matrix | 已通过 |
-| EXP-498 | frontend | ipad-820: element id nodeHint is unique | responsive contract matrix | 已通过 |
-| EXP-499 | frontend | ipad-820: element id ruleCoverage is unique | responsive contract matrix | 已通过 |
-| EXP-500 | frontend | ipad-820: element id restartService is unique | responsive contract matrix | 已通过 |
+| EXP-426 | frontend | ipad-820: control 26 has explicit label and id | responsive contract matrix | 已通过 |
+| EXP-427 | frontend | ipad-820: button 1 declares behavior | responsive contract matrix | 已通过 |
+| EXP-428 | frontend | ipad-820: button 2 declares behavior | responsive contract matrix | 已通过 |
+| EXP-429 | frontend | ipad-820: button 3 declares behavior | responsive contract matrix | 已通过 |
+| EXP-430 | frontend | ipad-820: button 4 declares behavior | responsive contract matrix | 已通过 |
+| EXP-431 | frontend | ipad-820: button 5 declares behavior | responsive contract matrix | 已通过 |
+| EXP-432 | frontend | ipad-820: button 6 declares behavior | responsive contract matrix | 已通过 |
+| EXP-433 | frontend | ipad-820: button 7 declares behavior | responsive contract matrix | 已通过 |
+| EXP-434 | frontend | ipad-820: button 8 declares behavior | responsive contract matrix | 已通过 |
+| EXP-435 | frontend | ipad-820: button 9 declares behavior | responsive contract matrix | 已通过 |
+| EXP-436 | frontend | ipad-820: button 10 declares behavior | responsive contract matrix | 已通过 |
+| EXP-437 | frontend | ipad-820: button 11 declares behavior | responsive contract matrix | 已通过 |
+| EXP-438 | frontend | ipad-820: button 12 declares behavior | responsive contract matrix | 已通过 |
+| EXP-439 | frontend | ipad-820: button 13 declares behavior | responsive contract matrix | 已通过 |
+| EXP-440 | frontend | ipad-820: button 14 declares behavior | responsive contract matrix | 已通过 |
+| EXP-441 | frontend | ipad-820: button 15 declares behavior | responsive contract matrix | 已通过 |
+| EXP-442 | frontend | ipad-820: button 16 declares behavior | responsive contract matrix | 已通过 |
+| EXP-443 | frontend | ipad-820: button 17 declares behavior | responsive contract matrix | 已通过 |
+| EXP-444 | frontend | ipad-820: button 18 declares behavior | responsive contract matrix | 已通过 |
+| EXP-445 | frontend | ipad-820: button 19 declares behavior | responsive contract matrix | 已通过 |
+| EXP-446 | frontend | ipad-820: button 20 declares behavior | responsive contract matrix | 已通过 |
+| EXP-447 | frontend | ipad-820: button 21 declares behavior | responsive contract matrix | 已通过 |
+| EXP-448 | frontend | ipad-820: button 22 declares behavior | responsive contract matrix | 已通过 |
+| EXP-449 | frontend | ipad-820: button 23 declares behavior | responsive contract matrix | 已通过 |
+| EXP-450 | frontend | ipad-820: button 24 declares behavior | responsive contract matrix | 已通过 |
+| EXP-451 | frontend | ipad-820: button 25 declares behavior | responsive contract matrix | 已通过 |
+| EXP-452 | frontend | ipad-820: button 26 declares behavior | responsive contract matrix | 已通过 |
+| EXP-453 | frontend | ipad-820: button 27 declares behavior | responsive contract matrix | 已通过 |
+| EXP-454 | frontend | ipad-820: button 28 declares behavior | responsive contract matrix | 已通过 |
+| EXP-455 | frontend | ipad-820: button 29 declares behavior | responsive contract matrix | 已通过 |
+| EXP-456 | frontend | ipad-820: button 30 declares behavior | responsive contract matrix | 已通过 |
+| EXP-457 | frontend | ipad-820: button 31 declares behavior | responsive contract matrix | 已通过 |
+| EXP-458 | frontend | ipad-820: button 32 declares behavior | responsive contract matrix | 已通过 |
+| EXP-459 | frontend | ipad-820: button 33 declares behavior | responsive contract matrix | 已通过 |
+| EXP-460 | frontend | ipad-820: button 34 declares behavior | responsive contract matrix | 已通过 |
+| EXP-461 | frontend | ipad-820: button 35 declares behavior | responsive contract matrix | 已通过 |
+| EXP-462 | frontend | ipad-820: button 36 declares behavior | responsive contract matrix | 已通过 |
+| EXP-463 | frontend | ipad-820: button 37 declares behavior | responsive contract matrix | 已通过 |
+| EXP-464 | frontend | ipad-820: button 38 declares behavior | responsive contract matrix | 已通过 |
+| EXP-465 | frontend | ipad-820: button 39 declares behavior | responsive contract matrix | 已通过 |
+| EXP-466 | frontend | ipad-820: button 40 declares behavior | responsive contract matrix | 已通过 |
+| EXP-467 | frontend | ipad-820: button 41 declares behavior | responsive contract matrix | 已通过 |
+| EXP-468 | frontend | ipad-820: button 42 declares behavior | responsive contract matrix | 已通过 |
+| EXP-469 | frontend | ipad-820: button 43 declares behavior | responsive contract matrix | 已通过 |
+| EXP-470 | frontend | ipad-820: button 44 declares behavior | responsive contract matrix | 已通过 |
+| EXP-471 | frontend | ipad-820: element id flowCanvas is unique | responsive contract matrix | 已通过 |
+| EXP-472 | frontend | ipad-820: element id login is unique | responsive contract matrix | 已通过 |
+| EXP-473 | frontend | ipad-820: element id matrixCanvas is unique | responsive contract matrix | 已通过 |
+| EXP-474 | frontend | ipad-820: element id matrixRate is unique | responsive contract matrix | 已通过 |
+| EXP-475 | frontend | ipad-820: element id matrixPackets is unique | responsive contract matrix | 已通过 |
+| EXP-476 | frontend | ipad-820: element id matrixRoute is unique | responsive contract matrix | 已通过 |
+| EXP-477 | frontend | ipad-820: element id loginForm is unique | responsive contract matrix | 已通过 |
+| EXP-478 | frontend | ipad-820: element id loginPassword is unique | responsive contract matrix | 已通过 |
+| EXP-479 | frontend | ipad-820: element id loginPasswordToggle is unique | responsive contract matrix | 已通过 |
+| EXP-480 | frontend | ipad-820: element id loginError is unique | responsive contract matrix | 已通过 |
+| EXP-481 | frontend | ipad-820: element id loginSubmit is unique | responsive contract matrix | 已通过 |
+| EXP-482 | frontend | ipad-820: element id app is unique | responsive contract matrix | 已通过 |
+| EXP-483 | frontend | ipad-820: element id mobileMore is unique | responsive contract matrix | 已通过 |
+| EXP-484 | frontend | ipad-820: element id logout is unique | responsive contract matrix | 已通过 |
+| EXP-485 | frontend | ipad-820: element id mainContent is unique | responsive contract matrix | 已通过 |
+| EXP-486 | frontend | ipad-820: element id contextSection is unique | responsive contract matrix | 已通过 |
+| EXP-487 | frontend | ipad-820: element id pageGreeting is unique | responsive contract matrix | 已通过 |
+| EXP-488 | frontend | ipad-820: element id pageTitle is unique | responsive contract matrix | 已通过 |
+| EXP-489 | frontend | ipad-820: element id pageSubtitle is unique | responsive contract matrix | 已通过 |
+| EXP-490 | frontend | ipad-820: element id clock is unique | responsive contract matrix | 已通过 |
+| EXP-491 | frontend | ipad-820: element id motionToggle is unique | responsive contract matrix | 已通过 |
+| EXP-492 | frontend | ipad-820: element id themeToggle is unique | responsive contract matrix | 已通过 |
+| EXP-493 | frontend | ipad-820: element id themeIconUse is unique | responsive contract matrix | 已通过 |
+| EXP-494 | frontend | ipad-820: element id refresh is unique | responsive contract matrix | 已通过 |
+| EXP-495 | frontend | ipad-820: element id globalHealthDot is unique | responsive contract matrix | 已通过 |
+| EXP-496 | frontend | ipad-820: element id globalHealth is unique | responsive contract matrix | 已通过 |
+| EXP-497 | frontend | ipad-820: element id globalMode is unique | responsive contract matrix | 已通过 |
+| EXP-498 | frontend | ipad-820: element id globalNode is unique | responsive contract matrix | 已通过 |
+| EXP-499 | frontend | ipad-820: element id dashboard is unique | responsive contract matrix | 已通过 |
+| EXP-500 | frontend | ipad-820: element id heroStatus is unique | responsive contract matrix | 已通过 |
 | EXP-501 | frontend | mobile-390: control 1 has explicit label and id | responsive contract matrix | 已通过 |
 | EXP-502 | frontend | mobile-390: control 2 has explicit label and id | responsive contract matrix | 已通过 |
 | EXP-503 | frontend | mobile-390: control 3 has explicit label and id | responsive contract matrix | 已通过 |
@@ -529,378 +529,378 @@
 | EXP-523 | frontend | mobile-390: control 23 has explicit label and id | responsive contract matrix | 已通过 |
 | EXP-524 | frontend | mobile-390: control 24 has explicit label and id | responsive contract matrix | 已通过 |
 | EXP-525 | frontend | mobile-390: control 25 has explicit label and id | responsive contract matrix | 已通过 |
-| EXP-526 | frontend | mobile-390: button 1 declares behavior | responsive contract matrix | 已通过 |
-| EXP-527 | frontend | mobile-390: button 2 declares behavior | responsive contract matrix | 已通过 |
-| EXP-528 | frontend | mobile-390: button 3 declares behavior | responsive contract matrix | 已通过 |
-| EXP-529 | frontend | mobile-390: button 4 declares behavior | responsive contract matrix | 已通过 |
-| EXP-530 | frontend | mobile-390: button 5 declares behavior | responsive contract matrix | 已通过 |
-| EXP-531 | frontend | mobile-390: button 6 declares behavior | responsive contract matrix | 已通过 |
-| EXP-532 | frontend | mobile-390: button 7 declares behavior | responsive contract matrix | 已通过 |
-| EXP-533 | frontend | mobile-390: button 8 declares behavior | responsive contract matrix | 已通过 |
-| EXP-534 | frontend | mobile-390: button 9 declares behavior | responsive contract matrix | 已通过 |
-| EXP-535 | frontend | mobile-390: button 10 declares behavior | responsive contract matrix | 已通过 |
-| EXP-536 | frontend | mobile-390: button 11 declares behavior | responsive contract matrix | 已通过 |
-| EXP-537 | frontend | mobile-390: button 12 declares behavior | responsive contract matrix | 已通过 |
-| EXP-538 | frontend | mobile-390: button 13 declares behavior | responsive contract matrix | 已通过 |
-| EXP-539 | frontend | mobile-390: button 14 declares behavior | responsive contract matrix | 已通过 |
-| EXP-540 | frontend | mobile-390: button 15 declares behavior | responsive contract matrix | 已通过 |
-| EXP-541 | frontend | mobile-390: button 16 declares behavior | responsive contract matrix | 已通过 |
-| EXP-542 | frontend | mobile-390: button 17 declares behavior | responsive contract matrix | 已通过 |
-| EXP-543 | frontend | mobile-390: button 18 declares behavior | responsive contract matrix | 已通过 |
-| EXP-544 | frontend | mobile-390: button 19 declares behavior | responsive contract matrix | 已通过 |
-| EXP-545 | frontend | mobile-390: button 20 declares behavior | responsive contract matrix | 已通过 |
-| EXP-546 | frontend | mobile-390: button 21 declares behavior | responsive contract matrix | 已通过 |
-| EXP-547 | frontend | mobile-390: button 22 declares behavior | responsive contract matrix | 已通过 |
-| EXP-548 | frontend | mobile-390: button 23 declares behavior | responsive contract matrix | 已通过 |
-| EXP-549 | frontend | mobile-390: button 24 declares behavior | responsive contract matrix | 已通过 |
-| EXP-550 | frontend | mobile-390: button 25 declares behavior | responsive contract matrix | 已通过 |
-| EXP-551 | frontend | mobile-390: button 26 declares behavior | responsive contract matrix | 已通过 |
-| EXP-552 | frontend | mobile-390: button 27 declares behavior | responsive contract matrix | 已通过 |
-| EXP-553 | frontend | mobile-390: button 28 declares behavior | responsive contract matrix | 已通过 |
-| EXP-554 | frontend | mobile-390: button 29 declares behavior | responsive contract matrix | 已通过 |
-| EXP-555 | frontend | mobile-390: button 30 declares behavior | responsive contract matrix | 已通过 |
-| EXP-556 | frontend | mobile-390: button 31 declares behavior | responsive contract matrix | 已通过 |
-| EXP-557 | frontend | mobile-390: button 32 declares behavior | responsive contract matrix | 已通过 |
-| EXP-558 | frontend | mobile-390: button 33 declares behavior | responsive contract matrix | 已通过 |
-| EXP-559 | frontend | mobile-390: button 34 declares behavior | responsive contract matrix | 已通过 |
-| EXP-560 | frontend | mobile-390: button 35 declares behavior | responsive contract matrix | 已通过 |
-| EXP-561 | frontend | mobile-390: button 36 declares behavior | responsive contract matrix | 已通过 |
-| EXP-562 | frontend | mobile-390: button 37 declares behavior | responsive contract matrix | 已通过 |
-| EXP-563 | frontend | mobile-390: button 38 declares behavior | responsive contract matrix | 已通过 |
-| EXP-564 | frontend | mobile-390: button 39 declares behavior | responsive contract matrix | 已通过 |
-| EXP-565 | frontend | mobile-390: element id flowCanvas is unique | responsive contract matrix | 已通过 |
-| EXP-566 | frontend | mobile-390: element id login is unique | responsive contract matrix | 已通过 |
-| EXP-567 | frontend | mobile-390: element id matrixCanvas is unique | responsive contract matrix | 已通过 |
-| EXP-568 | frontend | mobile-390: element id matrixRate is unique | responsive contract matrix | 已通过 |
-| EXP-569 | frontend | mobile-390: element id matrixPackets is unique | responsive contract matrix | 已通过 |
-| EXP-570 | frontend | mobile-390: element id matrixRoute is unique | responsive contract matrix | 已通过 |
-| EXP-571 | frontend | mobile-390: element id loginForm is unique | responsive contract matrix | 已通过 |
-| EXP-572 | frontend | mobile-390: element id loginPassword is unique | responsive contract matrix | 已通过 |
-| EXP-573 | frontend | mobile-390: element id loginPasswordToggle is unique | responsive contract matrix | 已通过 |
-| EXP-574 | frontend | mobile-390: element id loginError is unique | responsive contract matrix | 已通过 |
-| EXP-575 | frontend | mobile-390: element id loginSubmit is unique | responsive contract matrix | 已通过 |
-| EXP-576 | frontend | mobile-390: element id app is unique | responsive contract matrix | 已通过 |
-| EXP-577 | frontend | mobile-390: element id mobileMore is unique | responsive contract matrix | 已通过 |
-| EXP-578 | frontend | mobile-390: element id logout is unique | responsive contract matrix | 已通过 |
-| EXP-579 | frontend | mobile-390: element id mainContent is unique | responsive contract matrix | 已通过 |
-| EXP-580 | frontend | mobile-390: element id contextSection is unique | responsive contract matrix | 已通过 |
-| EXP-581 | frontend | mobile-390: element id pageGreeting is unique | responsive contract matrix | 已通过 |
-| EXP-582 | frontend | mobile-390: element id pageTitle is unique | responsive contract matrix | 已通过 |
-| EXP-583 | frontend | mobile-390: element id pageSubtitle is unique | responsive contract matrix | 已通过 |
-| EXP-584 | frontend | mobile-390: element id clock is unique | responsive contract matrix | 已通过 |
-| EXP-585 | frontend | mobile-390: element id motionToggle is unique | responsive contract matrix | 已通过 |
-| EXP-586 | frontend | mobile-390: element id themeToggle is unique | responsive contract matrix | 已通过 |
-| EXP-587 | frontend | mobile-390: element id themeIconUse is unique | responsive contract matrix | 已通过 |
-| EXP-588 | frontend | mobile-390: element id refresh is unique | responsive contract matrix | 已通过 |
-| EXP-589 | frontend | mobile-390: element id dashboard is unique | responsive contract matrix | 已通过 |
-| EXP-590 | frontend | mobile-390: element id heroStatus is unique | responsive contract matrix | 已通过 |
-| EXP-591 | frontend | mobile-390: element id heroGreeting is unique | responsive contract matrix | 已通过 |
-| EXP-592 | frontend | mobile-390: element id heroHeadline is unique | responsive contract matrix | 已通过 |
-| EXP-593 | frontend | mobile-390: element id testNetwork is unique | responsive contract matrix | 已通过 |
-| EXP-594 | frontend | mobile-390: element id serviceState is unique | responsive contract matrix | 已通过 |
-| EXP-595 | frontend | mobile-390: element id serviceHint is unique | responsive contract matrix | 已通过 |
-| EXP-596 | frontend | mobile-390: element id forwardState is unique | responsive contract matrix | 已通过 |
-| EXP-597 | frontend | mobile-390: element id nodeState is unique | responsive contract matrix | 已通过 |
-| EXP-598 | frontend | mobile-390: element id nodeHint is unique | responsive contract matrix | 已通过 |
-| EXP-599 | frontend | mobile-390: element id ruleCoverage is unique | responsive contract matrix | 已通过 |
-| EXP-600 | frontend | mobile-390: element id restartService is unique | responsive contract matrix | 已通过 |
-| EXP-601 | performance | cached config load 1 | 0.0662 ms | 已通过 |
-| EXP-602 | performance | cached config load 2 | 0.0508 ms | 已通过 |
-| EXP-603 | performance | cached config load 3 | 0.0494 ms | 已通过 |
-| EXP-604 | performance | cached config load 4 | 0.0475 ms | 已通过 |
-| EXP-605 | performance | cached config load 5 | 0.0491 ms | 已通过 |
-| EXP-606 | performance | cached config load 6 | 0.0483 ms | 已通过 |
-| EXP-607 | performance | cached config load 7 | 0.0474 ms | 已通过 |
-| EXP-608 | performance | cached config load 8 | 0.0476 ms | 已通过 |
-| EXP-609 | performance | cached config load 9 | 0.0476 ms | 已通过 |
-| EXP-610 | performance | cached config load 10 | 0.0474 ms | 已通过 |
-| EXP-611 | performance | cached config load 11 | 0.0494 ms | 已通过 |
-| EXP-612 | performance | cached config load 12 | 0.0524 ms | 已通过 |
-| EXP-613 | performance | cached config load 13 | 0.0605 ms | 已通过 |
-| EXP-614 | performance | cached config load 14 | 0.0494 ms | 已通过 |
-| EXP-615 | performance | cached config load 15 | 0.0490 ms | 已通过 |
-| EXP-616 | performance | cached config load 16 | 0.0501 ms | 已通过 |
-| EXP-617 | performance | cached config load 17 | 0.0510 ms | 已通过 |
-| EXP-618 | performance | cached config load 18 | 0.0497 ms | 已通过 |
-| EXP-619 | performance | cached config load 19 | 0.0512 ms | 已通过 |
-| EXP-620 | performance | cached config load 20 | 0.0619 ms | 已通过 |
-| EXP-621 | performance | cached config load 21 | 0.0546 ms | 已通过 |
-| EXP-622 | performance | cached config load 22 | 0.0473 ms | 已通过 |
-| EXP-623 | performance | cached config load 23 | 0.0485 ms | 已通过 |
-| EXP-624 | performance | cached config load 24 | 0.0479 ms | 已通过 |
-| EXP-625 | performance | cached config load 25 | 0.0467 ms | 已通过 |
-| EXP-626 | performance | cached config load 26 | 0.0496 ms | 已通过 |
-| EXP-627 | performance | cached config load 27 | 0.0489 ms | 已通过 |
-| EXP-628 | performance | cached config load 28 | 0.0473 ms | 已通过 |
-| EXP-629 | performance | cached config load 29 | 0.0478 ms | 已通过 |
-| EXP-630 | performance | cached config load 30 | 0.0469 ms | 已通过 |
-| EXP-631 | performance | cached config load 31 | 0.0471 ms | 已通过 |
-| EXP-632 | performance | cached config load 32 | 0.0506 ms | 已通过 |
-| EXP-633 | performance | cached config load 33 | 0.0467 ms | 已通过 |
-| EXP-634 | performance | cached config load 34 | 0.0474 ms | 已通过 |
-| EXP-635 | performance | cached config load 35 | 0.0477 ms | 已通过 |
-| EXP-636 | performance | cached config load 36 | 0.0473 ms | 已通过 |
-| EXP-637 | performance | cached config load 37 | 0.0465 ms | 已通过 |
-| EXP-638 | performance | cached config load 38 | 0.0468 ms | 已通过 |
-| EXP-639 | performance | cached config load 39 | 0.0467 ms | 已通过 |
-| EXP-640 | performance | cached config load 40 | 0.0468 ms | 已通过 |
-| EXP-641 | performance | cached config load 41 | 0.0484 ms | 已通过 |
-| EXP-642 | performance | cached config load 42 | 0.0472 ms | 已通过 |
-| EXP-643 | performance | cached config load 43 | 0.0470 ms | 已通过 |
-| EXP-644 | performance | cached config load 44 | 0.0468 ms | 已通过 |
-| EXP-645 | performance | cached config load 45 | 0.0466 ms | 已通过 |
-| EXP-646 | performance | cached config load 46 | 0.0478 ms | 已通过 |
-| EXP-647 | performance | cached config load 47 | 0.0480 ms | 已通过 |
-| EXP-648 | performance | cached config load 48 | 0.0465 ms | 已通过 |
-| EXP-649 | performance | cached config load 49 | 0.0470 ms | 已通过 |
-| EXP-650 | performance | cached config load 50 | 0.0471 ms | 已通过 |
-| EXP-651 | performance | cached config load 51 | 0.0477 ms | 已通过 |
-| EXP-652 | performance | cached config load 52 | 0.1441 ms | 已通过 |
-| EXP-653 | performance | cached config load 53 | 0.0564 ms | 已通过 |
-| EXP-654 | performance | cached config load 54 | 0.0476 ms | 已通过 |
-| EXP-655 | performance | cached config load 55 | 0.0473 ms | 已通过 |
-| EXP-656 | performance | cached config load 56 | 0.0476 ms | 已通过 |
-| EXP-657 | performance | cached config load 57 | 0.0466 ms | 已通过 |
-| EXP-658 | performance | cached config load 58 | 0.0471 ms | 已通过 |
-| EXP-659 | performance | cached config load 59 | 0.0479 ms | 已通过 |
-| EXP-660 | performance | cached config load 60 | 0.0470 ms | 已通过 |
-| EXP-661 | performance | cached config load 61 | 0.0465 ms | 已通过 |
-| EXP-662 | performance | cached config load 62 | 0.0468 ms | 已通过 |
-| EXP-663 | performance | cached config load 63 | 0.0467 ms | 已通过 |
-| EXP-664 | performance | cached config load 64 | 0.0466 ms | 已通过 |
-| EXP-665 | performance | cached config load 65 | 0.0476 ms | 已通过 |
-| EXP-666 | performance | cached config load 66 | 0.0470 ms | 已通过 |
-| EXP-667 | performance | cached config load 67 | 0.0465 ms | 已通过 |
-| EXP-668 | performance | cached config load 68 | 0.0458 ms | 已通过 |
-| EXP-669 | performance | cached config load 69 | 0.0462 ms | 已通过 |
-| EXP-670 | performance | cached config load 70 | 0.0492 ms | 已通过 |
-| EXP-671 | performance | cached config load 71 | 0.0483 ms | 已通过 |
-| EXP-672 | performance | cached config load 72 | 0.0461 ms | 已通过 |
-| EXP-673 | performance | cached config load 73 | 0.0467 ms | 已通过 |
-| EXP-674 | performance | cached config load 74 | 0.0463 ms | 已通过 |
-| EXP-675 | performance | cached config load 75 | 0.0467 ms | 已通过 |
-| EXP-676 | performance | cached config load 76 | 0.0473 ms | 已通过 |
-| EXP-677 | performance | cached config load 77 | 0.0477 ms | 已通过 |
-| EXP-678 | performance | cached config load 78 | 0.0462 ms | 已通过 |
-| EXP-679 | performance | cached config load 79 | 0.0468 ms | 已通过 |
-| EXP-680 | performance | cached config load 80 | 0.0469 ms | 已通过 |
-| EXP-681 | performance | cached config load 81 | 0.0475 ms | 已通过 |
-| EXP-682 | performance | cached config load 82 | 0.0469 ms | 已通过 |
-| EXP-683 | performance | cached config load 83 | 0.0474 ms | 已通过 |
-| EXP-684 | performance | cached config load 84 | 0.0466 ms | 已通过 |
-| EXP-685 | performance | cached config load 85 | 0.0479 ms | 已通过 |
-| EXP-686 | performance | cached config load 86 | 0.0472 ms | 已通过 |
-| EXP-687 | performance | cached config load 87 | 0.0472 ms | 已通过 |
-| EXP-688 | performance | cached config load 88 | 0.0463 ms | 已通过 |
-| EXP-689 | performance | cached config load 89 | 0.0473 ms | 已通过 |
-| EXP-690 | performance | cached config load 90 | 0.0486 ms | 已通过 |
-| EXP-691 | performance | cached config load 91 | 0.0479 ms | 已通过 |
-| EXP-692 | performance | cached config load 92 | 0.0468 ms | 已通过 |
-| EXP-693 | performance | cached config load 93 | 0.0470 ms | 已通过 |
-| EXP-694 | performance | cached config load 94 | 0.0466 ms | 已通过 |
+| EXP-526 | frontend | mobile-390: control 26 has explicit label and id | responsive contract matrix | 已通过 |
+| EXP-527 | frontend | mobile-390: button 1 declares behavior | responsive contract matrix | 已通过 |
+| EXP-528 | frontend | mobile-390: button 2 declares behavior | responsive contract matrix | 已通过 |
+| EXP-529 | frontend | mobile-390: button 3 declares behavior | responsive contract matrix | 已通过 |
+| EXP-530 | frontend | mobile-390: button 4 declares behavior | responsive contract matrix | 已通过 |
+| EXP-531 | frontend | mobile-390: button 5 declares behavior | responsive contract matrix | 已通过 |
+| EXP-532 | frontend | mobile-390: button 6 declares behavior | responsive contract matrix | 已通过 |
+| EXP-533 | frontend | mobile-390: button 7 declares behavior | responsive contract matrix | 已通过 |
+| EXP-534 | frontend | mobile-390: button 8 declares behavior | responsive contract matrix | 已通过 |
+| EXP-535 | frontend | mobile-390: button 9 declares behavior | responsive contract matrix | 已通过 |
+| EXP-536 | frontend | mobile-390: button 10 declares behavior | responsive contract matrix | 已通过 |
+| EXP-537 | frontend | mobile-390: button 11 declares behavior | responsive contract matrix | 已通过 |
+| EXP-538 | frontend | mobile-390: button 12 declares behavior | responsive contract matrix | 已通过 |
+| EXP-539 | frontend | mobile-390: button 13 declares behavior | responsive contract matrix | 已通过 |
+| EXP-540 | frontend | mobile-390: button 14 declares behavior | responsive contract matrix | 已通过 |
+| EXP-541 | frontend | mobile-390: button 15 declares behavior | responsive contract matrix | 已通过 |
+| EXP-542 | frontend | mobile-390: button 16 declares behavior | responsive contract matrix | 已通过 |
+| EXP-543 | frontend | mobile-390: button 17 declares behavior | responsive contract matrix | 已通过 |
+| EXP-544 | frontend | mobile-390: button 18 declares behavior | responsive contract matrix | 已通过 |
+| EXP-545 | frontend | mobile-390: button 19 declares behavior | responsive contract matrix | 已通过 |
+| EXP-546 | frontend | mobile-390: button 20 declares behavior | responsive contract matrix | 已通过 |
+| EXP-547 | frontend | mobile-390: button 21 declares behavior | responsive contract matrix | 已通过 |
+| EXP-548 | frontend | mobile-390: button 22 declares behavior | responsive contract matrix | 已通过 |
+| EXP-549 | frontend | mobile-390: button 23 declares behavior | responsive contract matrix | 已通过 |
+| EXP-550 | frontend | mobile-390: button 24 declares behavior | responsive contract matrix | 已通过 |
+| EXP-551 | frontend | mobile-390: button 25 declares behavior | responsive contract matrix | 已通过 |
+| EXP-552 | frontend | mobile-390: button 26 declares behavior | responsive contract matrix | 已通过 |
+| EXP-553 | frontend | mobile-390: button 27 declares behavior | responsive contract matrix | 已通过 |
+| EXP-554 | frontend | mobile-390: button 28 declares behavior | responsive contract matrix | 已通过 |
+| EXP-555 | frontend | mobile-390: button 29 declares behavior | responsive contract matrix | 已通过 |
+| EXP-556 | frontend | mobile-390: button 30 declares behavior | responsive contract matrix | 已通过 |
+| EXP-557 | frontend | mobile-390: button 31 declares behavior | responsive contract matrix | 已通过 |
+| EXP-558 | frontend | mobile-390: button 32 declares behavior | responsive contract matrix | 已通过 |
+| EXP-559 | frontend | mobile-390: button 33 declares behavior | responsive contract matrix | 已通过 |
+| EXP-560 | frontend | mobile-390: button 34 declares behavior | responsive contract matrix | 已通过 |
+| EXP-561 | frontend | mobile-390: button 35 declares behavior | responsive contract matrix | 已通过 |
+| EXP-562 | frontend | mobile-390: button 36 declares behavior | responsive contract matrix | 已通过 |
+| EXP-563 | frontend | mobile-390: button 37 declares behavior | responsive contract matrix | 已通过 |
+| EXP-564 | frontend | mobile-390: button 38 declares behavior | responsive contract matrix | 已通过 |
+| EXP-565 | frontend | mobile-390: button 39 declares behavior | responsive contract matrix | 已通过 |
+| EXP-566 | frontend | mobile-390: button 40 declares behavior | responsive contract matrix | 已通过 |
+| EXP-567 | frontend | mobile-390: button 41 declares behavior | responsive contract matrix | 已通过 |
+| EXP-568 | frontend | mobile-390: button 42 declares behavior | responsive contract matrix | 已通过 |
+| EXP-569 | frontend | mobile-390: button 43 declares behavior | responsive contract matrix | 已通过 |
+| EXP-570 | frontend | mobile-390: button 44 declares behavior | responsive contract matrix | 已通过 |
+| EXP-571 | frontend | mobile-390: element id flowCanvas is unique | responsive contract matrix | 已通过 |
+| EXP-572 | frontend | mobile-390: element id login is unique | responsive contract matrix | 已通过 |
+| EXP-573 | frontend | mobile-390: element id matrixCanvas is unique | responsive contract matrix | 已通过 |
+| EXP-574 | frontend | mobile-390: element id matrixRate is unique | responsive contract matrix | 已通过 |
+| EXP-575 | frontend | mobile-390: element id matrixPackets is unique | responsive contract matrix | 已通过 |
+| EXP-576 | frontend | mobile-390: element id matrixRoute is unique | responsive contract matrix | 已通过 |
+| EXP-577 | frontend | mobile-390: element id loginForm is unique | responsive contract matrix | 已通过 |
+| EXP-578 | frontend | mobile-390: element id loginPassword is unique | responsive contract matrix | 已通过 |
+| EXP-579 | frontend | mobile-390: element id loginPasswordToggle is unique | responsive contract matrix | 已通过 |
+| EXP-580 | frontend | mobile-390: element id loginError is unique | responsive contract matrix | 已通过 |
+| EXP-581 | frontend | mobile-390: element id loginSubmit is unique | responsive contract matrix | 已通过 |
+| EXP-582 | frontend | mobile-390: element id app is unique | responsive contract matrix | 已通过 |
+| EXP-583 | frontend | mobile-390: element id mobileMore is unique | responsive contract matrix | 已通过 |
+| EXP-584 | frontend | mobile-390: element id logout is unique | responsive contract matrix | 已通过 |
+| EXP-585 | frontend | mobile-390: element id mainContent is unique | responsive contract matrix | 已通过 |
+| EXP-586 | frontend | mobile-390: element id contextSection is unique | responsive contract matrix | 已通过 |
+| EXP-587 | frontend | mobile-390: element id pageGreeting is unique | responsive contract matrix | 已通过 |
+| EXP-588 | frontend | mobile-390: element id pageTitle is unique | responsive contract matrix | 已通过 |
+| EXP-589 | frontend | mobile-390: element id pageSubtitle is unique | responsive contract matrix | 已通过 |
+| EXP-590 | frontend | mobile-390: element id clock is unique | responsive contract matrix | 已通过 |
+| EXP-591 | frontend | mobile-390: element id motionToggle is unique | responsive contract matrix | 已通过 |
+| EXP-592 | frontend | mobile-390: element id themeToggle is unique | responsive contract matrix | 已通过 |
+| EXP-593 | frontend | mobile-390: element id themeIconUse is unique | responsive contract matrix | 已通过 |
+| EXP-594 | frontend | mobile-390: element id refresh is unique | responsive contract matrix | 已通过 |
+| EXP-595 | frontend | mobile-390: element id globalHealthDot is unique | responsive contract matrix | 已通过 |
+| EXP-596 | frontend | mobile-390: element id globalHealth is unique | responsive contract matrix | 已通过 |
+| EXP-597 | frontend | mobile-390: element id globalMode is unique | responsive contract matrix | 已通过 |
+| EXP-598 | frontend | mobile-390: element id globalNode is unique | responsive contract matrix | 已通过 |
+| EXP-599 | frontend | mobile-390: element id dashboard is unique | responsive contract matrix | 已通过 |
+| EXP-600 | frontend | mobile-390: element id heroStatus is unique | responsive contract matrix | 已通过 |
+| EXP-601 | performance | cached config load 1 | 0.0604 ms | 已通过 |
+| EXP-602 | performance | cached config load 2 | 0.0459 ms | 已通过 |
+| EXP-603 | performance | cached config load 3 | 0.0438 ms | 已通过 |
+| EXP-604 | performance | cached config load 4 | 0.0424 ms | 已通过 |
+| EXP-605 | performance | cached config load 5 | 0.0434 ms | 已通过 |
+| EXP-606 | performance | cached config load 6 | 0.0422 ms | 已通过 |
+| EXP-607 | performance | cached config load 7 | 0.0424 ms | 已通过 |
+| EXP-608 | performance | cached config load 8 | 0.0424 ms | 已通过 |
+| EXP-609 | performance | cached config load 9 | 0.0415 ms | 已通过 |
+| EXP-610 | performance | cached config load 10 | 0.0421 ms | 已通过 |
+| EXP-611 | performance | cached config load 11 | 0.0463 ms | 已通过 |
+| EXP-612 | performance | cached config load 12 | 0.0451 ms | 已通过 |
+| EXP-613 | performance | cached config load 13 | 0.0446 ms | 已通过 |
+| EXP-614 | performance | cached config load 14 | 0.0476 ms | 已通过 |
+| EXP-615 | performance | cached config load 15 | 0.0470 ms | 已通过 |
+| EXP-616 | performance | cached config load 16 | 0.0475 ms | 已通过 |
+| EXP-617 | performance | cached config load 17 | 0.0496 ms | 已通过 |
+| EXP-618 | performance | cached config load 18 | 0.0423 ms | 已通过 |
+| EXP-619 | performance | cached config load 19 | 0.0423 ms | 已通过 |
+| EXP-620 | performance | cached config load 20 | 0.0416 ms | 已通过 |
+| EXP-621 | performance | cached config load 21 | 0.0421 ms | 已通过 |
+| EXP-622 | performance | cached config load 22 | 0.0421 ms | 已通过 |
+| EXP-623 | performance | cached config load 23 | 0.0436 ms | 已通过 |
+| EXP-624 | performance | cached config load 24 | 0.0420 ms | 已通过 |
+| EXP-625 | performance | cached config load 25 | 0.0426 ms | 已通过 |
+| EXP-626 | performance | cached config load 26 | 0.0418 ms | 已通过 |
+| EXP-627 | performance | cached config load 27 | 0.0420 ms | 已通过 |
+| EXP-628 | performance | cached config load 28 | 0.0422 ms | 已通过 |
+| EXP-629 | performance | cached config load 29 | 0.0424 ms | 已通过 |
+| EXP-630 | performance | cached config load 30 | 0.0413 ms | 已通过 |
+| EXP-631 | performance | cached config load 31 | 0.0413 ms | 已通过 |
+| EXP-632 | performance | cached config load 32 | 0.0419 ms | 已通过 |
+| EXP-633 | performance | cached config load 33 | 0.0417 ms | 已通过 |
+| EXP-634 | performance | cached config load 34 | 0.0416 ms | 已通过 |
+| EXP-635 | performance | cached config load 35 | 0.0425 ms | 已通过 |
+| EXP-636 | performance | cached config load 36 | 0.0416 ms | 已通过 |
+| EXP-637 | performance | cached config load 37 | 0.0420 ms | 已通过 |
+| EXP-638 | performance | cached config load 38 | 0.0425 ms | 已通过 |
+| EXP-639 | performance | cached config load 39 | 0.0416 ms | 已通过 |
+| EXP-640 | performance | cached config load 40 | 0.0418 ms | 已通过 |
+| EXP-641 | performance | cached config load 41 | 0.0424 ms | 已通过 |
+| EXP-642 | performance | cached config load 42 | 0.0423 ms | 已通过 |
+| EXP-643 | performance | cached config load 43 | 0.0413 ms | 已通过 |
+| EXP-644 | performance | cached config load 44 | 0.0415 ms | 已通过 |
+| EXP-645 | performance | cached config load 45 | 0.0415 ms | 已通过 |
+| EXP-646 | performance | cached config load 46 | 0.0418 ms | 已通过 |
+| EXP-647 | performance | cached config load 47 | 0.0426 ms | 已通过 |
+| EXP-648 | performance | cached config load 48 | 0.0419 ms | 已通过 |
+| EXP-649 | performance | cached config load 49 | 0.0452 ms | 已通过 |
+| EXP-650 | performance | cached config load 50 | 0.0417 ms | 已通过 |
+| EXP-651 | performance | cached config load 51 | 0.0420 ms | 已通过 |
+| EXP-652 | performance | cached config load 52 | 0.0419 ms | 已通过 |
+| EXP-653 | performance | cached config load 53 | 0.0431 ms | 已通过 |
+| EXP-654 | performance | cached config load 54 | 0.0418 ms | 已通过 |
+| EXP-655 | performance | cached config load 55 | 0.0416 ms | 已通过 |
+| EXP-656 | performance | cached config load 56 | 0.0434 ms | 已通过 |
+| EXP-657 | performance | cached config load 57 | 0.0422 ms | 已通过 |
+| EXP-658 | performance | cached config load 58 | 0.0422 ms | 已通过 |
+| EXP-659 | performance | cached config load 59 | 0.0426 ms | 已通过 |
+| EXP-660 | performance | cached config load 60 | 0.0426 ms | 已通过 |
+| EXP-661 | performance | cached config load 61 | 0.0448 ms | 已通过 |
+| EXP-662 | performance | cached config load 62 | 0.0453 ms | 已通过 |
+| EXP-663 | performance | cached config load 63 | 0.0580 ms | 已通过 |
+| EXP-664 | performance | cached config load 64 | 0.0692 ms | 已通过 |
+| EXP-665 | performance | cached config load 65 | 0.0570 ms | 已通过 |
+| EXP-666 | performance | cached config load 66 | 0.0502 ms | 已通过 |
+| EXP-667 | performance | cached config load 67 | 0.0503 ms | 已通过 |
+| EXP-668 | performance | cached config load 68 | 0.0466 ms | 已通过 |
+| EXP-669 | performance | cached config load 69 | 0.0457 ms | 已通过 |
+| EXP-670 | performance | cached config load 70 | 0.0480 ms | 已通过 |
+| EXP-671 | performance | cached config load 71 | 0.0498 ms | 已通过 |
+| EXP-672 | performance | cached config load 72 | 0.0496 ms | 已通过 |
+| EXP-673 | performance | cached config load 73 | 0.0595 ms | 已通过 |
+| EXP-674 | performance | cached config load 74 | 0.0765 ms | 已通过 |
+| EXP-675 | performance | cached config load 75 | 0.0497 ms | 已通过 |
+| EXP-676 | performance | cached config load 76 | 0.0459 ms | 已通过 |
+| EXP-677 | performance | cached config load 77 | 0.0604 ms | 已通过 |
+| EXP-678 | performance | cached config load 78 | 0.0491 ms | 已通过 |
+| EXP-679 | performance | cached config load 79 | 0.0455 ms | 已通过 |
+| EXP-680 | performance | cached config load 80 | 0.0585 ms | 已通过 |
+| EXP-681 | performance | cached config load 81 | 0.0481 ms | 已通过 |
+| EXP-682 | performance | cached config load 82 | 0.0484 ms | 已通过 |
+| EXP-683 | performance | cached config load 83 | 0.0459 ms | 已通过 |
+| EXP-684 | performance | cached config load 84 | 0.0448 ms | 已通过 |
+| EXP-685 | performance | cached config load 85 | 0.0447 ms | 已通过 |
+| EXP-686 | performance | cached config load 86 | 0.0442 ms | 已通过 |
+| EXP-687 | performance | cached config load 87 | 0.0437 ms | 已通过 |
+| EXP-688 | performance | cached config load 88 | 0.0421 ms | 已通过 |
+| EXP-689 | performance | cached config load 89 | 0.0429 ms | 已通过 |
+| EXP-690 | performance | cached config load 90 | 0.0415 ms | 已通过 |
+| EXP-691 | performance | cached config load 91 | 0.0417 ms | 已通过 |
+| EXP-692 | performance | cached config load 92 | 0.0425 ms | 已通过 |
+| EXP-693 | performance | cached config load 93 | 0.0436 ms | 已通过 |
+| EXP-694 | performance | cached config load 94 | 0.0444 ms | 已通过 |
 | EXP-695 | performance | cached config load 95 | 0.0482 ms | 已通过 |
-| EXP-696 | performance | cached config load 96 | 0.0472 ms | 已通过 |
-| EXP-697 | performance | cached config load 97 | 0.0473 ms | 已通过 |
-| EXP-698 | performance | cached config load 98 | 0.0472 ms | 已通过 |
-| EXP-699 | performance | cached config load 99 | 0.0473 ms | 已通过 |
-| EXP-700 | performance | cached config load 100 | 0.0471 ms | 已通过 |
-| EXP-701 | performance | sing-box render workload 1 | 0.0357 ms, 1 direct domains | 已通过 |
-| EXP-702 | performance | sing-box render workload 2 | 0.0178 ms, 2 direct domains | 已通过 |
-| EXP-703 | performance | sing-box render workload 3 | 0.0124 ms, 3 direct domains | 已通过 |
-| EXP-704 | performance | sing-box render workload 4 | 0.0100 ms, 4 direct domains | 已通过 |
-| EXP-705 | performance | sing-box render workload 5 | 0.0094 ms, 5 direct domains | 已通过 |
-| EXP-706 | performance | sing-box render workload 6 | 0.0098 ms, 6 direct domains | 已通过 |
-| EXP-707 | performance | sing-box render workload 7 | 0.0094 ms, 7 direct domains | 已通过 |
-| EXP-708 | performance | sing-box render workload 8 | 0.0092 ms, 8 direct domains | 已通过 |
-| EXP-709 | performance | sing-box render workload 9 | 0.0091 ms, 9 direct domains | 已通过 |
-| EXP-710 | performance | sing-box render workload 10 | 0.0095 ms, 10 direct domains | 已通过 |
-| EXP-711 | performance | sing-box render workload 11 | 0.0094 ms, 11 direct domains | 已通过 |
-| EXP-712 | performance | sing-box render workload 12 | 0.0096 ms, 12 direct domains | 已通过 |
-| EXP-713 | performance | sing-box render workload 13 | 0.0092 ms, 13 direct domains | 已通过 |
-| EXP-714 | performance | sing-box render workload 14 | 0.0092 ms, 14 direct domains | 已通过 |
-| EXP-715 | performance | sing-box render workload 15 | 0.0093 ms, 15 direct domains | 已通过 |
-| EXP-716 | performance | sing-box render workload 16 | 0.0089 ms, 16 direct domains | 已通过 |
-| EXP-717 | performance | sing-box render workload 17 | 0.0091 ms, 17 direct domains | 已通过 |
-| EXP-718 | performance | sing-box render workload 18 | 0.0096 ms, 18 direct domains | 已通过 |
-| EXP-719 | performance | sing-box render workload 19 | 0.0090 ms, 19 direct domains | 已通过 |
-| EXP-720 | performance | sing-box render workload 20 | 0.0090 ms, 20 direct domains | 已通过 |
-| EXP-721 | performance | sing-box render workload 21 | 0.0090 ms, 21 direct domains | 已通过 |
-| EXP-722 | performance | sing-box render workload 22 | 0.0089 ms, 22 direct domains | 已通过 |
-| EXP-723 | performance | sing-box render workload 23 | 0.0092 ms, 23 direct domains | 已通过 |
-| EXP-724 | performance | sing-box render workload 24 | 0.0092 ms, 24 direct domains | 已通过 |
-| EXP-725 | performance | sing-box render workload 25 | 0.0127 ms, 25 direct domains | 已通过 |
-| EXP-726 | performance | sing-box render workload 26 | 0.0140 ms, 26 direct domains | 已通过 |
-| EXP-727 | performance | sing-box render workload 27 | 0.0132 ms, 27 direct domains | 已通过 |
-| EXP-728 | performance | sing-box render workload 28 | 0.0152 ms, 28 direct domains | 已通过 |
-| EXP-729 | performance | sing-box render workload 29 | 0.0120 ms, 29 direct domains | 已通过 |
-| EXP-730 | performance | sing-box render workload 30 | 0.0123 ms, 30 direct domains | 已通过 |
-| EXP-731 | performance | sing-box render workload 31 | 0.0152 ms, 31 direct domains | 已通过 |
-| EXP-732 | performance | sing-box render workload 32 | 0.0107 ms, 32 direct domains | 已通过 |
-| EXP-733 | performance | sing-box render workload 33 | 0.0093 ms, 33 direct domains | 已通过 |
-| EXP-734 | performance | sing-box render workload 34 | 0.0092 ms, 34 direct domains | 已通过 |
-| EXP-735 | performance | sing-box render workload 35 | 0.0098 ms, 35 direct domains | 已通过 |
-| EXP-736 | performance | sing-box render workload 36 | 0.0094 ms, 36 direct domains | 已通过 |
-| EXP-737 | performance | sing-box render workload 37 | 0.0089 ms, 37 direct domains | 已通过 |
-| EXP-738 | performance | sing-box render workload 38 | 0.0090 ms, 38 direct domains | 已通过 |
-| EXP-739 | performance | sing-box render workload 39 | 0.0087 ms, 39 direct domains | 已通过 |
-| EXP-740 | performance | sing-box render workload 40 | 0.0087 ms, 40 direct domains | 已通过 |
-| EXP-741 | performance | sing-box render workload 41 | 0.0091 ms, 41 direct domains | 已通过 |
-| EXP-742 | performance | sing-box render workload 42 | 0.0094 ms, 42 direct domains | 已通过 |
-| EXP-743 | performance | sing-box render workload 43 | 0.0096 ms, 43 direct domains | 已通过 |
-| EXP-744 | performance | sing-box render workload 44 | 0.0091 ms, 44 direct domains | 已通过 |
-| EXP-745 | performance | sing-box render workload 45 | 0.0091 ms, 45 direct domains | 已通过 |
-| EXP-746 | performance | sing-box render workload 46 | 0.0090 ms, 46 direct domains | 已通过 |
-| EXP-747 | performance | sing-box render workload 47 | 0.0119 ms, 47 direct domains | 已通过 |
-| EXP-748 | performance | sing-box render workload 48 | 0.0126 ms, 48 direct domains | 已通过 |
-| EXP-749 | performance | sing-box render workload 49 | 0.0121 ms, 49 direct domains | 已通过 |
-| EXP-750 | performance | sing-box render workload 50 | 0.0093 ms, 50 direct domains | 已通过 |
-| EXP-751 | performance | sing-box render workload 51 | 0.0089 ms, 51 direct domains | 已通过 |
-| EXP-752 | performance | sing-box render workload 52 | 0.0088 ms, 52 direct domains | 已通过 |
-| EXP-753 | performance | sing-box render workload 53 | 0.0089 ms, 53 direct domains | 已通过 |
-| EXP-754 | performance | sing-box render workload 54 | 0.0093 ms, 54 direct domains | 已通过 |
-| EXP-755 | performance | sing-box render workload 55 | 0.0089 ms, 55 direct domains | 已通过 |
-| EXP-756 | performance | sing-box render workload 56 | 0.0088 ms, 56 direct domains | 已通过 |
-| EXP-757 | performance | sing-box render workload 57 | 0.0090 ms, 57 direct domains | 已通过 |
-| EXP-758 | performance | sing-box render workload 58 | 0.0088 ms, 58 direct domains | 已通过 |
-| EXP-759 | performance | sing-box render workload 59 | 0.0091 ms, 59 direct domains | 已通过 |
-| EXP-760 | performance | sing-box render workload 60 | 0.0091 ms, 60 direct domains | 已通过 |
-| EXP-761 | performance | sing-box render workload 61 | 0.0087 ms, 61 direct domains | 已通过 |
-| EXP-762 | performance | sing-box render workload 62 | 0.0088 ms, 62 direct domains | 已通过 |
-| EXP-763 | performance | sing-box render workload 63 | 0.0087 ms, 63 direct domains | 已通过 |
-| EXP-764 | performance | sing-box render workload 64 | 0.0089 ms, 64 direct domains | 已通过 |
-| EXP-765 | performance | sing-box render workload 65 | 0.0091 ms, 65 direct domains | 已通过 |
-| EXP-766 | performance | sing-box render workload 66 | 0.0093 ms, 66 direct domains | 已通过 |
-| EXP-767 | performance | sing-box render workload 67 | 0.0088 ms, 67 direct domains | 已通过 |
-| EXP-768 | performance | sing-box render workload 68 | 0.0090 ms, 68 direct domains | 已通过 |
-| EXP-769 | performance | sing-box render workload 69 | 0.0089 ms, 69 direct domains | 已通过 |
-| EXP-770 | performance | sing-box render workload 70 | 0.0089 ms, 70 direct domains | 已通过 |
-| EXP-771 | performance | sing-box render workload 71 | 0.0089 ms, 71 direct domains | 已通过 |
-| EXP-772 | performance | sing-box render workload 72 | 0.0092 ms, 72 direct domains | 已通过 |
-| EXP-773 | performance | sing-box render workload 73 | 0.0105 ms, 73 direct domains | 已通过 |
-| EXP-774 | performance | sing-box render workload 74 | 0.0088 ms, 74 direct domains | 已通过 |
-| EXP-775 | performance | sing-box render workload 75 | 0.0090 ms, 75 direct domains | 已通过 |
-| EXP-776 | performance | sing-box render workload 76 | 0.0090 ms, 76 direct domains | 已通过 |
-| EXP-777 | performance | sing-box render workload 77 | 0.0089 ms, 77 direct domains | 已通过 |
-| EXP-778 | performance | sing-box render workload 78 | 0.0091 ms, 78 direct domains | 已通过 |
-| EXP-779 | performance | sing-box render workload 79 | 0.0089 ms, 79 direct domains | 已通过 |
-| EXP-780 | performance | sing-box render workload 80 | 0.0089 ms, 80 direct domains | 已通过 |
-| EXP-781 | performance | sing-box render workload 81 | 0.0093 ms, 81 direct domains | 已通过 |
-| EXP-782 | performance | sing-box render workload 82 | 0.0090 ms, 1 direct domains | 已通过 |
-| EXP-783 | performance | sing-box render workload 83 | 0.0087 ms, 2 direct domains | 已通过 |
-| EXP-784 | performance | sing-box render workload 84 | 0.0090 ms, 3 direct domains | 已通过 |
-| EXP-785 | performance | sing-box render workload 85 | 0.0089 ms, 4 direct domains | 已通过 |
-| EXP-786 | performance | sing-box render workload 86 | 0.0087 ms, 5 direct domains | 已通过 |
-| EXP-787 | performance | sing-box render workload 87 | 0.0091 ms, 6 direct domains | 已通过 |
-| EXP-788 | performance | sing-box render workload 88 | 0.0088 ms, 7 direct domains | 已通过 |
-| EXP-789 | performance | sing-box render workload 89 | 0.0088 ms, 8 direct domains | 已通过 |
-| EXP-790 | performance | sing-box render workload 90 | 0.0091 ms, 9 direct domains | 已通过 |
-| EXP-791 | performance | sing-box render workload 91 | 0.0088 ms, 10 direct domains | 已通过 |
-| EXP-792 | performance | sing-box render workload 92 | 0.0091 ms, 11 direct domains | 已通过 |
-| EXP-793 | performance | sing-box render workload 93 | 0.0091 ms, 12 direct domains | 已通过 |
-| EXP-794 | performance | sing-box render workload 94 | 0.0095 ms, 13 direct domains | 已通过 |
-| EXP-795 | performance | sing-box render workload 95 | 0.0129 ms, 14 direct domains | 已通过 |
-| EXP-796 | performance | sing-box render workload 96 | 0.0115 ms, 15 direct domains | 已通过 |
-| EXP-797 | performance | sing-box render workload 97 | 0.0097 ms, 16 direct domains | 已通过 |
-| EXP-798 | performance | sing-box render workload 98 | 0.0090 ms, 17 direct domains | 已通过 |
-| EXP-799 | performance | sing-box render workload 99 | 0.0089 ms, 18 direct domains | 已通过 |
-| EXP-800 | performance | sing-box render workload 100 | 0.0088 ms, 19 direct domains | 已通过 |
-| EXP-801 | performance | cached static response 1 | 0.4721 ms, HTTP 200 | 已通过 |
-| EXP-802 | performance | cached static response 2 | 0.2914 ms, HTTP 304 | 已通过 |
-| EXP-803 | performance | cached static response 3 | 0.4511 ms, HTTP 200 | 已通过 |
-| EXP-804 | performance | cached static response 4 | 0.2899 ms, HTTP 304 | 已通过 |
-| EXP-805 | performance | cached static response 5 | 0.3096 ms, HTTP 200 | 已通过 |
-| EXP-806 | performance | cached static response 6 | 0.2968 ms, HTTP 304 | 已通过 |
-| EXP-807 | performance | cached static response 7 | 0.3535 ms, HTTP 200 | 已通过 |
-| EXP-808 | performance | cached static response 8 | 0.3616 ms, HTTP 304 | 已通过 |
-| EXP-809 | performance | cached static response 9 | 0.3585 ms, HTTP 200 | 已通过 |
-| EXP-810 | performance | cached static response 10 | 0.2443 ms, HTTP 304 | 已通过 |
-| EXP-811 | performance | cached static response 11 | 0.3327 ms, HTTP 200 | 已通过 |
-| EXP-812 | performance | cached static response 12 | 0.3806 ms, HTTP 304 | 已通过 |
-| EXP-813 | performance | cached static response 13 | 0.4132 ms, HTTP 200 | 已通过 |
-| EXP-814 | performance | cached static response 14 | 0.4499 ms, HTTP 304 | 已通过 |
-| EXP-815 | performance | cached static response 15 | 0.5317 ms, HTTP 200 | 已通过 |
-| EXP-816 | performance | cached static response 16 | 0.3199 ms, HTTP 304 | 已通过 |
-| EXP-817 | performance | cached static response 17 | 0.3671 ms, HTTP 200 | 已通过 |
-| EXP-818 | performance | cached static response 18 | 0.3479 ms, HTTP 304 | 已通过 |
-| EXP-819 | performance | cached static response 19 | 0.4359 ms, HTTP 200 | 已通过 |
-| EXP-820 | performance | cached static response 20 | 0.2959 ms, HTTP 304 | 已通过 |
-| EXP-821 | performance | cached static response 21 | 0.2899 ms, HTTP 200 | 已通过 |
-| EXP-822 | performance | cached static response 22 | 0.3725 ms, HTTP 304 | 已通过 |
-| EXP-823 | performance | cached static response 23 | 0.3550 ms, HTTP 200 | 已通过 |
-| EXP-824 | performance | cached static response 24 | 0.2498 ms, HTTP 304 | 已通过 |
-| EXP-825 | performance | cached static response 25 | 0.2893 ms, HTTP 200 | 已通过 |
-| EXP-826 | performance | cached static response 26 | 0.2223 ms, HTTP 304 | 已通过 |
-| EXP-827 | performance | cached static response 27 | 0.2479 ms, HTTP 200 | 已通过 |
-| EXP-828 | performance | cached static response 28 | 0.1984 ms, HTTP 304 | 已通过 |
-| EXP-829 | performance | cached static response 29 | 0.2421 ms, HTTP 200 | 已通过 |
-| EXP-830 | performance | cached static response 30 | 0.2091 ms, HTTP 304 | 已通过 |
-| EXP-831 | performance | cached static response 31 | 0.2395 ms, HTTP 200 | 已通过 |
-| EXP-832 | performance | cached static response 32 | 0.3105 ms, HTTP 304 | 已通过 |
-| EXP-833 | performance | cached static response 33 | 0.6851 ms, HTTP 200 | 已通过 |
-| EXP-834 | performance | cached static response 34 | 0.3412 ms, HTTP 304 | 已通过 |
-| EXP-835 | performance | cached static response 35 | 0.3168 ms, HTTP 200 | 已通过 |
-| EXP-836 | performance | cached static response 36 | 0.2648 ms, HTTP 304 | 已通过 |
-| EXP-837 | performance | cached static response 37 | 0.3428 ms, HTTP 200 | 已通过 |
-| EXP-838 | performance | cached static response 38 | 0.2648 ms, HTTP 304 | 已通过 |
-| EXP-839 | performance | cached static response 39 | 0.3805 ms, HTTP 200 | 已通过 |
-| EXP-840 | performance | cached static response 40 | 0.2374 ms, HTTP 304 | 已通过 |
-| EXP-841 | performance | cached static response 41 | 0.4311 ms, HTTP 200 | 已通过 |
-| EXP-842 | performance | cached static response 42 | 0.2703 ms, HTTP 304 | 已通过 |
-| EXP-843 | performance | cached static response 43 | 0.3084 ms, HTTP 200 | 已通过 |
-| EXP-844 | performance | cached static response 44 | 0.2497 ms, HTTP 304 | 已通过 |
-| EXP-845 | performance | cached static response 45 | 0.3147 ms, HTTP 200 | 已通过 |
-| EXP-846 | performance | cached static response 46 | 0.3402 ms, HTTP 304 | 已通过 |
-| EXP-847 | performance | cached static response 47 | 0.3523 ms, HTTP 200 | 已通过 |
-| EXP-848 | performance | cached static response 48 | 0.3018 ms, HTTP 304 | 已通过 |
-| EXP-849 | performance | cached static response 49 | 0.2981 ms, HTTP 200 | 已通过 |
-| EXP-850 | performance | cached static response 50 | 0.4064 ms, HTTP 304 | 已通过 |
-| EXP-851 | performance | cached static response 51 | 0.5379 ms, HTTP 200 | 已通过 |
-| EXP-852 | performance | cached static response 52 | 0.3291 ms, HTTP 304 | 已通过 |
-| EXP-853 | performance | cached static response 53 | 0.2974 ms, HTTP 200 | 已通过 |
-| EXP-854 | performance | cached static response 54 | 0.2862 ms, HTTP 304 | 已通过 |
-| EXP-855 | performance | cached static response 55 | 0.4542 ms, HTTP 200 | 已通过 |
-| EXP-856 | performance | cached static response 56 | 0.2835 ms, HTTP 304 | 已通过 |
-| EXP-857 | performance | cached static response 57 | 0.2975 ms, HTTP 200 | 已通过 |
-| EXP-858 | performance | cached static response 58 | 0.2352 ms, HTTP 304 | 已通过 |
-| EXP-859 | performance | cached static response 59 | 0.2668 ms, HTTP 200 | 已通过 |
-| EXP-860 | performance | cached static response 60 | 0.3372 ms, HTTP 304 | 已通过 |
-| EXP-861 | performance | cached static response 61 | 0.3336 ms, HTTP 200 | 已通过 |
-| EXP-862 | performance | cached static response 62 | 0.2256 ms, HTTP 304 | 已通过 |
-| EXP-863 | performance | cached static response 63 | 0.2750 ms, HTTP 200 | 已通过 |
-| EXP-864 | performance | cached static response 64 | 0.3363 ms, HTTP 304 | 已通过 |
-| EXP-865 | performance | cached static response 65 | 0.3716 ms, HTTP 200 | 已通过 |
-| EXP-866 | performance | cached static response 66 | 0.2597 ms, HTTP 304 | 已通过 |
-| EXP-867 | performance | cached static response 67 | 0.4327 ms, HTTP 200 | 已通过 |
-| EXP-868 | performance | cached static response 68 | 0.4460 ms, HTTP 304 | 已通过 |
-| EXP-869 | performance | cached static response 69 | 0.5176 ms, HTTP 200 | 已通过 |
-| EXP-870 | performance | cached static response 70 | 0.3197 ms, HTTP 304 | 已通过 |
-| EXP-871 | performance | cached static response 71 | 0.3321 ms, HTTP 200 | 已通过 |
-| EXP-872 | performance | cached static response 72 | 0.2818 ms, HTTP 304 | 已通过 |
-| EXP-873 | performance | cached static response 73 | 0.3824 ms, HTTP 200 | 已通过 |
-| EXP-874 | performance | cached static response 74 | 0.2664 ms, HTTP 304 | 已通过 |
-| EXP-875 | performance | cached static response 75 | 0.3992 ms, HTTP 200 | 已通过 |
-| EXP-876 | performance | cached static response 76 | 0.3325 ms, HTTP 304 | 已通过 |
-| EXP-877 | performance | cached static response 77 | 0.4794 ms, HTTP 200 | 已通过 |
-| EXP-878 | performance | cached static response 78 | 0.2880 ms, HTTP 304 | 已通过 |
-| EXP-879 | performance | cached static response 79 | 0.3019 ms, HTTP 200 | 已通过 |
-| EXP-880 | performance | cached static response 80 | 0.2269 ms, HTTP 304 | 已通过 |
-| EXP-881 | performance | cached static response 81 | 0.2583 ms, HTTP 200 | 已通过 |
-| EXP-882 | performance | cached static response 82 | 0.2023 ms, HTTP 304 | 已通过 |
-| EXP-883 | performance | cached static response 83 | 0.2480 ms, HTTP 200 | 已通过 |
-| EXP-884 | performance | cached static response 84 | 0.1980 ms, HTTP 304 | 已通过 |
-| EXP-885 | performance | cached static response 85 | 0.3015 ms, HTTP 200 | 已通过 |
-| EXP-886 | performance | cached static response 86 | 0.3727 ms, HTTP 304 | 已通过 |
-| EXP-887 | performance | cached static response 87 | 0.4062 ms, HTTP 200 | 已通过 |
-| EXP-888 | performance | cached static response 88 | 0.3906 ms, HTTP 304 | 已通过 |
-| EXP-889 | performance | cached static response 89 | 0.4243 ms, HTTP 200 | 已通过 |
-| EXP-890 | performance | cached static response 90 | 0.3978 ms, HTTP 304 | 已通过 |
-| EXP-891 | performance | cached static response 91 | 0.3870 ms, HTTP 200 | 已通过 |
-| EXP-892 | performance | cached static response 92 | 0.3055 ms, HTTP 304 | 已通过 |
-| EXP-893 | performance | cached static response 93 | 0.4088 ms, HTTP 200 | 已通过 |
-| EXP-894 | performance | cached static response 94 | 0.2734 ms, HTTP 304 | 已通过 |
-| EXP-895 | performance | cached static response 95 | 0.3163 ms, HTTP 200 | 已通过 |
-| EXP-896 | performance | cached static response 96 | 0.2616 ms, HTTP 304 | 已通过 |
-| EXP-897 | performance | cached static response 97 | 0.2946 ms, HTTP 200 | 已通过 |
-| EXP-898 | performance | cached static response 98 | 0.2200 ms, HTTP 304 | 已通过 |
-| EXP-899 | performance | cached static response 99 | 0.3851 ms, HTTP 200 | 已通过 |
-| EXP-900 | performance | cached static response 100 | 0.2876 ms, HTTP 304 | 已通过 |
+| EXP-696 | performance | cached config load 96 | 0.0442 ms | 已通过 |
+| EXP-697 | performance | cached config load 97 | 0.0452 ms | 已通过 |
+| EXP-698 | performance | cached config load 98 | 0.0475 ms | 已通过 |
+| EXP-699 | performance | cached config load 99 | 0.0478 ms | 已通过 |
+| EXP-700 | performance | cached config load 100 | 0.0461 ms | 已通过 |
+| EXP-701 | performance | sing-box render workload 1 | 0.0333 ms, 1 direct domains | 已通过 |
+| EXP-702 | performance | sing-box render workload 2 | 0.0158 ms, 2 direct domains | 已通过 |
+| EXP-703 | performance | sing-box render workload 3 | 0.0112 ms, 3 direct domains | 已通过 |
+| EXP-704 | performance | sing-box render workload 4 | 0.0097 ms, 4 direct domains | 已通过 |
+| EXP-705 | performance | sing-box render workload 5 | 0.0089 ms, 5 direct domains | 已通过 |
+| EXP-706 | performance | sing-box render workload 6 | 0.0092 ms, 6 direct domains | 已通过 |
+| EXP-707 | performance | sing-box render workload 7 | 0.0091 ms, 7 direct domains | 已通过 |
+| EXP-708 | performance | sing-box render workload 8 | 0.0091 ms, 8 direct domains | 已通过 |
+| EXP-709 | performance | sing-box render workload 9 | 0.0087 ms, 9 direct domains | 已通过 |
+| EXP-710 | performance | sing-box render workload 10 | 0.0079 ms, 10 direct domains | 已通过 |
+| EXP-711 | performance | sing-box render workload 11 | 0.0082 ms, 11 direct domains | 已通过 |
+| EXP-712 | performance | sing-box render workload 12 | 0.0087 ms, 12 direct domains | 已通过 |
+| EXP-713 | performance | sing-box render workload 13 | 0.0081 ms, 13 direct domains | 已通过 |
+| EXP-714 | performance | sing-box render workload 14 | 0.0080 ms, 14 direct domains | 已通过 |
+| EXP-715 | performance | sing-box render workload 15 | 0.0080 ms, 15 direct domains | 已通过 |
+| EXP-716 | performance | sing-box render workload 16 | 0.0080 ms, 16 direct domains | 已通过 |
+| EXP-717 | performance | sing-box render workload 17 | 0.0079 ms, 17 direct domains | 已通过 |
+| EXP-718 | performance | sing-box render workload 18 | 0.0080 ms, 18 direct domains | 已通过 |
+| EXP-719 | performance | sing-box render workload 19 | 0.0081 ms, 19 direct domains | 已通过 |
+| EXP-720 | performance | sing-box render workload 20 | 0.0079 ms, 20 direct domains | 已通过 |
+| EXP-721 | performance | sing-box render workload 21 | 0.0081 ms, 21 direct domains | 已通过 |
+| EXP-722 | performance | sing-box render workload 22 | 0.0079 ms, 22 direct domains | 已通过 |
+| EXP-723 | performance | sing-box render workload 23 | 0.0079 ms, 23 direct domains | 已通过 |
+| EXP-724 | performance | sing-box render workload 24 | 0.0082 ms, 24 direct domains | 已通过 |
+| EXP-725 | performance | sing-box render workload 25 | 0.0080 ms, 25 direct domains | 已通过 |
+| EXP-726 | performance | sing-box render workload 26 | 0.0080 ms, 26 direct domains | 已通过 |
+| EXP-727 | performance | sing-box render workload 27 | 0.0080 ms, 27 direct domains | 已通过 |
+| EXP-728 | performance | sing-box render workload 28 | 0.0078 ms, 28 direct domains | 已通过 |
+| EXP-729 | performance | sing-box render workload 29 | 0.0078 ms, 29 direct domains | 已通过 |
+| EXP-730 | performance | sing-box render workload 30 | 0.0082 ms, 30 direct domains | 已通过 |
+| EXP-731 | performance | sing-box render workload 31 | 0.0082 ms, 31 direct domains | 已通过 |
+| EXP-732 | performance | sing-box render workload 32 | 0.0080 ms, 32 direct domains | 已通过 |
+| EXP-733 | performance | sing-box render workload 33 | 0.0078 ms, 33 direct domains | 已通过 |
+| EXP-734 | performance | sing-box render workload 34 | 0.0079 ms, 34 direct domains | 已通过 |
+| EXP-735 | performance | sing-box render workload 35 | 0.0079 ms, 35 direct domains | 已通过 |
+| EXP-736 | performance | sing-box render workload 36 | 0.0081 ms, 36 direct domains | 已通过 |
+| EXP-737 | performance | sing-box render workload 37 | 0.0080 ms, 37 direct domains | 已通过 |
+| EXP-738 | performance | sing-box render workload 38 | 0.0078 ms, 38 direct domains | 已通过 |
+| EXP-739 | performance | sing-box render workload 39 | 0.0082 ms, 39 direct domains | 已通过 |
+| EXP-740 | performance | sing-box render workload 40 | 0.0079 ms, 40 direct domains | 已通过 |
+| EXP-741 | performance | sing-box render workload 41 | 0.0080 ms, 41 direct domains | 已通过 |
+| EXP-742 | performance | sing-box render workload 42 | 0.0085 ms, 42 direct domains | 已通过 |
+| EXP-743 | performance | sing-box render workload 43 | 0.0081 ms, 43 direct domains | 已通过 |
+| EXP-744 | performance | sing-box render workload 44 | 0.0079 ms, 44 direct domains | 已通过 |
+| EXP-745 | performance | sing-box render workload 45 | 0.0079 ms, 45 direct domains | 已通过 |
+| EXP-746 | performance | sing-box render workload 46 | 0.0081 ms, 46 direct domains | 已通过 |
+| EXP-747 | performance | sing-box render workload 47 | 0.0079 ms, 47 direct domains | 已通过 |
+| EXP-748 | performance | sing-box render workload 48 | 0.0086 ms, 48 direct domains | 已通过 |
+| EXP-749 | performance | sing-box render workload 49 | 0.0085 ms, 49 direct domains | 已通过 |
+| EXP-750 | performance | sing-box render workload 50 | 0.0079 ms, 50 direct domains | 已通过 |
+| EXP-751 | performance | sing-box render workload 51 | 0.0083 ms, 51 direct domains | 已通过 |
+| EXP-752 | performance | sing-box render workload 52 | 0.0083 ms, 52 direct domains | 已通过 |
+| EXP-753 | performance | sing-box render workload 53 | 0.0083 ms, 53 direct domains | 已通过 |
+| EXP-754 | performance | sing-box render workload 54 | 0.0086 ms, 54 direct domains | 已通过 |
+| EXP-755 | performance | sing-box render workload 55 | 0.0077 ms, 55 direct domains | 已通过 |
+| EXP-756 | performance | sing-box render workload 56 | 0.0078 ms, 56 direct domains | 已通过 |
+| EXP-757 | performance | sing-box render workload 57 | 0.0078 ms, 57 direct domains | 已通过 |
+| EXP-758 | performance | sing-box render workload 58 | 0.0079 ms, 58 direct domains | 已通过 |
+| EXP-759 | performance | sing-box render workload 59 | 0.0079 ms, 59 direct domains | 已通过 |
+| EXP-760 | performance | sing-box render workload 60 | 0.0080 ms, 60 direct domains | 已通过 |
+| EXP-761 | performance | sing-box render workload 61 | 0.0081 ms, 61 direct domains | 已通过 |
+| EXP-762 | performance | sing-box render workload 62 | 0.0077 ms, 62 direct domains | 已通过 |
+| EXP-763 | performance | sing-box render workload 63 | 0.0078 ms, 63 direct domains | 已通过 |
+| EXP-764 | performance | sing-box render workload 64 | 0.0079 ms, 64 direct domains | 已通过 |
+| EXP-765 | performance | sing-box render workload 65 | 0.0078 ms, 65 direct domains | 已通过 |
+| EXP-766 | performance | sing-box render workload 66 | 0.0081 ms, 66 direct domains | 已通过 |
+| EXP-767 | performance | sing-box render workload 67 | 0.0080 ms, 67 direct domains | 已通过 |
+| EXP-768 | performance | sing-box render workload 68 | 0.0077 ms, 68 direct domains | 已通过 |
+| EXP-769 | performance | sing-box render workload 69 | 0.0079 ms, 69 direct domains | 已通过 |
+| EXP-770 | performance | sing-box render workload 70 | 0.0078 ms, 70 direct domains | 已通过 |
+| EXP-771 | performance | sing-box render workload 71 | 0.0078 ms, 71 direct domains | 已通过 |
+| EXP-772 | performance | sing-box render workload 72 | 0.0080 ms, 72 direct domains | 已通过 |
+| EXP-773 | performance | sing-box render workload 73 | 0.0078 ms, 73 direct domains | 已通过 |
+| EXP-774 | performance | sing-box render workload 74 | 0.0078 ms, 74 direct domains | 已通过 |
+| EXP-775 | performance | sing-box render workload 75 | 0.0077 ms, 75 direct domains | 已通过 |
+| EXP-776 | performance | sing-box render workload 76 | 0.0081 ms, 76 direct domains | 已通过 |
+| EXP-777 | performance | sing-box render workload 77 | 0.0080 ms, 77 direct domains | 已通过 |
+| EXP-778 | performance | sing-box render workload 78 | 0.0088 ms, 78 direct domains | 已通过 |
+| EXP-779 | performance | sing-box render workload 79 | 0.0085 ms, 79 direct domains | 已通过 |
+| EXP-780 | performance | sing-box render workload 80 | 0.0092 ms, 80 direct domains | 已通过 |
+| EXP-781 | performance | sing-box render workload 81 | 0.0099 ms, 81 direct domains | 已通过 |
+| EXP-782 | performance | sing-box render workload 82 | 0.0094 ms, 1 direct domains | 已通过 |
+| EXP-783 | performance | sing-box render workload 83 | 0.0084 ms, 2 direct domains | 已通过 |
+| EXP-784 | performance | sing-box render workload 84 | 0.0095 ms, 3 direct domains | 已通过 |
+| EXP-785 | performance | sing-box render workload 85 | 0.0085 ms, 4 direct domains | 已通过 |
+| EXP-786 | performance | sing-box render workload 86 | 0.0091 ms, 5 direct domains | 已通过 |
+| EXP-787 | performance | sing-box render workload 87 | 0.0088 ms, 6 direct domains | 已通过 |
+| EXP-788 | performance | sing-box render workload 88 | 0.0153 ms, 7 direct domains | 已通过 |
+| EXP-789 | performance | sing-box render workload 89 | 0.0095 ms, 8 direct domains | 已通过 |
+| EXP-790 | performance | sing-box render workload 90 | 0.0086 ms, 9 direct domains | 已通过 |
+| EXP-791 | performance | sing-box render workload 91 | 0.0079 ms, 10 direct domains | 已通过 |
+| EXP-792 | performance | sing-box render workload 92 | 0.0084 ms, 11 direct domains | 已通过 |
+| EXP-793 | performance | sing-box render workload 93 | 0.0079 ms, 12 direct domains | 已通过 |
+| EXP-794 | performance | sing-box render workload 94 | 0.0079 ms, 13 direct domains | 已通过 |
+| EXP-795 | performance | sing-box render workload 95 | 0.0078 ms, 14 direct domains | 已通过 |
+| EXP-796 | performance | sing-box render workload 96 | 0.0079 ms, 15 direct domains | 已通过 |
+| EXP-797 | performance | sing-box render workload 97 | 0.0079 ms, 16 direct domains | 已通过 |
+| EXP-798 | performance | sing-box render workload 98 | 0.0078 ms, 17 direct domains | 已通过 |
+| EXP-799 | performance | sing-box render workload 99 | 0.0078 ms, 18 direct domains | 已通过 |
+| EXP-800 | performance | sing-box render workload 100 | 0.0104 ms, 19 direct domains | 已通过 |
+| EXP-801 | performance | cached static response 1 | 1.1782 ms, HTTP 200 | 已通过 |
+| EXP-802 | performance | cached static response 2 | 1.0301 ms, HTTP 304 | 已通过 |
+| EXP-803 | performance | cached static response 3 | 13.4930 ms, HTTP 200 | 已通过 |
+| EXP-804 | performance | cached static response 4 | 1.2221 ms, HTTP 304 | 已通过 |
+| EXP-805 | performance | cached static response 5 | 13.7067 ms, HTTP 200 | 已通过 |
+| EXP-806 | performance | cached static response 6 | 14.8871 ms, HTTP 304 | 已通过 |
+| EXP-807 | performance | cached static response 7 | 1.4047 ms, HTTP 200 | 已通过 |
+| EXP-808 | performance | cached static response 8 | 0.9042 ms, HTTP 304 | 已通过 |
+| EXP-809 | performance | cached static response 9 | 13.7211 ms, HTTP 200 | 已通过 |
+| EXP-810 | performance | cached static response 10 | 15.2912 ms, HTTP 304 | 已通过 |
+| EXP-811 | performance | cached static response 11 | 1.1321 ms, HTTP 200 | 已通过 |
+| EXP-812 | performance | cached static response 12 | 0.8567 ms, HTTP 304 | 已通过 |
+| EXP-813 | performance | cached static response 13 | 13.6240 ms, HTTP 200 | 已通过 |
+| EXP-814 | performance | cached static response 14 | 15.0327 ms, HTTP 304 | 已通过 |
+| EXP-815 | performance | cached static response 15 | 1.2105 ms, HTTP 200 | 已通过 |
+| EXP-816 | performance | cached static response 16 | 14.5158 ms, HTTP 304 | 已通过 |
+| EXP-817 | performance | cached static response 17 | 1.0044 ms, HTTP 200 | 已通过 |
+| EXP-818 | performance | cached static response 18 | 1.0340 ms, HTTP 304 | 已通过 |
+| EXP-819 | performance | cached static response 19 | 1.1546 ms, HTTP 200 | 已通过 |
+| EXP-820 | performance | cached static response 20 | 0.7908 ms, HTTP 304 | 已通过 |
+| EXP-821 | performance | cached static response 21 | 0.7458 ms, HTTP 200 | 已通过 |
+| EXP-822 | performance | cached static response 22 | 0.7922 ms, HTTP 304 | 已通过 |
+| EXP-823 | performance | cached static response 23 | 0.7617 ms, HTTP 200 | 已通过 |
+| EXP-824 | performance | cached static response 24 | 0.7413 ms, HTTP 304 | 已通过 |
+| EXP-825 | performance | cached static response 25 | 25.1419 ms, HTTP 200 | 已通过 |
+| EXP-826 | performance | cached static response 26 | 1.0361 ms, HTTP 304 | 已通过 |
+| EXP-827 | performance | cached static response 27 | 14.0817 ms, HTTP 200 | 已通过 |
+| EXP-828 | performance | cached static response 28 | 1.0828 ms, HTTP 304 | 已通过 |
+| EXP-829 | performance | cached static response 29 | 0.9737 ms, HTTP 200 | 已通过 |
+| EXP-830 | performance | cached static response 30 | 0.9202 ms, HTTP 304 | 已通过 |
+| EXP-831 | performance | cached static response 31 | 0.8405 ms, HTTP 200 | 已通过 |
+| EXP-832 | performance | cached static response 32 | 0.7745 ms, HTTP 304 | 已通过 |
+| EXP-833 | performance | cached static response 33 | 0.7591 ms, HTTP 200 | 已通过 |
+| EXP-834 | performance | cached static response 34 | 0.7692 ms, HTTP 304 | 已通过 |
+| EXP-835 | performance | cached static response 35 | 0.8165 ms, HTTP 200 | 已通过 |
+| EXP-836 | performance | cached static response 36 | 0.7352 ms, HTTP 304 | 已通过 |
+| EXP-837 | performance | cached static response 37 | 0.8537 ms, HTTP 200 | 已通过 |
+| EXP-838 | performance | cached static response 38 | 1.0144 ms, HTTP 304 | 已通过 |
+| EXP-839 | performance | cached static response 39 | 0.9700 ms, HTTP 200 | 已通过 |
+| EXP-840 | performance | cached static response 40 | 0.7448 ms, HTTP 304 | 已通过 |
+| EXP-841 | performance | cached static response 41 | 0.8564 ms, HTTP 200 | 已通过 |
+| EXP-842 | performance | cached static response 42 | 0.7882 ms, HTTP 304 | 已通过 |
+| EXP-843 | performance | cached static response 43 | 0.7526 ms, HTTP 200 | 已通过 |
+| EXP-844 | performance | cached static response 44 | 1.1521 ms, HTTP 304 | 已通过 |
+| EXP-845 | performance | cached static response 45 | 1.1667 ms, HTTP 200 | 已通过 |
+| EXP-846 | performance | cached static response 46 | 0.8678 ms, HTTP 304 | 已通过 |
+| EXP-847 | performance | cached static response 47 | 0.8172 ms, HTTP 200 | 已通过 |
+| EXP-848 | performance | cached static response 48 | 0.8450 ms, HTTP 304 | 已通过 |
+| EXP-849 | performance | cached static response 49 | 0.8006 ms, HTTP 200 | 已通过 |
+| EXP-850 | performance | cached static response 50 | 0.8256 ms, HTTP 304 | 已通过 |
+| EXP-851 | performance | cached static response 51 | 1.0950 ms, HTTP 200 | 已通过 |
+| EXP-852 | performance | cached static response 52 | 0.9106 ms, HTTP 304 | 已通过 |
+| EXP-853 | performance | cached static response 53 | 0.9099 ms, HTTP 200 | 已通过 |
+| EXP-854 | performance | cached static response 54 | 0.8110 ms, HTTP 304 | 已通过 |
+| EXP-855 | performance | cached static response 55 | 0.8403 ms, HTTP 200 | 已通过 |
+| EXP-856 | performance | cached static response 56 | 0.8074 ms, HTTP 304 | 已通过 |
+| EXP-857 | performance | cached static response 57 | 0.9927 ms, HTTP 200 | 已通过 |
+| EXP-858 | performance | cached static response 58 | 0.8853 ms, HTTP 304 | 已通过 |
+| EXP-859 | performance | cached static response 59 | 0.8690 ms, HTTP 200 | 已通过 |
+| EXP-860 | performance | cached static response 60 | 0.8428 ms, HTTP 304 | 已通过 |
+| EXP-861 | performance | cached static response 61 | 0.8288 ms, HTTP 200 | 已通过 |
+| EXP-862 | performance | cached static response 62 | 0.8843 ms, HTTP 304 | 已通过 |
+| EXP-863 | performance | cached static response 63 | 0.7538 ms, HTTP 200 | 已通过 |
+| EXP-864 | performance | cached static response 64 | 0.8686 ms, HTTP 304 | 已通过 |
+| EXP-865 | performance | cached static response 65 | 0.8110 ms, HTTP 200 | 已通过 |
+| EXP-866 | performance | cached static response 66 | 0.7937 ms, HTTP 304 | 已通过 |
+| EXP-867 | performance | cached static response 67 | 0.8162 ms, HTTP 200 | 已通过 |
+| EXP-868 | performance | cached static response 68 | 0.8000 ms, HTTP 304 | 已通过 |
+| EXP-869 | performance | cached static response 69 | 0.7646 ms, HTTP 200 | 已通过 |
+| EXP-870 | performance | cached static response 70 | 0.7819 ms, HTTP 304 | 已通过 |
+| EXP-871 | performance | cached static response 71 | 0.7624 ms, HTTP 200 | 已通过 |
+| EXP-872 | performance | cached static response 72 | 0.7308 ms, HTTP 304 | 已通过 |
+| EXP-873 | performance | cached static response 73 | 0.7492 ms, HTTP 200 | 已通过 |
+| EXP-874 | performance | cached static response 74 | 0.8682 ms, HTTP 304 | 已通过 |
+| EXP-875 | performance | cached static response 75 | 1.0407 ms, HTTP 200 | 已通过 |
+| EXP-876 | performance | cached static response 76 | 20.2204 ms, HTTP 304 | 已通过 |
+| EXP-877 | performance | cached static response 77 | 1.1282 ms, HTTP 200 | 已通过 |
+| EXP-878 | performance | cached static response 78 | 14.3153 ms, HTTP 304 | 已通过 |
+| EXP-879 | performance | cached static response 79 | 15.3034 ms, HTTP 200 | 已通过 |
+| EXP-880 | performance | cached static response 80 | 1.3655 ms, HTTP 304 | 已通过 |
+| EXP-881 | performance | cached static response 81 | 14.7493 ms, HTTP 200 | 已通过 |
+| EXP-882 | performance | cached static response 82 | 0.9491 ms, HTTP 304 | 已通过 |
+| EXP-883 | performance | cached static response 83 | 0.9256 ms, HTTP 200 | 已通过 |
+| EXP-884 | performance | cached static response 84 | 13.7439 ms, HTTP 304 | 已通过 |
+| EXP-885 | performance | cached static response 85 | 1.3786 ms, HTTP 200 | 已通过 |
+| EXP-886 | performance | cached static response 86 | 1.0593 ms, HTTP 304 | 已通过 |
+| EXP-887 | performance | cached static response 87 | 13.5119 ms, HTTP 200 | 已通过 |
+| EXP-888 | performance | cached static response 88 | 15.2976 ms, HTTP 304 | 已通过 |
+| EXP-889 | performance | cached static response 89 | 1.1722 ms, HTTP 200 | 已通过 |
+| EXP-890 | performance | cached static response 90 | 14.8346 ms, HTTP 304 | 已通过 |
+| EXP-891 | performance | cached static response 91 | 15.5633 ms, HTTP 200 | 已通过 |
+| EXP-892 | performance | cached static response 92 | 15.3689 ms, HTTP 304 | 已通过 |
+| EXP-893 | performance | cached static response 93 | 1.3759 ms, HTTP 200 | 已通过 |
+| EXP-894 | performance | cached static response 94 | 13.7699 ms, HTTP 304 | 已通过 |
+| EXP-895 | performance | cached static response 95 | 1.0916 ms, HTTP 200 | 已通过 |
+| EXP-896 | performance | cached static response 96 | 14.0139 ms, HTTP 304 | 已通过 |
+| EXP-897 | performance | cached static response 97 | 1.0281 ms, HTTP 200 | 已通过 |
+| EXP-898 | performance | cached static response 98 | 14.4914 ms, HTTP 304 | 已通过 |
+| EXP-899 | performance | cached static response 99 | 16.2896 ms, HTTP 200 | 已通过 |
+| EXP-900 | performance | cached static response 100 | 15.3563 ms, HTTP 304 | 已通过 |

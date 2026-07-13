@@ -10,6 +10,8 @@ English: an iPad-friendly Ubuntu soft router and smart home gateway dashboard fo
 [![Ubuntu](https://img.shields.io/badge/Ubuntu-22.04%20%7C%2024.04-E95420)](docs/INSTALLATION.md)
 [![sing-box](https://img.shields.io/badge/core-sing--box-1677ff)](https://github.com/SagerNet/sing-box)
 
+> 安全公告：`v0.1.0` 已停止安全支持，不应继续部署。请使用 `v0.1.1` 或更高版本，并在解压前校验同版本 SHA-256。
+
 > 本项目不提供节点、订阅或第三方网络服务。请只使用合法取得且有权使用的网络服务，并遵守所在地法律、服务条款和单位网络政策。
 
 ## 这个项目解决什么问题
@@ -35,16 +37,13 @@ English: an iPad-friendly Ubuntu soft router and smart home gateway dashboard fo
 在 Ubuntu 服务器上运行：
 
 ```bash
-tar -xzf home-gateway-0.1.0.tar.gz
-cd home-gateway-0.1.0
+sha256sum --ignore-missing -c home-gateway-0.1.1.sha256
+tar -xzf home-gateway-0.1.1.tar.gz
+cd home-gateway-0.1.1
 sudo bash install.sh
 ```
 
-也可以一行安装：
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/chongpeng-tech/home-gateway/main/install.sh | sudo bash
-```
+安全提示：不要把会持续变化的 `main` 分支脚本直接通过 `curl | sudo bash` 交给 root 执行。请下载 Release 包及同版本的 `.sha256`，完成校验后再运行包内安装器；完整命令见 [安装文档](docs/INSTALLATION.md)。
 
 如果要同时安装或修复 Tailscale、AdGuard Home、设备统计等家庭网络集成：
 
@@ -106,7 +105,7 @@ Ubuntu 服务器必须尽量使用固定局域网 IP。最稳妥的做法是在�
 | Tailscale 远程回家 | 外面也能安全访问家里的 8088 |
 | AdGuard Home 统计 | 广告拦截数据进入管理页 |
 | 设备和流量排行 | 在线状态、实时网速、流量排行榜 |
-| 安全基础 | PBKDF2、CSRF、登录限速、安全响应头、低权限 systemd 服务 |
+| 安全基础 | PBKDF2、CSRF、原子限速、敏感字段脱敏、安全响应头、低权限 systemd 服务 |
 | 开源发布 | 自带测试、发布包生成、CI、Issue/PR 模板 |
 
 ## 文档入口

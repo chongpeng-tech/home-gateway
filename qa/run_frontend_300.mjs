@@ -35,14 +35,13 @@ await page.goto(baseUrl, { waitUntil: "networkidle" });
 await page.screenshot({ path: path.join(outputDir, "frontend-300-login.png"), fullPage: true });
 const matrixBefore = await page.evaluate(() => {
   const canvas = document.querySelector("#matrixCanvas");
-  return { frame: canvas.dataset.matrixFrame, rate: document.querySelector("#matrixRate")?.textContent || "" };
+  return { frame: canvas.dataset.matrixFrame };
 });
 await page.waitForTimeout(520);
 const matrixAfter = await page.evaluate(() => {
   const canvas = document.querySelector("#matrixCanvas");
   return {
     frame: canvas.dataset.matrixFrame,
-    rate: document.querySelector("#matrixRate")?.textContent || "",
     state: canvas.dataset.matrixState,
     columns: Number(canvas.dataset.matrixColumns),
     fps: Number(canvas.dataset.matrixFps),
@@ -52,12 +51,11 @@ const matrixAfter = await page.evaluate(() => {
   };
 });
 const matrixLoginMoving = matrixAfter.state === "running"
-  && matrixAfter.columns <= 92
-  && matrixAfter.fps <= 24
+  && matrixAfter.columns <= 56
+  && matrixAfter.fps <= 18
   && matrixAfter.pixelRatioBounded
   && matrixAfter.assetsLoaded
-  && matrixBefore.frame !== matrixAfter.frame
-  && matrixBefore.rate !== matrixAfter.rate;
+  && matrixBefore.frame !== matrixAfter.frame;
 const loginLayouts = [];
 for (const viewport of [{ width: 820, height: 1180, story: true, name: "ipad" }, { width: 390, height: 844, story: false, name: "phone" }]) {
   await page.setViewportSize({ width: viewport.width, height: viewport.height });
@@ -82,32 +80,81 @@ await page.locator("#loginSubmit").click();
 await page.locator("#app:not(.hidden)").waitFor();
 const matrixHiddenAfterLogin = await page.evaluate(() => document.querySelector("#matrixCanvas").dataset.matrixState === "hidden");
 captureErrors = true;
-const markBefore = await page.evaluate(() => document.querySelector("[data-geometry-shape]")?.getAttribute("d") || "");
-await page.waitForTimeout(1000);
-const markAfter = await page.evaluate(() => document.querySelector("[data-geometry-shape]")?.getAttribute("d") || "");
-const brandMorphing = markBefore.length > 200 && markAfter.length > 200 && markBefore !== markAfter;
-const restoredBefore = await page.evaluate(() => ({
-  grid: getComputedStyle(document.querySelector(".ambient-grid")).backgroundPosition,
-  orb: getComputedStyle(document.querySelector(".ambient-orb")).transform,
-  beam: getComputedStyle(document.querySelector(".hero-border-beam")).offsetDistance,
-}));
-await page.waitForTimeout(180);
-const restoredAfter = await page.evaluate(() => ({
-  grid: getComputedStyle(document.querySelector(".ambient-grid")).backgroundPosition,
-  orb: getComputedStyle(document.querySelector(".ambient-orb")).transform,
-  beam: getComputedStyle(document.querySelector(".hero-border-beam")).offsetDistance,
-  cssLoaded: [...document.styleSheets].some((sheet) => sheet.href?.includes("effects.css")),
-  layersVisible: [".ambient-backdrop", ".ambient-grid", ".hero-border-beam", ".hero-mesh"]
-    .every((selector) => getComputedStyle(document.querySelector(selector)).display !== "none"),
-}));
-const restoredEffectsMoving = restoredAfter.cssLoaded
-  && restoredAfter.layersVisible
-  && ["grid", "orb", "beam"].some((key) => restoredBefore[key] !== restoredAfter[key]);
-await page.locator("#themeToggle").click();
-const interactionRippleReady = await page.evaluate(() => document.querySelectorAll(".interaction-ripple").length > 0);
-await page.locator("#themeToggle").click();
-await page.waitForTimeout(700);
-const interactionRippleCleanup = await page.evaluate(() => document.querySelectorAll(".interaction-ripple").length === 0);
+await page.waitForTimeout(900);
+const brandSettled = await page.evaluate(() => {
+  const shapes = [...document.querySelectorAll("[data-geometry-shape]")];
+  return shapes.length >= 4 && shapes.every((path) => (path.getAttribute("d") || "").length > 400 && path.dataset.geometry === "hexagon");
+});
+const signatureEffectReady = await page.evaluate(() => {
+  const spine = document.querySelector("#routeSpine");
+  const trunk = document.querySelector(".spine-trunk i");
+  const wasHealthy = spine.classList.contains("is-healthy");
+  spine.classList.add("is-healthy");
+  const healthyAnimation = getComputedStyle(trunk).animationName;
+  spine.classList.toggle("is-healthy", wasHealthy);
+  const currentAnimation = getComputedStyle(trunk).animationName;
+  const healthSemanticsReady = wasHealthy ? currentAnimation === "spine-travel" : currentAnimation === "none";
+  return [...document.styleSheets].some((sheet) => sheet.href?.includes("effects.css"))
+    && getComputedStyle(spine).display !== "none"
+    && healthyAnimation === "spine-travel"
+    && healthSemanticsReady
+    && document.querySelectorAll(".spine-route").length === 3
+    && !document.querySelector(".hero-border-beam,.hero-mesh,.interaction-ripple");
+});
+const touchFeedback = await page.evaluate(() => {
+  const target = document.querySelector("#themeToggle");
+  target.dispatchEvent(new PointerEvent("pointerdown", { bubbles: true }));
+  const ready = target.classList.contains("tap-active");
+  target.dispatchEvent(new PointerEvent("pointerup", { bubbles: true }));
+  return { ready, cleaned: !target.classList.contains("tap-active") };
+});
+await page.waitForTimeout(30);
+touchFeedback.settle = await page.evaluate(() => document.querySelector("#themeToggle").classList.contains("tap-release"));
+await page.waitForTimeout(390);
+touchFeedback.settleCleaned = await page.evaluate(() => !document.querySelector("#themeToggle").classList.contains("tap-release"));
+
+await page.locator('[data-page="network"]').click();
+const iosInteractionLayer = await page.evaluate(() => {
+  const activePage = document.querySelector("#network");
+  const controlStrip = document.querySelector(".control-strip");
+  const controlStyle = getComputedStyle(controlStrip);
+  const controlHighlight = getComputedStyle(controlStrip, "::before");
+  const controlRim = getComputedStyle(controlStrip, "::after");
+  const bodyFont = getComputedStyle(document.body).fontFamily;
+  const fontToken = getComputedStyle(document.documentElement).getPropertyValue("--font-ui");
+  const glassControl = document.querySelector("#themeToggle");
+  const glassBounds = glassControl.getBoundingClientRect();
+  glassControl.dispatchEvent(new PointerEvent("pointerdown", {
+    bubbles: true,
+    pointerType: "touch",
+    clientX: glassBounds.right - 2,
+    clientY: glassBounds.bottom - 2,
+  }));
+  const glassX = Number.parseFloat(glassControl.style.getPropertyValue("--glass-x"));
+  const glassTouchReady = glassControl.classList.contains("glass-contact") && glassX > 70;
+  glassControl.dispatchEvent(new PointerEvent("pointerup", { bubbles: true, pointerType: "touch" }));
+  return {
+    pageTransitionStarted: activePage.dataset.motionState === "entering"
+      && activePage.getAnimations().some((animation) => animation.playState === "running"),
+    controlLayerSticky: controlStyle.position === "sticky",
+    controlLayerMaterial: controlStyle.backdropFilter !== "none" || controlStyle.webkitBackdropFilter !== "none",
+    pressTargetsComfortable: document.querySelector("#themeToggle").getBoundingClientRect().height >= 40,
+    nativeSystemTypography: fontToken.includes("-apple-system") && fontToken.includes("PingFang SC") && !bodyFont.includes("Mona"),
+    noLegacyFontDownload: !performance.getEntriesByType("resource").some((entry) => entry.name.includes("MonaSans")),
+    glassSurfacesPresent: document.querySelectorAll(".liquid-glass").length >= 8,
+    glassSpecularEdge: controlHighlight.backgroundImage !== "none" && controlRim.boxShadow !== "none",
+    glassTouchReady,
+  };
+});
+await page.waitForTimeout(430);
+iosInteractionLayer.pageTransitionSettled = await page.evaluate(() => (
+  document.querySelector("#network").dataset.motionState === "idle"
+  && document.querySelector("#network").getAnimations().length === 0
+));
+await page.evaluate(() => window.scrollTo(0, 80));
+await page.waitForTimeout(50);
+iosInteractionLayer.scrollDepthFeedback = await page.evaluate(() => document.documentElement.classList.contains("shell-scrolled"));
+await page.evaluate(() => window.scrollTo(0, 0));
 
 const results = [];
 async function check(track, label, assertion, evidence = "") {
@@ -160,15 +207,15 @@ for (let index = 0; index < 100; index += 1) {
       deviceTableFont: Number.parseFloat(getComputedStyle(deviceTable).fontSize),
       motionLayerLoaded: Boolean(document.querySelector('script[src*="effects.js"]')),
       effectsStylesLoaded: [...document.styleSheets].some((sheet) => sheet.href?.includes("effects.css")),
-      ambientVisible: getComputedStyle(document.querySelector(".ambient-backdrop")).display !== "none"
-        && getComputedStyle(document.querySelector(".ambient-grid")).display !== "none",
+      routeSpineVisible: getComputedStyle(document.querySelector("#routeSpine")).display !== "none"
+        && document.querySelectorAll(".spine-route").length === 3,
       flowState: flow.dataset.flowState,
       flowCoversViewport: flowBox.width >= viewport && flowBox.height >= document.documentElement.clientHeight,
       flowPixelRatioBounded: flow.width <= viewport * 1.51,
-      flowBudgeted: Number(flow.dataset.flowParticles) <= 78 && Number(flow.dataset.flowFps) <= 24,
+      flowBudgeted: Number(flow.dataset.flowParticles) <= 16 && Number(flow.dataset.flowFps) <= 12,
       geometricBrandReady: !document.querySelector(".brand-glyph")
-        && brandShapes.length === 3
-        && brandNodes.length === 9
+        && brandShapes.length >= 4
+        && brandNodes.length === brandShapes.length * 3
         && brandShapes.every((path) => (path.getAttribute("d") || "").length > 400 && path.dataset.geometry)
         && [...document.querySelectorAll(".wordmark b")].every((item) => item.textContent === "QILIO"),
     };
@@ -184,13 +231,13 @@ for (let index = 0; index < 100; index += 1) {
       && layout.deviceTableFont >= 12
       && layout.motionLayerLoaded
       && layout.effectsStylesLoaded
-      && layout.ambientVisible
+      && layout.routeSpineVisible
       && ["running", "paused", "reduced"].includes(layout.flowState)
       && layout.flowCoversViewport
       && layout.flowPixelRatioBounded
       && layout.flowBudgeted
       && layout.geometricBrandReady
-      && brandMorphing
+      && brandSettled
       && (!layout.phone || (layout.sidebarBottom !== "auto" && layout.navColumns === 4 && layout.minNavHeight >= 44))
       && (!layout.tablet || (layout.contentLeft >= 87 && layout.navColumns === 1 && layout.minNavHeight >= 44))
   ), JSON.stringify(layout));
@@ -231,7 +278,7 @@ for (let index = 0; index < 100; index += 1) {
       activeHeight: activeBox.height,
       viewport: document.documentElement.clientWidth,
       dialogOpen: document.querySelector("#mobileNavDialog").open,
-      statusCoherent: service === "运行中" ? headline.includes("稳定运行") : headline.includes("需要处理"),
+      statusCoherent: service === "运行中" ? headline.includes("网络可用") : headline.includes("需要处理"),
       motionPressed: document.querySelector("#motionToggle").getAttribute("aria-pressed") === "true",
       motionPaused: document.documentElement.classList.contains("motion-paused"),
       flowState: document.querySelector("#flowCanvas").dataset.flowState,
@@ -269,14 +316,14 @@ for (let index = 0; index < 100; index += 1) {
     tailscale: {
       installed: true,
       online: !expired,
-      ip: "100.71.92.98",
+      ip: "100.64.0.1",
       dns_name: `server-${index}.example.ts.net`,
-      lan_route: "192.168.1.0/24",
+      lan_route: "192.0.2.0/24",
       route_approved: approved,
       key_expired: expired,
       key_expires_soon: expiring,
       key_expiry: noExpiry ? null : 1_800_000_000,
-      remote_url: "http://100.71.92.98:8088",
+      remote_url: "http://100.64.0.1:8088",
     },
     adguard: {
       installed: true,
@@ -341,30 +388,41 @@ for (let index = 0; index < 100; index += 1) {
 
 await page.setViewportSize({ width: 820, height: 1180 });
 await page.locator('[data-page="network"]').click();
+await page.waitForTimeout(430);
 await page.waitForTimeout(700);
-await page.screenshot({ path: path.join(outputDir, "frontend-300-ipad.png"), fullPage: true });
+await page.screenshot({ path: path.join(outputDir, "frontend-300-ipad.png"), fullPage: false });
 await page.locator('[data-page="dashboard"]').click();
+await page.waitForTimeout(430);
 await page.waitForTimeout(700);
-await page.screenshot({ path: path.join(outputDir, "frontend-300-ipad-dashboard.png"), fullPage: true });
+await page.screenshot({ path: path.join(outputDir, "frontend-300-ipad-dashboard.png"), fullPage: false });
 await page.locator('[data-page="network"]').click();
 await page.setViewportSize({ width: 390, height: 844 });
-await page.screenshot({ path: path.join(outputDir, "frontend-300-phone.png"), fullPage: true });
+await page.waitForTimeout(430);
+await page.screenshot({ path: path.join(outputDir, "frontend-300-phone.png"), fullPage: false });
 await page.locator("#mobileMore").click();
+const mobileSheetMotion = await page.evaluate(() => (
+  document.querySelector("#mobileNavDialog").open
+  && getComputedStyle(document.querySelector(".mobile-nav-sheet")).animationName === "sheet-enter"
+));
+await page.waitForTimeout(460);
 await page.screenshot({ path: path.join(outputDir, "frontend-300-phone-more.png"), fullPage: false });
 await page.locator("#mobileNavClose").click();
 await page.setViewportSize({ width: 1280, height: 800 });
 await page.locator('[data-page="dashboard"]').click();
+await page.waitForTimeout(430);
 await page.waitForTimeout(700);
-await page.screenshot({ path: path.join(outputDir, "frontend-300-dashboard.png"), fullPage: true });
+await page.screenshot({ path: path.join(outputDir, "frontend-300-dashboard.png"), fullPage: false });
 await page.locator("#motionToggle").click();
-await page.reload({ waitUntil: "domcontentloaded" });
-await page.locator("#app:not(.hidden)").waitFor();
-const motionPersistence = await page.evaluate(() => (
+const persistedPage = await context.newPage();
+await persistedPage.goto(`${baseUrl}/?qa=motion-${Date.now()}#dashboard`, { waitUntil: "domcontentloaded" });
+await persistedPage.locator("#app:not(.hidden)").waitFor();
+const motionPersistence = await persistedPage.evaluate(() => (
   document.documentElement.classList.contains("motion-paused")
   && document.querySelector("#motionToggle").getAttribute("aria-pressed") === "true"
   && document.querySelector("#flowCanvas").dataset.flowState === "paused"
 ));
-await page.locator("#motionToggle").click();
+await persistedPage.locator("#motionToggle").click();
+await persistedPage.close();
 
 const reducedContext = await browser.newContext({ viewport: { width: 820, height: 1180 }, reducedMotion: "reduce" });
 const reducedPage = await reducedContext.newPage();
@@ -374,6 +432,14 @@ const reducedMotionFallback = await reducedPage.evaluate(() => (
   && document.querySelector("#matrixCanvas").dataset.matrixState === "reduced"
   && document.querySelector("#motionToggle").disabled
   && document.documentElement.classList.contains("motion-paused")
+));
+await reducedPage.locator("#loginPassword").fill(password);
+await reducedPage.locator("#loginSubmit").click();
+await reducedPage.locator("#app:not(.hidden)").waitFor();
+await reducedPage.locator('[data-page="network"]').click();
+const reducedNavigationFallback = await reducedPage.evaluate(() => (
+  document.querySelector("#network").dataset.motionState !== "entering"
+  && document.querySelector("#network").getAnimations().length === 0
 ));
 await reducedContext.close();
 
@@ -389,15 +455,20 @@ const summary = {
   blocked_environment_injections: blockedEnvironmentInjections.length,
   expected_node_unavailable_responses: responseFailures.length - unexpectedResponses.length,
   unexpected_responses: unexpectedResponses,
-  brand_morphing: brandMorphing,
-  restored_effects_moving: restoredEffectsMoving,
-  interaction_ripple_ready: interactionRippleReady,
-  interaction_ripple_cleanup: interactionRippleCleanup,
+  brand_settled: brandSettled,
+  route_spine_ready: signatureEffectReady,
+  touch_feedback_ready: touchFeedback.ready,
+  touch_feedback_cleanup: touchFeedback.cleaned,
+  touch_settle_ready: touchFeedback.settle,
+  touch_settle_cleanup: touchFeedback.settleCleaned,
+  ios_interaction_layer: iosInteractionLayer,
+  mobile_sheet_motion: mobileSheetMotion,
   matrix_login_moving: matrixLoginMoving,
   matrix_login_responsive: matrixLoginResponsive,
   matrix_hidden_after_login: matrixHiddenAfterLogin,
   motion_persistence: motionPersistence,
   reduced_motion_fallback: reducedMotionFallback,
+  reduced_navigation_fallback: reducedNavigationFallback,
   tracks: Object.fromEntries(["responsive", "interaction", "rendering"].map((track) => [track, {
     passed: results.filter((item) => item.track === track && item.status === "passed").length,
     total: results.filter((item) => item.track === track).length,
@@ -419,15 +490,19 @@ const report = [
   `浏览器控制台错误：${browserErrors.length}`,
   `被 CSP 阻止的本机安全软件注入：${blockedEnvironmentInjections.length}`,
   `非预期 HTTP 错误：${unexpectedResponses.length}`,
-  `参数化几何 Logo 持续变形：${brandMorphing ? "通过" : "失败"}`,
-  `环境网格、色团与 Hero 光束持续运动：${restoredEffectsMoving ? "通过" : "失败"}`,
-  `按钮触摸涟漪：${interactionRippleReady ? "通过" : "失败"}`,
-  `短暂涟漪自动清理：${interactionRippleCleanup ? "通过" : "失败"}`,
+  `参数化几何 Logo 完成一次有意义的形变：${brandSettled ? "通过" : "失败"}`,
+  `流路脊线动效与健康状态语义：${signatureEffectReady ? "通过" : "失败"}`,
+  `按钮触摸反馈：${touchFeedback.ready ? "通过" : "失败"}`,
+  `触摸反馈自动清理：${touchFeedback.cleaned ? "通过" : "失败"}`,
+  `iOS 式释放回弹与清理：${touchFeedback.settle && touchFeedback.settleCleaned ? "通过" : "失败"}`,
+  `页面方向转场与材质控制层：${Object.values(iosInteractionLayer).every(Boolean) ? "通过" : "失败"}`,
+  `手机底部 Sheet 转场：${mobileSheetMotion ? "通过" : "失败"}`,
   `登录页 Matrix 数据流持续运动：${matrixLoginMoving ? "通过" : "失败"}`,
   `登录页 iPad / 手机响应式：${matrixLoginResponsive ? "通过" : "失败"}`,
   `登录后数据流自动停止：${matrixHiddenAfterLogin ? "通过" : "失败"}`,
   `动效暂停状态持久化：${motionPersistence ? "通过" : "失败"}`,
   `系统减少动态效果降级：${reducedMotionFallback ? "通过" : "失败"}`,
+  `减少动态效果下页面转场降级：${reducedNavigationFallback ? "通过" : "失败"}`,
   `演示环境节点服务不可用（已验证降级界面）：${summary.expected_node_unavailable_responses}`,
   "",
   "## 失败项",
@@ -438,4 +513,4 @@ const report = [
 await writeFile(path.join(root, "qa", "frontend-300-live.md"), report, "utf8");
 await browser.close();
 console.log(JSON.stringify({ passed: summary.passed, total: summary.total, tracks: summary.tracks, browser_errors: browserErrors.length, unexpected_responses: unexpectedResponses.length }));
-if (results.length !== 300 || failures.length || browserErrors.length || unexpectedResponses.length || !brandMorphing || !restoredEffectsMoving || !interactionRippleReady || !interactionRippleCleanup || !matrixLoginMoving || !matrixLoginResponsive || !matrixHiddenAfterLogin || !motionPersistence || !reducedMotionFallback) process.exitCode = 1;
+if (results.length !== 300 || failures.length || browserErrors.length || unexpectedResponses.length || !brandSettled || !signatureEffectReady || !touchFeedback.ready || !touchFeedback.cleaned || !touchFeedback.settle || !touchFeedback.settleCleaned || !Object.values(iosInteractionLayer).every(Boolean) || !mobileSheetMotion || !matrixLoginMoving || !matrixLoginResponsive || !matrixHiddenAfterLogin || !motionPersistence || !reducedMotionFallback || !reducedNavigationFallback) process.exitCode = 1;

@@ -12,12 +12,10 @@
   const reducedQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
   const saveData = Boolean(navigator.connection?.saveData);
   const lowPower = saveData || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4);
-  const targetFps = lowPower ? 15 : 24;
+  const targetFps = lowPower ? 10 : 18;
   const frameInterval = 1000 / targetFps;
   const glyphs = Array.from("01ABCDEF<>[]{}:/\\|+*#@$%アイウエオカキクケコサシスセソルート網路数据流");
   const routeLabels = ["CN → DIRECT", "GLOBAL → PROXY", "LAN → PRIVATE", "DNS → FILTERED"];
-  const rateElement = document.getElementById("matrixRate");
-  const packetElement = document.getElementById("matrixPackets");
   const routeElement = document.getElementById("matrixRoute");
 
   let width = 1;
@@ -70,7 +68,7 @@
     canvas.style.width = `${width}px`;
     canvas.style.height = `${height}px`;
     context.setTransform(scale, 0, 0, scale, 0, 0);
-    const count = Math.max(24, Math.min(lowPower ? 58 : 92, Math.ceil(width / fontSize)));
+    const count = Math.max(18, Math.min(lowPower ? 36 : 56, Math.ceil(width / fontSize)));
     columns = Array.from({ length: count }, (_, index) => makeColumn(index));
     routes = Array.from({ length: width < 621 ? 3 : 5 }, (_, index) => makeRoute(index));
     canvas.dataset.matrixColumns = String(count);
@@ -123,7 +121,7 @@
   }
 
   function drawColumns(delta) {
-    context.font = `500 ${fontSize}px "Mona Sans Mono",ui-monospace,monospace`;
+    context.font = `500 ${fontSize}px ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace`;
     context.textAlign = "center";
     context.textBaseline = "middle";
     for (const column of columns) {
@@ -151,10 +149,7 @@
   function updateStats(time) {
     if (time - lastStats < 420) return;
     lastStats = time;
-    packetCount += Math.max(7, Math.floor(columns.length * (0.2 + random() * 0.17)));
-    const rate = 22.4 + Math.sin(time * 0.0013) * 5.8 + random() * 1.8;
-    if (rateElement) rateElement.textContent = `${Math.max(1, rate).toFixed(1)} MB/s`;
-    if (packetElement) packetElement.textContent = `0x${packetCount.toString(16).toUpperCase().padStart(4, "0")} packets routed`;
+    packetCount += 1;
     if (routeElement) routeElement.textContent = routeLabels[Math.floor(time / 2100) % routeLabels.length];
     canvas.dataset.matrixFrame = String(packetCount);
   }
@@ -163,7 +158,7 @@
     context.clearRect(0, 0, width, height);
     context.fillStyle = "rgba(3,7,5,.78)";
     context.fillRect(0, 0, width, height);
-    context.font = `500 ${fontSize}px "Mona Sans Mono",ui-monospace,monospace`;
+    context.font = `500 ${fontSize}px ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace`;
     context.textAlign = "center";
     for (const column of columns) {
       for (let trail = 0; trail < 7; trail += 1) {

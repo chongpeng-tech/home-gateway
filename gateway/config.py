@@ -3,12 +3,13 @@ import ipaddress
 import json
 import os
 import re
+import stat
 import tempfile
 import threading
 import uuid
 from pathlib import Path
 
-from .auth import hash_password
+from .auth import INSECURE_PASSWORDS, hash_password
 from .catalog import DIRECT_DOMAINS, PROXY_DOMAINS
 
 
@@ -19,14 +20,33 @@ SHADOWSOCKS_METHODS = {
     "aes-256-gcm", "chacha20-ietf-poly1305",
 }
 RESERVED_ADVANCED_KEYS = {"type", "tag", "server", "server_port"}
-
-
+REDACTED_VALUE = "__REDACTED__"
+MAX_STATE_BYTES = 8 * 1024 * 1024
+SENSITIVE_FIELD_NAMES = {
+    "access_token", "api_key", "api_secret", "auth_token", "authorization",
+    "bearer_token", "client_secret", "credential", "credentials", "password",
+    "cookie", "cookies", "passphrase", "passwd", "pre_shared_key", "private_key",
+    "proxy_authorization", "psk", "refresh_token", "secret", "secret_key",
+    "set_cookie", "shared_secret", "token", "uuid",
+}
+SENSITIVE_FIELD_COMPACT = {item.replace("_", "") for item in SENSITIVE_FIELD_NAMES}
+SENSITIVE_FIELD_SUFFIXES = (
+    "_api_key", "_api_secret", "_auth_token", "_authorization", "_cookie", "_cookies",
+    "_credential", "_credentials", "_password", "_passphrase", "_passwd",
+    "_pre_shared_key", "_private_key", "_psk", "_refresh_token", "_secret",
+    "_secret_key", "_shared_secret", "_token", "_uuid",
+)
 def default_config(initial_password: str) -> dict:
+    if not isinstance(initial_password, str) or not initial_password \
+            or initial_password.casefold() in INSECURE_PASSWORDS:
+        raise ValueError("首次启动必须通过 HG_INITIAL_PASSWORD 设置非默认的管理密码")
     return {
         "version": 1,
         "admin": hash_password(initial_password),
         "gateway": {
             "lan_interface": "",
+            "wifi_interface": "",
+            "wifi_mode": "smart",
             "enable_ipv6": False,
             "mixed_port": 7890,
             "log_level": "info",
@@ -64,7 +84,7 @@ def _host(value: object) -> str:
         return host.strip("[]")
     except ValueError:
         if not DOMAIN_RE.fullmatch(host):
-            raise ValueError("代理服务器地址必须是有效域名或 IP")
+            raise ValueError("代理服务器地址必须是有效域名或 IP") from None
         return host.lower()
 
 
@@ -96,9 +116,127 @@ def _validate_json_tree(value: object, depth: int = 0) -> None:
     raise ValueError("高级节点参数包含不支持的类型")
 
 
+def _sensitive_key(value: object) -> bool:
+    if not isinstance(value, str):
+        return False
+    # Sing-box extensions and imported node formats are not consistent about
+    # snake_case.  Split camelCase/PascalCase before normalizing so values such
+    # as privateKey, accessToken and X-Api-Key cannot slip into API responses.
+    separated = re.sub(r"(?<=[a-z0-9])(?=[A-Z])", "_", value.strip())
+    normalized = re.sub(r"[^a-z0-9]+", "_", separated.lower()).strip("_")
+    compact = normalized.replace("_", "")
+    return (
+        normalized in SENSITIVE_FIELD_NAMES
+        or compact in SENSITIVE_FIELD_COMPACT
+        or any(normalized.endswith(suffix) for suffix in SENSITIVE_FIELD_SUFFIXES)
+    )
+
+
+def redact_sensitive(value: object) -> object:
+    """Return a browser-safe deep copy with secrets replaced by a sentinel."""
+    if isinstance(value, dict):
+        redacted = {}
+        for key, item in value.items():
+            if _sensitive_key(key) and item not in (None, ""):
+                redacted[key] = REDACTED_VALUE
+            else:
+                redacted[key] = redact_sensitive(item)
+        return redacted
+    if isinstance(value, list):
+        return [redact_sensitive(item) for item in value]
+    return copy.deepcopy(value)
+
+
+def _contains_redacted(value: object) -> bool:
+    if value == REDACTED_VALUE:
+        return True
+    if isinstance(value, dict):
+        return any(_contains_redacted(item) for item in value.values())
+    if isinstance(value, list):
+        return any(_contains_redacted(item) for item in value)
+    return False
+
+
+def _proxy_binding(value: object) -> object:
+    """Bind credentials to every non-secret connection parameter."""
+    if not isinstance(value, dict):
+        raise ValueError("配置缺少有效的 proxy")
+    # SNI, TLS verification, transports and advanced options can change the
+    # logical peer even when host and port stay the same.  Redacting both sides
+    # keeps credential values comparable without exposing them while requiring
+    # every non-secret endpoint semantic to remain identical.
+    binding = copy.deepcopy(value)
+    binding.pop("name", None)
+    binding.pop("tag", None)
+    advanced = binding.pop("advanced", {})
+    tls_value = binding.pop("tls", False)
+    server_name = binding.pop("server_name", "")
+    insecure = binding.pop("insecure", False)
+    tls_details = {}
+    if isinstance(tls_value, dict):
+        tls_enabled = tls_value.get("enabled", True) is not False
+        tls_details = copy.deepcopy(tls_value)
+        server_name = server_name or tls_details.get("server_name", "")
+        insecure = bool(insecure or tls_details.get("insecure", False))
+    else:
+        tls_enabled = bool(tls_value)
+    binding = {
+        key: item for key, item in binding.items()
+        if item is not None and item != "" and item is not False and item != [] and item != {}
+    }
+    if binding.get("type") == "socks":
+        binding.setdefault("version", "5")
+    if advanced:
+        binding["advanced"] = advanced
+    if tls_enabled:
+        tls_details["enabled"] = True
+        if server_name:
+            tls_details["server_name"] = server_name
+        if insecure:
+            tls_details["insecure"] = True
+        binding["tls"] = tls_details
+    return redact_sensitive(binding)
+
+
+def restore_redacted_config(incoming: dict, current: dict) -> dict:
+    """Restore sentinels only for the same proxy and the exact secret path.
+
+    A browser may round-trip the redacted public configuration.  Reusing an old
+    credential after the user changes any endpoint semantics is unsafe, so a
+    non-secret proxy parameter change requires every secret again.
+    """
+    if not isinstance(incoming, dict) or not isinstance(current, dict):
+        raise ValueError("配置必须是 JSON 对象")
+    candidate = copy.deepcopy(incoming)
+    if not _contains_redacted(candidate):
+        return candidate
+    same_proxy = _proxy_binding(candidate.get("proxy")) == _proxy_binding(current.get("proxy"))
+
+    def restore(new: object, old: object, key: str | None = None) -> object:
+        if new == REDACTED_VALUE:
+            if not _sensitive_key(key):
+                raise ValueError("脱敏占位符只能用于敏感字段")
+            if not same_proxy:
+                raise ValueError("更换代理端点或任一非敏感连接参数时必须重新填写敏感字段")
+            if old is None or old == REDACTED_VALUE:
+                raise ValueError("敏感字段没有可恢复的原值，请重新填写")
+            return copy.deepcopy(old)
+        if isinstance(new, dict):
+            old_dict = old if isinstance(old, dict) else {}
+            return {item_key: restore(item, old_dict.get(item_key), item_key) for item_key, item in new.items()}
+        if isinstance(new, list):
+            old_list = old if isinstance(old, list) else []
+            return [restore(item, old_list[index] if index < len(old_list) else None) for index, item in enumerate(new)]
+        return copy.deepcopy(new)
+
+    return restore(candidate, current)  # type: ignore[return-value]
+
+
 def validate_config(raw: dict) -> dict:
     if not isinstance(raw, dict):
         raise ValueError("配置必须是 JSON 对象")
+    if _contains_redacted(raw):
+        raise ValueError("配置中仍有未恢复的脱敏占位符")
     cfg = copy.deepcopy(raw)
     gateway = cfg.get("gateway")
     proxy = cfg.get("proxy")
@@ -110,6 +248,14 @@ def validate_config(raw: dict) -> dict:
     if interface and not re.fullmatch(r"[a-zA-Z0-9_.:-]{1,32}", interface):
         raise ValueError("LAN 网卡名称不合法")
     gateway["lan_interface"] = interface
+    wifi_interface = str(gateway.get("wifi_interface", "")).strip()
+    if wifi_interface and not re.fullmatch(r"[a-zA-Z0-9_.:-]{1,32}", wifi_interface):
+        raise ValueError("Wi-Fi 网卡名称不合法")
+    gateway["wifi_interface"] = wifi_interface
+    wifi_mode = str(gateway.get("wifi_mode", "smart")).strip().lower()
+    if wifi_mode not in {"smart", "direct"}:
+        raise ValueError("Wi-Fi 模式只能是 smart 或 direct")
+    gateway["wifi_mode"] = wifi_mode
     gateway["enable_ipv6"] = bool(gateway.get("enable_ipv6", False))
     port = int(gateway.get("mixed_port", 7890))
     if not 1024 <= port <= 65535:
@@ -136,6 +282,16 @@ def validate_config(raw: dict) -> dict:
     for secret_key in ("password", "username", "uuid", "server_name"):
         if len(str(proxy.get(secret_key, ""))) > 1024:
             raise ValueError(f"{secret_key} 内容过长")
+    tls_value = proxy.get("tls", False)
+    if not isinstance(tls_value, (bool, dict)):
+        raise ValueError("tls 必须是布尔值或 JSON 对象")
+    if isinstance(tls_value, dict):
+        if not isinstance(tls_value.get("enabled", True), bool) \
+                or "insecure" in tls_value and not isinstance(tls_value["insecure"], bool):
+            raise ValueError("tls.enabled 与 tls.insecure 必须是布尔值")
+        if len(json.dumps(tls_value, ensure_ascii=False)) > 64 * 1024:
+            raise ValueError("tls 配置必须小于 64 KB")
+        _validate_json_tree(tls_value)
     advanced = proxy.get("advanced", {})
     if not isinstance(advanced, dict) or len(json.dumps(advanced, ensure_ascii=False)) > 64 * 1024:
         raise ValueError("高级节点参数必须是小于 64 KB 的 JSON 对象")
@@ -184,40 +340,101 @@ def validate_config(raw: dict) -> dict:
 def public_config(cfg: dict) -> dict:
     value = copy.deepcopy(cfg)
     value.pop("admin", None)
-    return value
+    return redact_sensitive(value)  # type: ignore[return-value]
 
 
 class ConfigStore:
-    def __init__(self, path: str, initial_password: str):
+    def __init__(self, path: str, initial_password: str, *, create: bool = True):
         self.path = Path(path)
         self._lock = threading.RLock()
         self._cache: dict | None = None
         if not self.path.exists():
+            if not create:
+                raise FileNotFoundError("Home Gateway 状态文件不存在")
             self.path.parent.mkdir(parents=True, exist_ok=True)
             self.save(default_config(initial_password))
         else:
-            with self.path.open("r", encoding="utf-8") as handle:
-                self._cache = json.load(handle)
+            self._cache = self._read_file()
+
+    def _read_file(self) -> dict:
+        flags = os.O_RDONLY | getattr(os, "O_CLOEXEC", 0) | getattr(os, "O_NOFOLLOW", 0)
+        descriptor = os.open(self.path, flags)
+        try:
+            metadata = os.fstat(descriptor)
+            current = self.path.lstat()
+            if not stat.S_ISREG(metadata.st_mode) or metadata.st_nlink != 1 \
+                    or current.st_dev != metadata.st_dev or current.st_ino != metadata.st_ino:
+                raise ValueError("状态文件类型或链接数不安全")
+            if metadata.st_size > MAX_STATE_BYTES:
+                raise ValueError("状态文件过大")
+            payload = b""
+            while len(payload) <= MAX_STATE_BYTES:
+                chunk = os.read(descriptor, min(1024 * 1024, MAX_STATE_BYTES - len(payload) + 1))
+                if not chunk:
+                    break
+                payload += chunk
+            if len(payload) > MAX_STATE_BYTES:
+                raise ValueError("状态文件过大")
+            value = json.loads(payload.decode("utf-8", errors="strict"))
+            if not isinstance(value, dict):
+                raise ValueError("状态文件必须是 JSON 对象")
+            return value
+        finally:
+            os.close(descriptor)
 
     def load(self) -> dict:
         with self._lock:
-            if self._cache is None:
-                with self.path.open("r", encoding="utf-8") as handle:
-                    self._cache = json.load(handle)
+            self._load_locked()
             return copy.deepcopy(self._cache)
 
     def save(self, cfg: dict) -> None:
         with self._lock:
-            self.path.parent.mkdir(parents=True, exist_ok=True)
-            fd, temp_path = tempfile.mkstemp(prefix=".config-", dir=self.path.parent)
-            try:
-                with os.fdopen(fd, "w", encoding="utf-8") as handle:
-                    json.dump(cfg, handle, ensure_ascii=False, indent=2)
-                    handle.flush()
-                    os.fsync(handle.fileno())
+            self._write_locked(cfg)
+
+    def save_preserving_admin(self, cfg: dict) -> None:
+        """Save a configuration mutation without overwriting a newer password."""
+        with self._lock:
+            current = self._load_locked()
+            candidate = copy.deepcopy(cfg)
+            candidate["admin"] = copy.deepcopy(current["admin"])
+            self._write_locked(candidate)
+
+    def replace_admin(self, expected: dict, replacement: dict) -> bool:
+        """Atomically replace the password record if it is still current."""
+        with self._lock:
+            current = self._load_locked()
+            if current.get("admin") != expected:
+                return False
+            candidate = copy.deepcopy(current)
+            candidate["admin"] = copy.deepcopy(replacement)
+            self._write_locked(candidate)
+            return True
+
+    def _load_locked(self) -> dict:
+        if self._cache is None:
+            self._cache = self._read_file()
+        return self._cache
+
+    def _write_locked(self, cfg: dict) -> None:
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        fd, temp_path = tempfile.mkstemp(prefix=".config-", dir=self.path.parent)
+        try:
+            with os.fdopen(fd, "w", encoding="utf-8") as handle:
+                if hasattr(os, "fchmod"):
+                    os.fchmod(handle.fileno(), 0o600)
+                json.dump(cfg, handle, ensure_ascii=False, indent=2)
+                handle.flush()
+                os.fsync(handle.fileno())
+            if not hasattr(os, "fchmod"):
                 os.chmod(temp_path, 0o600)
-                os.replace(temp_path, self.path)
-                self._cache = copy.deepcopy(cfg)
-            finally:
-                if os.path.exists(temp_path):
-                    os.unlink(temp_path)
+            os.replace(temp_path, self.path)
+            if os.name == "posix":
+                directory = os.open(self.path.parent, os.O_RDONLY | getattr(os, "O_DIRECTORY", 0))
+                try:
+                    os.fsync(directory)
+                finally:
+                    os.close(directory)
+            self._cache = copy.deepcopy(cfg)
+        finally:
+            if os.path.exists(temp_path):
+                os.unlink(temp_path)

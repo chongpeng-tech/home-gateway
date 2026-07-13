@@ -7,14 +7,23 @@ import time
 from dataclasses import dataclass
 
 
-ITERATIONS = 310_000
+ITERATIONS = 600_000
 MIN_ITERATIONS = 100_000
 MAX_ITERATIONS = 2_000_000
+MIN_NEW_PASSWORD_LENGTH = 12
+INSECURE_PASSWORDS = {
+    "12345678", "admin123", "administrator", "change-me-now",
+    "change-this-local-password", "homegateway", "homegateway123",
+    "password", "password123", "password1234", "unused-bootstrap-password",
+}
 
 
-def hash_password(password: str, salt: bytes | None = None) -> dict:
-    if not isinstance(password, str) or not 8 <= len(password) <= 256:
-        raise ValueError("管理密码长度需要在 8–256 个字符之间")
+def hash_password(password: str, salt: bytes | None = None, *, enforce_policy: bool = True) -> dict:
+    minimum = MIN_NEW_PASSWORD_LENGTH if enforce_policy else 1
+    if not isinstance(password, str) or not minimum <= len(password) <= 256:
+        raise ValueError(f"新管理密码长度需要在 {MIN_NEW_PASSWORD_LENGTH}–256 个字符之间")
+    if enforce_policy and password.casefold() in INSECURE_PASSWORDS:
+        raise ValueError("不能使用项目示例密码或常见管理密码")
     salt = salt or os.urandom(16)
     digest = hashlib.pbkdf2_hmac("sha256", password.encode(), salt, ITERATIONS)
     return {"salt": salt.hex(), "hash": digest.hex(), "iterations": ITERATIONS}
@@ -40,6 +49,23 @@ def verify_password(password: str, record: dict) -> bool:
             iterations,
         )
         return hmac.compare_digest(actual.hex(), hash_hex)
+    except (KeyError, TypeError, ValueError):
+        return False
+
+
+def password_needs_rehash(record: dict) -> bool:
+    """Return whether a valid legacy PBKDF2 record should be upgraded."""
+    try:
+        iterations = int(record.get("iterations", 0))
+        salt_hex = record["salt"]
+        hash_hex = record["hash"]
+        return (
+            MIN_ITERATIONS <= iterations < ITERATIONS
+            and isinstance(salt_hex, str)
+            and len(salt_hex) == 32
+            and isinstance(hash_hex, str)
+            and len(hash_hex) == 64
+        )
     except (KeyError, TypeError, ValueError):
         return False
 

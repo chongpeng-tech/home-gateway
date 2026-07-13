@@ -1,0 +1,12 @@
+# Managed by Home Gateway
+[Unit]
+Description=Refresh Home Gateway Wi-Fi status
+
+[Timer]
+OnBootSec=8s
+OnUnitActiveSec=5s
+AccuracySec=1s
+Unit=home-gateway-wifi-status.service
+
+[Install]
+WantedBy=timers.target

@@ -18,21 +18,32 @@ const dashboardButton = page.locator('[data-page="dashboard"]');
 const lowerCard = page.locator("#rules .advanced-surface");
 
 await rulesButton.click();
+await page.waitForFunction(() => document.querySelector("#rules")?.dataset.motionState !== "entering");
 await page.mouse.wheel(0, 1400);
 await lowerCard.waitFor({ state: "visible" });
-await page.waitForTimeout(800);
-const firstCycleRevealed = await lowerCard.evaluate((element) => element.classList.contains("is-revealed"));
+const stableState = async () => lowerCard.evaluate((element) => {
+  const style = getComputedStyle(element);
+  return style.opacity === "1"
+    && style.transform === "none"
+    && !element.classList.contains("is-revealed")
+    && !element.classList.contains("reveal-item");
+});
+const firstCycleStable = await stableState();
 
 await dashboardButton.click();
-await page.waitForTimeout(350);
+await page.waitForFunction(() => document.querySelector("#dashboard")?.dataset.motionState !== "entering");
 await rulesButton.click();
-const secondCycleReset = await lowerCard.evaluate((element) => !element.classList.contains("is-revealed"));
-const resetAtTop = await page.evaluate(() => scrollY === 0);
+await page.waitForFunction(() => document.querySelector("#rules")?.dataset.motionState !== "entering");
+const resetScrollY = await page.evaluate(() => scrollY);
+const resetAtTop = resetScrollY <= 1;
 await page.mouse.wheel(0, 1400);
-await page.waitForTimeout(800);
-const secondCycleRevealed = await lowerCard.evaluate((element) => element.classList.contains("is-revealed"));
+const secondCycleStable = await stableState();
+const noLegacyRevealHooks = await page.evaluate(() => (
+  !document.querySelector(".reveal-item,.is-revealed")
+  && ![...document.styleSheets].some((sheet) => [...sheet.cssRules].some((rule) => rule.selectorText?.includes(".reveal-item")))
+));
 
-const report = { firstCycleRevealed, secondCycleReset, resetAtTop, secondCycleRevealed };
+const report = { firstCycleStable, resetAtTop, resetScrollY, secondCycleStable, noLegacyRevealHooks };
 await writeFile("qa/reveal-replay-report.json", JSON.stringify(report, null, 2));
 await browser.close();
-if (!Object.values(report).every(Boolean)) process.exitCode = 1;
+if (!firstCycleStable || !resetAtTop || !secondCycleStable || !noLegacyRevealHooks) process.exitCode = 1;
