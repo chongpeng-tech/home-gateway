@@ -120,7 +120,10 @@ class ProjectStructureTests(unittest.TestCase):
         legacy_migration_start = integrations.index(
             'if [[ ! -s "${ADGUARD_CONFIG}" && -s "${LEGACY_ADGUARD_CONFIG}" ]]'
         )
-        legacy_migration_end = integrations.index("\n  if [[ -d /opt/AdGuardHome/data", legacy_migration_start)
+        legacy_migration_end = integrations.index(
+            '\n  if [[ ( -e /opt/AdGuardHome/data || -L /opt/AdGuardHome/data )',
+            legacy_migration_start,
+        )
         legacy_migration = integrations[legacy_migration_start:legacy_migration_end]
         self.assertNotIn("runuser -u adguardhome -- install", legacy_migration)
         self.assertIn('getattr(os, "O_NOFOLLOW", 0)', legacy_migration)
@@ -133,6 +136,29 @@ class ProjectStructureTests(unittest.TestCase):
         self.assertIn("os.fchown(destination_fd, owner, group)", legacy_migration)
         self.assertIn("os.fchmod(destination_fd, 0o600)", legacy_migration)
         self.assertIn("installed.st_nlink != 1", legacy_migration)
+        legacy_data_start = integrations.index(
+            'if [[ ( -e /opt/AdGuardHome/data || -L /opt/AdGuardHome/data )',
+            legacy_migration_start,
+        )
+        legacy_data_end = integrations.index("\n  fi\nfi\n\nconfigure_managed_adguard", legacy_data_start)
+        legacy_data_migration = integrations[legacy_data_start:legacy_data_end]
+        self.assertNotIn("runuser -u adguardhome -- cp", legacy_data_migration)
+        self.assertNotIn("cp -a", legacy_data_migration)
+        self.assertIn("ADGUARD_DATA_MIGRATION_STARTED=1", legacy_data_migration)
+        self.assertIn("ADGUARD_DATA_MIGRATION_CREATED=1", legacy_data_migration)
+        self.assertIn('getattr(os, "O_NOFOLLOW", 0)', legacy_data_migration)
+        self.assertIn('getattr(os, "O_DIRECTORY", 0)', legacy_data_migration)
+        self.assertIn("metadata.st_nlink != 1", legacy_data_migration)
+        self.assertIn("metadata.st_dev != filesystem", legacy_data_migration)
+        self.assertIn("metadata.st_mode & 0o022", legacy_data_migration)
+        self.assertIn("entry_limit = 100_000", legacy_data_migration)
+        self.assertIn("size_limit = 1024 * 1024 * 1024", legacy_data_migration)
+        self.assertIn("depth_limit = 32", legacy_data_migration)
+        self.assertIn('renameat2(parent_fd, staging.encode("ascii"), parent_fd, b"data", 1)', legacy_data_migration)
+        self.assertIn("os.fchown(child_destination, owner, group)", legacy_data_migration)
+        self.assertIn("os.fchmod(child_destination, 0o600)", legacy_data_migration)
+        self.assertIn("cleanup_adguard_data_migration", integrations)
+        self.assertIn('remove_directory(parent_fd, "data", expected_identity)', integrations)
         self.assertIn("--noproxy '*'", integrations)
         self.assertIn("nft delete table inet home_gateway_telemetry", uninstaller)
         self.assertIn("Home Gateway via Tailscale", uninstaller)
@@ -144,6 +170,13 @@ class ProjectStructureTests(unittest.TestCase):
         self.assertIn("TimeoutStartSec=180s", subscription_unit)
         self.assertNotIn("bootstrap_from_github", entrypoint)
         self.assertNotIn("releases/latest", entrypoint)
+
+    def test_integration_installer_embedded_python_is_valid(self):
+        integrations = (ROOT / "scripts/install-integrations.sh").read_text(encoding="utf-8")
+        blocks = re.findall(r"<<'PY'\n(.*?)\nPY", integrations, flags=re.DOTALL)
+        self.assertGreaterEqual(len(blocks), 1)
+        for index, block in enumerate(blocks, 1):
+            compile(block, f"install-integrations-heredoc-{index}", "exec")
 
     def test_existing_wifi_upgrade_is_gated_transactional_and_reversible(self):
         installer = (ROOT / "scripts/install.sh").read_text(encoding="utf-8")

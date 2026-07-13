@@ -56,6 +56,10 @@ ADGUARD_OPT_DIR_MODE=""
 ADGUARD_DATA_DIR_UID=""
 ADGUARD_DATA_DIR_GID=""
 ADGUARD_DATA_DIR_MODE=""
+ADGUARD_DATA_MIGRATION_STARTED=0
+ADGUARD_DATA_MIGRATION_CREATED=0
+ADGUARD_DATA_MIGRATION_STAGING=""
+ADGUARD_DATA_MIGRATION_STATE=""
 ADGUARD_USER_CREATED=0
 ADGUARD_GROUP_CREATED=0
 INSTALL_COMPLETE=0
@@ -89,6 +93,111 @@ ENV_GID=""
 ENV_MODE=""
 CLEANUP_RAN=0
 INTEGRATION_MANAGED_PATHS=()
+
+cleanup_adguard_data_migration() {
+  [[ ${ADGUARD_DATA_MIGRATION_STARTED} -eq 1 ]] || return 0
+  [[ -n "${ADGUARD_DATA_MIGRATION_STAGING}" && -n "${ADGUARD_DATA_MIGRATION_STATE}" ]] || return 1
+  /usr/bin/python3 - "${ADGUARD_DATA}" "${ADGUARD_DATA_MIGRATION_STATE}" \
+    "${ADGUARD_DATA_MIGRATION_STAGING}" "${ADGUARD_UID:-0}" <<'PY'
+import os
+import re
+import stat
+import sys
+
+parent_path, state_path, expected_staging, adguard_uid = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4])
+allowed_owners = {0, adguard_uid}
+read_flags = os.O_RDONLY | getattr(os, "O_CLOEXEC", 0) | getattr(os, "O_NOFOLLOW", 0) \
+    | getattr(os, "O_NONBLOCK", 0)
+directory_flags = read_flags | getattr(os, "O_DIRECTORY", 0)
+
+state_fd = os.open(state_path, read_flags)
+try:
+    state_metadata = os.fstat(state_fd)
+    state_current = os.lstat(state_path)
+    if not stat.S_ISREG(state_metadata.st_mode) or state_metadata.st_uid != 0 \
+            or state_metadata.st_nlink != 1 or state_metadata.st_mode & 0o022 \
+            or not 0 < state_metadata.st_size <= 256 \
+            or (state_current.st_dev, state_current.st_ino) != (state_metadata.st_dev, state_metadata.st_ino):
+        raise SystemExit("AdGuard 数据迁移回滚状态不安全")
+    payload = os.read(state_fd, 257)
+    if len(payload) != state_metadata.st_size or os.read(state_fd, 1):
+        raise SystemExit("AdGuard 数据迁移回滚状态读取不完整")
+finally:
+    os.close(state_fd)
+
+fields = payload.decode("ascii", errors="strict").strip().split()
+if len(fields) not in {2, 4} or fields[0] not in {"PENDING", "READY"} \
+        or fields[1] != expected_staging \
+        or not re.fullmatch(r"\.home-gateway-data-migration\.[0-9a-f]{32}", expected_staging):
+    raise SystemExit("AdGuard 数据迁移回滚状态格式不安全")
+expected_identity = None
+if fields[0] == "READY":
+    if len(fields) != 4 or not fields[2].isdigit() or not fields[3].isdigit():
+        raise SystemExit("AdGuard 数据迁移回滚身份无效")
+    expected_identity = (int(fields[2]), int(fields[3]))
+elif len(fields) != 2:
+    raise SystemExit("AdGuard 数据迁移待处理状态无效")
+
+parent_fd = os.open(parent_path, directory_flags)
+try:
+    parent_metadata = os.fstat(parent_fd)
+    parent_current = os.lstat(parent_path)
+    if not stat.S_ISDIR(parent_metadata.st_mode) or parent_metadata.st_uid not in allowed_owners \
+            or parent_metadata.st_mode & 0o022 \
+            or (parent_current.st_dev, parent_current.st_ino) != (parent_metadata.st_dev, parent_metadata.st_ino):
+        raise SystemExit("AdGuard 数据迁移回滚父目录不安全")
+    filesystem = parent_metadata.st_dev
+
+    def remove_directory(parent, name, identity=None):
+        try:
+            initial = os.stat(name, dir_fd=parent, follow_symlinks=False)
+        except FileNotFoundError:
+            return False
+        if not stat.S_ISDIR(initial.st_mode) or initial.st_dev != filesystem \
+                or initial.st_uid not in allowed_owners or initial.st_mode & 0o022:
+            raise SystemExit("AdGuard 数据迁移回滚目标不是安全的同设备目录")
+        if identity is not None and (initial.st_dev, initial.st_ino) != identity:
+            raise SystemExit("AdGuard 数据迁移回滚目标不是本次创建的目录")
+        directory_fd = os.open(name, directory_flags, dir_fd=parent)
+        try:
+            opened = os.fstat(directory_fd)
+            if (opened.st_dev, opened.st_ino) != (initial.st_dev, initial.st_ino):
+                raise SystemExit("AdGuard 数据迁移回滚目录在打开时发生变化")
+            for child in os.listdir(directory_fd):
+                child_metadata = os.stat(child, dir_fd=directory_fd, follow_symlinks=False)
+                if child_metadata.st_dev != filesystem or child_metadata.st_uid not in allowed_owners \
+                        or child_metadata.st_mode & 0o022:
+                    raise SystemExit("AdGuard 数据迁移回滚树含不安全或跨设备条目")
+                if stat.S_ISDIR(child_metadata.st_mode):
+                    remove_directory(directory_fd, child)
+                elif stat.S_ISREG(child_metadata.st_mode) and child_metadata.st_nlink == 1:
+                    current = os.stat(child, dir_fd=directory_fd, follow_symlinks=False)
+                    if (current.st_dev, current.st_ino) != (child_metadata.st_dev, child_metadata.st_ino):
+                        raise SystemExit("AdGuard 数据迁移回滚文件在删除前发生变化")
+                    os.unlink(child, dir_fd=directory_fd)
+                else:
+                    raise SystemExit("AdGuard 数据迁移回滚树含链接、硬链接或特殊文件")
+            if os.listdir(directory_fd):
+                raise SystemExit("AdGuard 数据迁移回滚目录在删除前发生变化")
+            final = os.stat(name, dir_fd=parent, follow_symlinks=False)
+            if (final.st_dev, final.st_ino) != (opened.st_dev, opened.st_ino):
+                raise SystemExit("AdGuard 数据迁移回滚目录在删除前被替换")
+        finally:
+            os.close(directory_fd)
+        os.rmdir(name, dir_fd=parent)
+        return True
+
+    if expected_identity is None:
+        remove_directory(parent_fd, expected_staging)
+    else:
+        removed = remove_directory(parent_fd, expected_staging, expected_identity)
+        removed = remove_directory(parent_fd, "data", expected_identity) or removed
+        if not removed:
+            raise SystemExit("没有找到本次创建的 AdGuard 数据迁移目录")
+finally:
+    os.close(parent_fd)
+PY
+}
 
 cleanup() {
   [[ ${CLEANUP_RAN} -eq 1 ]] && return
@@ -158,6 +267,10 @@ cleanup() {
     fi
   fi
   if [[ ${INSTALL_COMPLETE} -eq 0 ]]; then
+    if [[ ${ADGUARD_DATA_MIGRATION_STARTED} -eq 1 ]]; then
+      cleanup_adguard_data_migration || \
+        echo "无法安全清理由本次安装创建的 AdGuard 历史数据目录，请人工检查 ${ADGUARD_DATA}/data。" >&2
+    fi
     if [[ ${ADGUARD_CONFIG_EXISTED} -eq 1 && -f "${ADGUARD_CONFIG_BACKUP}" ]]; then
       install -o "${ADGUARD_CONFIG_UID}" -g "${ADGUARD_CONFIG_GID}" -m "${ADGUARD_CONFIG_MODE}" \
         "${ADGUARD_CONFIG_BACKUP}" "${ADGUARD_CONFIG}"
@@ -1068,12 +1181,215 @@ try:
 finally:
     os.close(destination_fd)
 PY
-  if [[ -d /opt/AdGuardHome/data && ! -L /opt/AdGuardHome/data && ! -e "${ADGUARD_DATA}/data" ]]; then
-    if find /opt/AdGuardHome/data -xdev \! -type d \! -type f -print -quit | grep -q .; then
-      echo "旧版 AdGuard 数据含链接或特殊文件，已跳过历史数据迁移。" >&2
-    else
-      runuser -u adguardhome -- cp -a --no-preserve=ownership /opt/AdGuardHome/data "${ADGUARD_DATA}/data"
-    fi
+  if [[ ( -e /opt/AdGuardHome/data || -L /opt/AdGuardHome/data ) && \
+        ! -e "${ADGUARD_DATA}/data" && ! -L "${ADGUARD_DATA}/data" ]]; then
+    ADGUARD_DATA_MIGRATION_STAGING=".home-gateway-data-migration.$(/usr/bin/python3 -c \
+      'import secrets; print(secrets.token_hex(16))')"
+    ADGUARD_DATA_MIGRATION_STATE="${TEMP_DIR}/adguard-data-migration.state"
+    ADGUARD_DATA_MIGRATION_STARTED=1
+    /usr/bin/python3 - /opt/AdGuardHome/data "${ADGUARD_DATA}" \
+      "${ADGUARD_DATA_MIGRATION_STAGING}" "${ADGUARD_DATA_MIGRATION_STATE}" \
+      "$(id -u adguardhome)" "$(id -g adguardhome)" <<'PY'
+import ctypes
+import errno
+import os
+import stat
+import sys
+
+source_path, parent_path, staging, state_path, owner, group = sys.argv[1:]
+owner, group = int(owner), int(group)
+allowed_owners = {0, owner}
+entry_limit = 100_000
+size_limit = 1024 * 1024 * 1024
+depth_limit = 32
+entries = 0
+total_size = 0
+read_flags = os.O_RDONLY | getattr(os, "O_CLOEXEC", 0) | getattr(os, "O_NOFOLLOW", 0) \
+    | getattr(os, "O_NONBLOCK", 0)
+directory_flags = read_flags | getattr(os, "O_DIRECTORY", 0)
+
+def signature(metadata):
+    return (
+        metadata.st_dev, metadata.st_ino, metadata.st_mode, metadata.st_uid, metadata.st_gid,
+        metadata.st_nlink, metadata.st_size, metadata.st_mtime_ns, metadata.st_ctime_ns,
+    )
+
+def write_all(descriptor, payload):
+    view = memoryview(payload)
+    while view:
+        written = os.write(descriptor, view)
+        if written <= 0:
+            raise OSError("无法写入 AdGuard 数据迁移状态")
+        view = view[written:]
+
+def write_state(path, payload, exclusive=True):
+    flags = os.O_WRONLY | os.O_CREAT | getattr(os, "O_CLOEXEC", 0) | getattr(os, "O_NOFOLLOW", 0)
+    flags |= os.O_EXCL if exclusive else os.O_TRUNC
+    descriptor = os.open(path, flags, 0o600)
+    try:
+        write_all(descriptor, payload)
+        os.fchmod(descriptor, 0o600)
+        os.fsync(descriptor)
+    finally:
+        os.close(descriptor)
+
+def validate_common(metadata, filesystem):
+    if metadata.st_dev != filesystem:
+        raise SystemExit("旧版 AdGuard 数据含跨设备条目，拒绝迁移")
+    if metadata.st_uid not in allowed_owners or metadata.st_mode & 0o022:
+        raise SystemExit("旧版 AdGuard 数据含不安全属主或可写权限，拒绝迁移")
+
+def copy_tree(source_fd, destination_fd, filesystem, depth=0):
+    global entries, total_size
+    directory_before = os.fstat(source_fd)
+    validate_common(directory_before, filesystem)
+    if not stat.S_ISDIR(directory_before.st_mode):
+        raise SystemExit("旧版 AdGuard 数据源不是普通目录")
+    with os.scandir(source_fd) as iterator:
+        for item in iterator:
+            name = item.name
+            item_depth = depth + 1
+            if item_depth > depth_limit:
+                raise SystemExit("旧版 AdGuard 数据目录层级超过 32 层，拒绝迁移")
+            metadata = os.stat(name, dir_fd=source_fd, follow_symlinks=False)
+            validate_common(metadata, filesystem)
+            entries += 1
+            if entries > entry_limit:
+                raise SystemExit("旧版 AdGuard 数据条目超过 100000 个，拒绝迁移")
+            if stat.S_ISDIR(metadata.st_mode):
+                child_source = os.open(name, directory_flags, dir_fd=source_fd)
+                try:
+                    if signature(os.fstat(child_source)) != signature(metadata):
+                        raise SystemExit("旧版 AdGuard 数据目录在打开时发生变化")
+                    os.mkdir(name, 0o700, dir_fd=destination_fd)
+                    child_destination = os.open(name, directory_flags, dir_fd=destination_fd)
+                    try:
+                        copy_tree(child_source, child_destination, filesystem, item_depth)
+                        os.fchown(child_destination, owner, group)
+                        os.fchmod(child_destination, 0o750)
+                        os.fsync(child_destination)
+                    finally:
+                        os.close(child_destination)
+                finally:
+                    os.close(child_source)
+                if signature(os.stat(name, dir_fd=source_fd, follow_symlinks=False)) != signature(metadata):
+                    raise SystemExit("旧版 AdGuard 数据目录在复制时发生变化")
+            elif stat.S_ISREG(metadata.st_mode):
+                if metadata.st_nlink != 1:
+                    raise SystemExit("旧版 AdGuard 数据含硬链接，拒绝迁移")
+                total_size += metadata.st_size
+                if total_size > size_limit:
+                    raise SystemExit("旧版 AdGuard 数据超过 1 GiB，拒绝迁移")
+                child_source = os.open(name, read_flags, dir_fd=source_fd)
+                try:
+                    opened = os.fstat(child_source)
+                    if signature(opened) != signature(metadata) or not stat.S_ISREG(opened.st_mode) \
+                            or opened.st_nlink != 1:
+                        raise SystemExit("旧版 AdGuard 数据文件在打开时发生变化")
+                    create_flags = os.O_WRONLY | os.O_CREAT | os.O_EXCL \
+                        | getattr(os, "O_CLOEXEC", 0) | getattr(os, "O_NOFOLLOW", 0)
+                    child_destination = os.open(name, create_flags, 0o600, dir_fd=destination_fd)
+                    try:
+                        remaining = opened.st_size
+                        while remaining:
+                            chunk = os.read(child_source, min(1024 * 1024, remaining))
+                            if not chunk:
+                                raise SystemExit("旧版 AdGuard 数据文件在读取时被截断")
+                            write_all(child_destination, chunk)
+                            remaining -= len(chunk)
+                        if os.read(child_source, 1):
+                            raise SystemExit("旧版 AdGuard 数据文件大小在复制时发生变化")
+                        if signature(os.fstat(child_source)) != signature(opened):
+                            raise SystemExit("旧版 AdGuard 数据文件在复制时发生变化")
+                        os.fchown(child_destination, owner, group)
+                        os.fchmod(child_destination, 0o600)
+                        os.fsync(child_destination)
+                        installed = os.fstat(child_destination)
+                        if not stat.S_ISREG(installed.st_mode) or installed.st_nlink != 1 \
+                                or installed.st_size != opened.st_size \
+                                or (installed.st_uid, installed.st_gid, installed.st_mode & 0o777) \
+                                != (owner, group, 0o600):
+                            raise SystemExit("迁移后的 AdGuard 数据文件校验失败")
+                    finally:
+                        os.close(child_destination)
+                finally:
+                    os.close(child_source)
+                if signature(os.stat(name, dir_fd=source_fd, follow_symlinks=False)) != signature(metadata):
+                    raise SystemExit("旧版 AdGuard 数据文件路径在复制时发生变化")
+            else:
+                raise SystemExit("旧版 AdGuard 数据含符号链接或特殊文件，拒绝迁移")
+    if signature(os.fstat(source_fd)) != signature(directory_before):
+        raise SystemExit("旧版 AdGuard 数据目录在扫描时发生变化")
+
+write_state(state_path, f"PENDING {staging}\n".encode("ascii"))
+source_fd = os.open(source_path, directory_flags)
+parent_fd = os.open(parent_path, directory_flags)
+try:
+    source_metadata = os.fstat(source_fd)
+    source_current = os.lstat(source_path)
+    if not stat.S_ISDIR(source_metadata.st_mode) \
+            or signature(source_metadata)[:2] != (source_current.st_dev, source_current.st_ino):
+        raise SystemExit("旧版 AdGuard 数据源在打开时发生变化")
+    validate_common(source_metadata, source_metadata.st_dev)
+    parent_metadata = os.fstat(parent_fd)
+    parent_current = os.lstat(parent_path)
+    if not stat.S_ISDIR(parent_metadata.st_mode) or parent_metadata.st_uid not in allowed_owners \
+            or parent_metadata.st_mode & 0o022 \
+            or (parent_current.st_dev, parent_current.st_ino) != (parent_metadata.st_dev, parent_metadata.st_ino):
+        raise SystemExit("AdGuard 数据迁移目标父目录不安全")
+    try:
+        os.stat("data", dir_fd=parent_fd, follow_symlinks=False)
+    except FileNotFoundError:
+        pass
+    else:
+        raise SystemExit("AdGuard 数据迁移目标已存在")
+    os.mkdir(staging, 0o700, dir_fd=parent_fd)
+    staging_fd = os.open(staging, directory_flags, dir_fd=parent_fd)
+    try:
+        staging_metadata = os.fstat(staging_fd)
+        ready_path = state_path + ".ready"
+        write_state(
+            ready_path,
+            f"READY {staging} {staging_metadata.st_dev} {staging_metadata.st_ino}\n".encode("ascii"),
+        )
+        os.replace(ready_path, state_path)
+        state_directory = os.open(os.path.dirname(state_path), directory_flags)
+        try:
+            os.fsync(state_directory)
+        finally:
+            os.close(state_directory)
+        copy_tree(source_fd, staging_fd, source_metadata.st_dev)
+        os.fchown(staging_fd, owner, group)
+        os.fchmod(staging_fd, 0o750)
+        os.fsync(staging_fd)
+    finally:
+        os.close(staging_fd)
+    source_current = os.lstat(source_path)
+    if signature(os.fstat(source_fd)) != signature(source_metadata) \
+            or (source_current.st_dev, source_current.st_ino) != (source_metadata.st_dev, source_metadata.st_ino):
+        raise SystemExit("旧版 AdGuard 数据源在迁移时发生变化")
+    libc = ctypes.CDLL(None, use_errno=True)
+    renameat2 = getattr(libc, "renameat2", None)
+    if renameat2 is None:
+        raise SystemExit("当前系统缺少安全的 renameat2，拒绝非原子 AdGuard 数据迁移")
+    renameat2.argtypes = [ctypes.c_int, ctypes.c_char_p, ctypes.c_int, ctypes.c_char_p, ctypes.c_uint]
+    renameat2.restype = ctypes.c_int
+    if renameat2(parent_fd, staging.encode("ascii"), parent_fd, b"data", 1) != 0:
+        error = ctypes.get_errno()
+        if error == errno.EEXIST:
+            raise SystemExit("AdGuard 数据迁移目标在提交时已存在")
+        raise OSError(error, os.strerror(error))
+    os.fsync(parent_fd)
+    installed = os.stat("data", dir_fd=parent_fd, follow_symlinks=False)
+    if (installed.st_dev, installed.st_ino) != (staging_metadata.st_dev, staging_metadata.st_ino) \
+            or not stat.S_ISDIR(installed.st_mode) \
+            or (installed.st_uid, installed.st_gid, installed.st_mode & 0o777) != (owner, group, 0o750):
+        raise SystemExit("迁移后的 AdGuard 数据目录校验失败")
+finally:
+    os.close(parent_fd)
+    os.close(source_fd)
+PY
+    ADGUARD_DATA_MIGRATION_CREATED=1
   fi
 fi
 
