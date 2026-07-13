@@ -117,6 +117,22 @@ class ProjectStructureTests(unittest.TestCase):
         self.assertIn("member.isfile()", integrations)
         self.assertIn('path.name == "AdGuardHome"', integrations)
         self.assertNotIn("extractall(", integrations)
+        legacy_migration_start = integrations.index(
+            'if [[ ! -s "${ADGUARD_CONFIG}" && -s "${LEGACY_ADGUARD_CONFIG}" ]]'
+        )
+        legacy_migration_end = integrations.index("\n  if [[ -d /opt/AdGuardHome/data", legacy_migration_start)
+        legacy_migration = integrations[legacy_migration_start:legacy_migration_end]
+        self.assertNotIn("runuser -u adguardhome -- install", legacy_migration)
+        self.assertIn('getattr(os, "O_NOFOLLOW", 0)', legacy_migration)
+        self.assertIn("os.O_EXCL", legacy_migration)
+        self.assertIn("existing.st_size != 0", legacy_migration)
+        self.assertIn("os.unlink(destination)", legacy_migration)
+        self.assertIn("before.st_nlink != 1", legacy_migration)
+        self.assertIn("before.st_size <= limit", legacy_migration)
+        self.assertIn("before.st_ctime_ns", legacy_migration)
+        self.assertIn("os.fchown(destination_fd, owner, group)", legacy_migration)
+        self.assertIn("os.fchmod(destination_fd, 0o600)", legacy_migration)
+        self.assertIn("installed.st_nlink != 1", legacy_migration)
         self.assertIn("--noproxy '*'", integrations)
         self.assertIn("nft delete table inet home_gateway_telemetry", uninstaller)
         self.assertIn("Home Gateway via Tailscale", uninstaller)

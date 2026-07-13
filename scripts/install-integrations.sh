@@ -991,7 +991,83 @@ PY
 fi
 
 if [[ ! -s "${ADGUARD_CONFIG}" && -s "${LEGACY_ADGUARD_CONFIG}" ]]; then
-  runuser -u adguardhome -- install -m 0600 "${LEGACY_ADGUARD_CONFIG}" "${ADGUARD_CONFIG}"
+  /usr/bin/python3 - "${LEGACY_ADGUARD_CONFIG}" "${ADGUARD_CONFIG}" \
+    "$(id -u adguardhome)" "$(id -g adguardhome)" <<'PY'
+import os
+import stat
+import sys
+
+source, destination, owner, group = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4])
+limit = 16 * 1024 * 1024
+read_flags = os.O_RDONLY | getattr(os, "O_CLOEXEC", 0) | getattr(os, "O_NOFOLLOW", 0) \
+    | getattr(os, "O_NONBLOCK", 0)
+source_fd = os.open(source, read_flags)
+try:
+    before = os.fstat(source_fd)
+    current = os.lstat(source)
+    if not stat.S_ISREG(before.st_mode) or before.st_nlink != 1 \
+            or not 0 < before.st_size <= limit \
+            or before.st_uid not in {0, owner} or before.st_mode & 0o022 \
+            or (current.st_dev, current.st_ino) != (before.st_dev, before.st_ino):
+        raise SystemExit("旧版 AdGuard 配置的类型、属主、权限、链接数或大小不安全")
+    signature = (
+        before.st_dev, before.st_ino, before.st_mode, before.st_uid, before.st_gid,
+        before.st_nlink, before.st_size, before.st_mtime_ns, before.st_ctime_ns,
+    )
+    payload = bytearray()
+    while len(payload) < before.st_size:
+        chunk = os.read(source_fd, min(1024 * 1024, before.st_size - len(payload)))
+        if not chunk:
+            raise SystemExit("读取旧版 AdGuard 配置时文件被截断")
+        payload.extend(chunk)
+    if os.read(source_fd, 1):
+        raise SystemExit("读取旧版 AdGuard 配置时文件大小发生变化")
+    after = os.fstat(source_fd)
+    after_signature = (
+        after.st_dev, after.st_ino, after.st_mode, after.st_uid, after.st_gid,
+        after.st_nlink, after.st_size, after.st_mtime_ns, after.st_ctime_ns,
+    )
+    if after_signature != signature:
+        raise SystemExit("读取旧版 AdGuard 配置时文件发生变化")
+finally:
+    os.close(source_fd)
+
+if os.path.lexists(destination):
+    destination_check = os.open(destination, read_flags)
+    try:
+        existing = os.fstat(destination_check)
+        current = os.lstat(destination)
+        if not stat.S_ISREG(existing.st_mode) or existing.st_nlink != 1 or existing.st_size != 0 \
+                or existing.st_uid not in {0, owner} or existing.st_mode & 0o022 \
+                or (current.st_dev, current.st_ino) != (existing.st_dev, existing.st_ino):
+            raise SystemExit("现有 AdGuard 配置占位文件不安全")
+    finally:
+        os.close(destination_check)
+    os.unlink(destination)
+
+create_flags = os.O_WRONLY | os.O_CREAT | os.O_EXCL | getattr(os, "O_CLOEXEC", 0) \
+    | getattr(os, "O_NOFOLLOW", 0)
+destination_fd = os.open(destination, create_flags, 0o600)
+try:
+    view = memoryview(payload)
+    while view:
+        written = os.write(destination_fd, view)
+        if written <= 0:
+            raise OSError("无法迁移旧版 AdGuard 配置")
+        view = view[written:]
+    os.fchown(destination_fd, owner, group)
+    os.fchmod(destination_fd, 0o600)
+    os.fsync(destination_fd)
+    installed = os.fstat(destination_fd)
+    current = os.lstat(destination)
+    if not stat.S_ISREG(installed.st_mode) or installed.st_nlink != 1 \
+            or installed.st_size != len(payload) \
+            or (installed.st_uid, installed.st_gid, installed.st_mode & 0o777) != (owner, group, 0o600) \
+            or (current.st_dev, current.st_ino) != (installed.st_dev, installed.st_ino):
+        raise SystemExit("迁移后的 AdGuard 配置未通过安全校验")
+finally:
+    os.close(destination_fd)
+PY
   if [[ -d /opt/AdGuardHome/data && ! -L /opt/AdGuardHome/data && ! -e "${ADGUARD_DATA}/data" ]]; then
     if find /opt/AdGuardHome/data -xdev \! -type d \! -type f -print -quit | grep -q .; then
       echo "旧版 AdGuard 数据含链接或特殊文件，已跳过历史数据迁移。" >&2
