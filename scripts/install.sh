@@ -1148,6 +1148,9 @@ ROUTING_ENV_TEMP=""
 cleanup_env_temp() {
   [[ -n "${ENV_TEMP:-}" ]] && rm -f -- "${ENV_TEMP}"
   [[ -n "${ROUTING_ENV_TEMP:-}" ]] && rm -f -- "${ROUTING_ENV_TEMP}"
+  # EXIT traps run with errexit enabled.  Empty temp variables are normal on
+  # the success path and must not turn a completed installation into exit 1.
+  return 0
 }
 trap 'cleanup_env_temp; core_cleanup; apt_bootstrap_cleanup' EXIT
 {
